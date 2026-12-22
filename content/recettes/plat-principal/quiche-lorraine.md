@@ -17,7 +17,12 @@ recipe_id: 138
 slug: "quiche-lorraine"
 image_original: ""
 image_thumb: ""
-illustration: "/images/design/quiche.webp"
+illustration: "/images/illustrations/quiche-lorraine.webp"
+illustration_credit:
+  author: "Katrin Gilger"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bacon-Lauch-Quiche_(5352670132).jpg"
 draft: false
 ---
 

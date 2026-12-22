@@ -17,7 +17,12 @@ recipe_id: 121
 slug: "gateau-au-chocolat"
 image_original: ""
 image_thumb: ""
-illustration: "/images/design/chocolat.webp"
+illustration: "/images/illustrations/gateau-au-chocolat.webp"
+illustration_credit:
+  author: "Aarushi Nandini Dhruv"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Choco_lava_Cake.jpg"
 draft: false
 ---
 

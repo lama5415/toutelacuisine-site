@@ -31,7 +31,7 @@ content/users/                  profils des cuisiniers historiques
 layouts/                        templates Hugo (partials : recipe-card, recipe-badges, …)
 assets/css/main.css             feuille de style unique (palette basilic/crème, polices dans static/fonts/)
 static/images/                  photos de recettes et avatars migrés
-static/images/design/            visuels du design (hero, basilic, photos d'illustration des recettes)
+static/images/design/            visuels du design (logo, photo du bandeau)
 static/images/illustrations/     photos libres (Wikimedia Commons) des recettes sans photo ; crédit dans `illustration_credit`
 static/admin/                   Decap CMS (config.yml : une collection par catégorie)
 static/app/                     PWA de saisie mobile (vanilla JS, sans build — voir DEPLOY.md §7)

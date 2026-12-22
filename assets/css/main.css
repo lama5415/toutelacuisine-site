@@ -205,7 +205,7 @@ a:hover { text-decoration: underline; }
    -------------------------------------------------------------------------- */
 
 .hero {
-  background: #f3eae0 url("/images/design/hero.webp") 35% center / cover no-repeat;
+  background: #f3eae0 url("/images/design/accueil.webp") 35% center / cover no-repeat;
   min-height: clamp(330px, 24.8vw, 560px);
   display: flex;
   align-items: center;
@@ -238,7 +238,7 @@ a:hover { text-decoration: underline; }
     content: "";
     display: block;
     aspect-ratio: 1100 / 560;
-    background: url("/images/design/hero-mobile.webp") center / cover;
+    background: url("/images/design/accueil-mobile.webp") center / cover;
   }
 }
 
