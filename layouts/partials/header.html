@@ -1,15 +1,37 @@
-<header class="site-header">
-  <div class="container header-inner">
-    <a href="/" class="logo">Toute<span>La</span>Cuisine</a>
-    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
-    <label for="nav-toggle" class="nav-toggle-label" aria-label="Menu">
+<header class="site-header{{ if .IsHome }} site-header-home{{ end }}">
+  <div class="header-inner">
+    <a href="/" class="logo" aria-label="Toute La Cuisine, accueil">
+      {{ partial "logo.html" . }}
+      <span class="logo-text">
+        <span class="logo-name">Toute La Cuisine</span>
+        <span class="logo-tagline">Cuisinez simplement, savourez pleinement !</span>
+      </span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Afficher le menu">
+    <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
       <span></span><span></span><span></span>
     </label>
-    <nav class="site-nav">
-      {{ $current := . }}
+    <nav class="site-nav" aria-label="Navigation principale">
+      {{ $path := .RelPermalink }}
       {{ range site.Menus.main }}
-      <a href="{{ .URL }}" {{ if or ($current.IsMenuCurrent "main" .) (and $current.IsHome (eq .URL "/")) }}class="active"{{ end }}>{{ .Name }}</a>
+      {{ $active := or (eq $path .URL) (and (ne .URL "/") (hasPrefix $path .URL)) }}
+      {{ if .Params.categories }}{{ $active = or $active (hasPrefix $path "/categories/") }}{{ end }}
+      <div class="nav-item">
+        <a href="{{ .URL }}" class="nav-link{{ if $active }} active{{ end }}"{{ if eq $path .URL }} aria-current="page"{{ end }}>
+          {{ partial "icon.html" .Params.icon }}{{ .Name }}{{ if .Params.categories }}<span class="nav-chevron">{{ partial "icon.html" "chevron" }}</span>{{ end }}
+        </a>
+        {{ if .Params.categories }}
+        <div class="nav-sub">
+          {{ range site.Taxonomies.categories.Alphabetical }}
+          <a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>
+          {{ end }}
+        </div>
+        {{ end }}
+      </div>
       {{ end }}
+      <a href="/recherche/" class="nav-search" aria-label="Rechercher">{{ partial "icon.html" "search" }}<span>Rechercher</span></a>
+      <a href="/app/" class="btn btn-primary nav-account">{{ partial "icon.html" "user" }}Mon compte</a>
     </nav>
   </div>
+  {{ if .IsHome }}<svg class="header-curve" viewBox="0 0 740 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0C180 34 500 38 740 0z"/></svg>{{ end }}
 </header>

@@ -17,6 +17,7 @@ recipe_id: 56
 slug: "spaghettis-bolognaise"
 image_original: ""
 image_thumb: ""
+illustration: "/images/design/spaghettis.webp"
 draft: false
 ---
 

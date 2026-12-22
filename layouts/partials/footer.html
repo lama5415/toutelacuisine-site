@@ -1,9 +1,18 @@
 <footer class="site-footer">
-  <div class="container">
-    <p><strong>{{ site.Title }}</strong> — {{ site.Params.description }}</p>
-    <p class="footer-links">
+  <div class="footer-band">
+    <img class="band-leaf band-leaf-left" src="/images/design/basilic-gauche.webp" alt="" width="244" height="236" loading="lazy">
+    <ul class="band-points">
+      <li>{{ partial "icon.html" "hat" }}<span><strong>Recettes faciles</strong><br>et gourmandes</span></li>
+      <li>{{ partial "icon.html" "heart" }}<span>Des idées pour<br><strong>toute la famille</strong></span></li>
+      <li>{{ partial "icon.html" "leaf" }}<span>Une cuisine<br>plus responsable</span></li>
+    </ul>
+    <a href="/recettes/" class="btn btn-dark">Explorer toutes nos recettes {{ partial "icon.html" "arrow" }}</a>
+    <img class="band-leaf band-leaf-right" src="/images/design/basilic-droite.webp" alt="" width="228" height="160" loading="lazy">
+  </div>
+  <div class="footer-bottom">
+    <nav class="footer-links" aria-label="Pied de page">
       {{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
-    </p>
-    <p class="footer-note">Recettes partagées par la communauté depuis 2008 · {{ now.Year }}</p>
+    </nav>
+    <p>{{ site.Params.description }} · {{ now.Year }}</p>
   </div>
 </footer>

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Régénère les icônes de la PWA (static/app/icons/) — toque de chef blanche
-sur le rose du site. Dépendance : Pillow (pip install Pillow)."""
+sur le vert du site. Dépendance : Pillow (pip install Pillow)."""
 
 import os
 
 from PIL import Image, ImageDraw
 
-ROSE = (239, 24, 100, 255)
+VERT = (79, 107, 47, 255)
 WHITE = (255, 255, 255, 255)
 OUT = os.path.join(os.path.dirname(__file__), "..", "static", "app", "icons")
 
@@ -19,8 +19,8 @@ def toque(draw, cx, cy, s):
     draw.ellipse([cx - 60 * s, cy - 195 * s, cx + 60 * s, cy - 75 * s], fill=WHITE)
     # corps
     draw.rectangle([cx - 105 * s, cy - 125 * s, cx + 105 * s, cy + 60 * s], fill=WHITE)
-    # bande basse séparée par un liseré rose
-    draw.rectangle([cx - 105 * s, cy + 60 * s, cx + 105 * s, cy + 75 * s], fill=ROSE)
+    # bande basse séparée par un liseré vert
+    draw.rectangle([cx - 105 * s, cy + 60 * s, cx + 105 * s, cy + 75 * s], fill=VERT)
     draw.rounded_rectangle(
         [cx - 105 * s, cy + 75 * s, cx + 105 * s, cy + 140 * s], radius=18 * s, fill=WHITE
     )
@@ -30,9 +30,9 @@ def make_icon(size, maskable=False, rounded=True):
     img = Image.new("RGBA", (size, size), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     if rounded and not maskable:
-        d.rounded_rectangle([0, 0, size, size], radius=size * 0.18, fill=ROSE)
+        d.rounded_rectangle([0, 0, size, size], radius=size * 0.18, fill=VERT)
     else:
-        d.rectangle([0, 0, size, size], fill=ROSE)
+        d.rectangle([0, 0, size, size], fill=VERT)
     # la maskable garde son contenu dans le cercle central (zone sûre)
     s = (size / 512) * (0.72 if maskable else 1.0)
     toque(d, size / 2, size / 2 + 20 * s, s)

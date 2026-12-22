@@ -17,6 +17,7 @@ recipe_id: 121
 slug: "gateau-au-chocolat"
 image_original: ""
 image_thumb: ""
+illustration: "/images/design/chocolat.webp"
 draft: false
 ---
 

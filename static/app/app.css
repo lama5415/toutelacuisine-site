@@ -1,15 +1,14 @@
 /* PWA de saisie de recettes — mobile first, palette du site */
 
 :root {
-  --rose: #ef1864;
-  --rose-dark: #c9104f;
-  --bleu: #1B76B2;
-  --turquoise: #11A3AC;
-  --text: #242424;
-  --text-muted: #6b6b6b;
-  --bg: #faf8f5;
-  --card-bg: #ffffff;
-  --border: #e8e4de;
+  --vert: #4f6b2f;
+  --vert-fonce: #2f4523;
+  --danger: #b3261e;
+  --text: #1f3319;
+  --text-muted: #5c6653;
+  --bg: #fffaf1;
+  --card-bg: #fffdf9;
+  --border: #e6e2d3;
   --radius: 12px;
   --shadow: 0 2px 8px rgba(36, 36, 36, 0.08);
 }
@@ -46,7 +45,7 @@ input, select, textarea {
   text-align: center;
 }
 .login-screen h1 { font-size: 1.8rem; }
-.login-screen h1 span { color: var(--rose); }
+.login-screen h1 span { color: var(--vert); }
 .login-screen p { color: var(--text-muted); }
 
 /* ----- Structure ----- */
@@ -59,13 +58,13 @@ input, select, textarea {
   align-items: center;
   justify-content: space-between;
   background: var(--card-bg);
-  border-bottom: 3px solid var(--rose);
+  border-bottom: 3px solid var(--vert);
   padding: 0.7rem 1rem;
   padding-top: calc(0.7rem + env(safe-area-inset-top));
   box-shadow: var(--shadow);
 }
 .app-title { font-weight: 700; font-size: 1.1rem; }
-.app-title span { color: var(--rose); }
+.app-title span { color: var(--vert); }
 
 .user-chip {
   font-size: 0.85rem;
@@ -92,7 +91,7 @@ main {
   font-size: 1.25rem;
   margin: 0.5rem 0 1rem;
   padding-left: 0.75rem;
-  border-left: 4px solid var(--turquoise);
+  border-left: 4px solid var(--vert);
 }
 
 /* ----- Stepper ----- */
@@ -113,11 +112,11 @@ main {
   font-weight: 700;
 }
 .step-dot.active {
-  border-color: var(--rose);
-  background: var(--rose);
+  border-color: var(--vert);
+  background: var(--vert);
   color: #fff;
 }
-.step-dot.done { border-color: var(--rose); color: var(--rose); }
+.step-dot.done { border-color: var(--vert); color: var(--vert); }
 
 /* ----- Champs ----- */
 
@@ -141,7 +140,7 @@ main {
   min-height: 44px;
 }
 .field input:focus, .field select:focus, .step-card textarea:focus {
-  outline: 2px solid var(--bleu);
+  outline: 2px solid var(--vert);
   outline-offset: -1px;
 }
 
@@ -154,7 +153,7 @@ main {
   margin: -0.7rem 0 1rem;
   word-break: break-all;
 }
-.slug-preview.slug-taken { color: var(--rose-dark); font-weight: 600; }
+.slug-preview.slug-taken { color: var(--danger); font-weight: 600; }
 
 .segmented { display: flex; gap: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); }
 .segmented button {
@@ -166,7 +165,7 @@ main {
   min-height: 44px;
 }
 .segmented button + button { border-left: 1px solid var(--border); }
-.segmented button.active { background: var(--rose); color: #fff; font-weight: 600; }
+.segmented button.active { background: var(--vert); color: #fff; font-weight: 600; }
 
 .toggle-row {
   display: flex;
@@ -175,7 +174,7 @@ main {
   margin: 1.25rem 0;
   font-size: 0.95rem;
 }
-.toggle-row input { width: 1.3rem; height: 1.3rem; accent-color: var(--rose); }
+.toggle-row input { width: 1.3rem; height: 1.3rem; accent-color: var(--vert); }
 
 .hint { font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem; }
 
@@ -188,13 +187,13 @@ main {
   min-height: 44px;
   font-weight: 600;
 }
-.btn-primary { background: var(--rose); color: #fff; }
-.btn-primary:active { background: var(--rose-dark); }
+.btn-primary { background: var(--vert); color: #fff; }
+.btn-primary:active { background: var(--vert-fonce); }
 .btn-primary:disabled { background: var(--border); color: var(--text-muted); }
 .btn-secondary {
   background: var(--card-bg);
-  color: var(--bleu);
-  border: 1px solid var(--bleu);
+  color: var(--vert);
+  border: 1px solid var(--vert);
 }
 .btn-ghost { background: transparent; color: var(--text-muted); }
 .btn-big { font-size: 1.05rem; padding: 0.85rem 1.5rem; }
@@ -229,7 +228,7 @@ main {
   background: var(--bg);
   color: var(--text-muted);
 }
-.item-actions .row-del { color: var(--rose-dark); }
+.item-actions .row-del { color: var(--danger); }
 .item-actions button:disabled { opacity: 0.3; }
 
 .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.6rem; }
@@ -246,7 +245,7 @@ main {
 .chip button {
   border: none;
   background: none;
-  color: var(--rose-dark);
+  color: var(--danger);
   font-size: 1rem;
   padding: 0 0.25rem;
 }
@@ -303,7 +302,7 @@ main {
 }
 .step-num {
   font-weight: 700;
-  color: var(--rose);
+  color: var(--vert);
 }
 .step-card textarea {
   resize: none;
@@ -346,7 +345,7 @@ main {
 .summary strong { color: var(--text); }
 
 .error {
-  color: var(--rose-dark);
+  color: var(--danger);
   font-weight: 600;
   margin: 0.75rem 0;
 }
@@ -357,7 +356,7 @@ main {
   height: 3rem;
   margin: 0 auto 1.25rem;
   border: 4px solid var(--border);
-  border-top-color: var(--rose);
+  border-top-color: var(--vert);
   border-radius: 50%;
   animation: spin 0.9s linear infinite;
 }
@@ -367,7 +366,7 @@ main {
 .success-emoji { font-size: 3rem; }
 .success-box h2 { border: none; padding: 0; margin: 0.5rem 0 1rem; }
 .success-box p { margin-bottom: 0.75rem; }
-.success-box a { color: var(--bleu); word-break: break-all; }
+.success-box a { color: var(--vert); word-break: break-all; }
 .success-box .btn { margin-top: 1.5rem; }
 
 /* ----- Bannière brouillon ----- */

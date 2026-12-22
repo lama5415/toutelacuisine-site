@@ -1,30 +1,39 @@
 {{ define "main" }}
 <section class="hero">
-  <div class="container">
-    <h1>Des recettes de cuisine <span>faites maison</span></h1>
-    <p>{{ site.Params.description }}</p>
-    <a href="/recettes/" class="btn btn-primary">Voir toutes les recettes</a>
+  <div class="hero-text">
+    <h1>Toute La Cuisine</h1>
+    <p class="hero-script">Des recettes faciles<br>pour tous les gourmands !</p>
+    {{ partial "search-form.html" . }}
   </div>
 </section>
 
-<section class="container section">
-  <h2 class="section-title">Dernières recettes</h2>
+{{ with .Params.popular }}
+<section class="container section popular">
+  <h2 class="section-title">Nos recettes populaires</h2>
   <div class="recipe-grid">
-    {{ range first 12 (where site.RegularPages "Section" "recettes").ByDate.Reverse }}
-    {{ partial "recipe-card.html" . }}
-    {{ end }}
+    {{ range . }}{{ with site.GetPage . }}{{ partial "recipe-card.html" . }}{{ end }}{{ end }}
   </div>
 </section>
+{{ end }}
 
 <section class="container section">
   <h2 class="section-title">Catégories</h2>
   <div class="category-grid">
     {{ range site.Taxonomies.categories.ByCount }}
     <a href="{{ .Page.RelPermalink }}" class="category-tile">
-      <span class="category-emoji">{{ partial "category-emoji.html" .Page.Title }}</span>
+      <span class="category-icon">{{ partial "category-icon.html" .Page.Title }}</span>
       <span class="category-name">{{ .Page.Title }}</span>
       <span class="category-count">{{ .Count }} recette{{ if gt .Count 1 }}s{{ end }}</span>
     </a>
+    {{ end }}
+  </div>
+</section>
+
+<section class="container section">
+  <h2 class="section-title">Dernières recettes</h2>
+  <div class="recipe-grid">
+    {{ range first 8 (where site.RegularPages "Section" "recettes").ByDate.Reverse }}
+    {{ partial "recipe-card.html" . }}
     {{ end }}
   </div>
 </section>

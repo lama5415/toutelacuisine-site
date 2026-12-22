@@ -17,6 +17,7 @@ recipe_id: 118
 slug: "biriani-de-legumes"
 image_original: ""
 image_thumb: ""
+illustration: "/images/design/legumes.webp"
 draft: false
 ---
 

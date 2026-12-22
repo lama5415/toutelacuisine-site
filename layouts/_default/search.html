@@ -1,0 +1,17 @@
+{{ define "main" }}
+<div class="container section">
+  <h1 class="page-title">{{ .Title }}</h1>
+  {{ partial "search-form.html" . }}
+  <p class="page-intro" id="search-status" role="status"></p>
+  {{/* Toutes les recettes sont dans la page ; search.js masque celles qui ne correspondent pas. */}}
+  <div class="recipe-grid" id="search-results">
+    {{ range (where site.RegularPages "Section" "recettes").ByDate.Reverse }}
+    {{ $legacy := index (split .RawContent "## Préparation") 0 }}
+    {{ $text := delimit (slice .Title (delimit (.Params.categories | default slice) " ") (delimit (.Params.tags | default slice) " ") .Params.author (delimit (.Params.ingredients | default slice) " ") $legacy) " " }}
+    <div class="search-item" data-search="{{ $text }}">{{ partial "recipe-card.html" . }}</div>
+    {{ end }}
+  </div>
+</div>
+{{ $js := resources.Get "js/search.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}
