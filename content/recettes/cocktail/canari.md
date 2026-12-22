@@ -17,6 +17,12 @@ recipe_id: 180
 slug: "canari"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/canari.webp"
+illustration_credit:
+  author: "cyclonebill"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Pastis_(1).jpg"
 draft: false
 ---
 

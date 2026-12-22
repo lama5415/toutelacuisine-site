@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="container section recipe-page">
+  <h1 class="page-title">{{ .Title }}</h1>
+  <div class="recipe-content">
+    {{ .Content }}
+    <ul>
+      {{ range (where site.RegularPages "Params.illustration_credit" "!=" nil).ByTitle }}
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> : {{ partial "photo-credit.html" .Params.illustration_credit }}</li>
+      {{ end }}
+    </ul>
+  </div>
+</div>
+{{ end }}

@@ -17,6 +17,12 @@ recipe_id: 288
 slug: "gateau-marbre-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/gateau-marbre.webp"
+illustration_credit:
+  author: "Katrin Morenz"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Marble_bundt_cake_(4720935390).jpg"
 draft: false
 ---
 

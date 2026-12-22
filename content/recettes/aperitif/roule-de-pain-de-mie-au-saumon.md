@@ -17,6 +17,12 @@ recipe_id: 254
 slug: "roule-de-pain-de-mie-au-saumon-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/roule-de-pain-de-mie-au-saumon.webp"
+illustration_credit:
+  author: "Cuisine d'Or Catering - Jean Khoury"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Salmon_Canap%C3%A9_Spoon.jpg"
 draft: false
 ---
 

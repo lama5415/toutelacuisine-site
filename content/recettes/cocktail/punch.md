@@ -17,6 +17,12 @@ recipe_id: 175
 slug: "punch"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/punch.webp"
+illustration_credit:
+  author: "Frank Vincentz"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Datteln_-_KF2011_-_Markfelder_Stra%C3%9Fe_02_ies.jpg"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 173
 slug: "pina-colada"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/pina-colada.webp"
+illustration_credit:
+  author: "Arnaud 25"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Pi%C3%B1a_colada_et_glace_%C3%A0_la_vanille.jpg"
 draft: false
 ---
 

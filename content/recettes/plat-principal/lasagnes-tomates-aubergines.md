@@ -17,6 +17,12 @@ recipe_id: 190
 slug: "lasagnes-tomates-aubergines"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/lasagnes-tomates-aubergines.webp"
+illustration_credit:
+  author: "Magalia"
+  license: "CC BY 3.0"
+  license_url: "https://creativecommons.org/licenses/by/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Tort_warzywny.JPG"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 257
 slug: "mini-muffins-nature-et-chocolat-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/mini-muffins-nature-et-chocolat.webp"
+illustration_credit:
+  author: "Robot8A"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Homemade_baked_chocolate_muffins.jpeg"
 draft: false
 ---
 

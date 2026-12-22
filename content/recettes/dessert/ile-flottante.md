@@ -17,6 +17,12 @@ recipe_id: 188
 slug: "ile-flottante"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/ile-flottante.webp"
+illustration_credit:
+  author: "Juhan Harm."
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Ujuvad_saarekesed.jpg"
 draft: false
 ---
 

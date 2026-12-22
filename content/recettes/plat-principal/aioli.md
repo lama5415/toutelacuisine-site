@@ -17,6 +17,12 @@ recipe_id: 142
 slug: "aioli"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/aioli.webp"
+illustration_credit:
+  author: "Marianne Casamance"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Le_Cercle_R%C3%A9publicain_Jonqui%C3%A8res_A%C3%AFoli_et_ses_l%C3%A9gumes.JPG"
 draft: false
 ---
 

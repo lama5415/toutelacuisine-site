@@ -21,7 +21,7 @@
     {{ with .Params.image }}
     <figure><img src="{{ . }}" alt="{{ $.Title }}"></figure>
     {{ else }}{{ with .Params.illustration }}{{ if not (or $.Params.image_original $.Params.image_thumb) }}
-    <figure><img src="{{ . }}" alt=""><figcaption>Photo d'illustration</figcaption></figure>
+    <figure><img src="{{ . }}" alt=""><figcaption>Photo d'illustration{{ with $.Params.illustration_credit }} : {{ partial "photo-credit.html" . }}{{ end }}</figcaption></figure>
     {{ end }}{{ end }}{{ end }}
 
     {{ if .Params.ingredients }}

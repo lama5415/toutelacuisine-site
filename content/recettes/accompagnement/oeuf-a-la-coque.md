@@ -17,6 +17,12 @@ recipe_id: 47
 slug: "oeuf-a-la-coque"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/oeuf-a-la-coque.webp"
+illustration_credit:
+  author: "Kolforn"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:-2019-12-06_Boiled_egg_with_toasted_soliders,_Trimingham.JPG"
 draft: false
 ---
 

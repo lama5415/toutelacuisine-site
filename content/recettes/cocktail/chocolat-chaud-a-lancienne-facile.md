@@ -17,6 +17,12 @@ recipe_id: 192
 slug: "chocolat-chaud-a-lancienne-facile"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/chocolat-chaud-a-lancienne-facile.webp"
+illustration_credit:
+  author: "Usien"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Heisse_Schokolade_mit_Stern.JPG"
 draft: false
 ---
 

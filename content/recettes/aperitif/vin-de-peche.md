@@ -17,6 +17,12 @@ recipe_id: 96
 slug: "vin-de-peche"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/vin-de-peche.webp"
+illustration_credit:
+  author: "Abi Skipp"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Jarra_y_copa_de_vino_rosado.jpg"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 103
 slug: "bananes-flambees"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/bananes-flambees.webp"
+illustration_credit:
+  author: "Kimberly Vardeman"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bananas_Foster_-_2912317282.jpg"
 draft: false
 ---
 

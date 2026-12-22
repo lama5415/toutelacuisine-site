@@ -17,6 +17,12 @@ recipe_id: 171
 slug: "mauresque"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/mauresque.webp"
+illustration_credit:
+  author: "cyclonebill"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Pastis_(4620701625).jpg"
 draft: false
 ---
 

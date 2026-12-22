@@ -17,6 +17,12 @@ recipe_id: 73
 slug: "croquants-aux-amandes"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/croquants-aux-amandes.webp"
+illustration_credit:
+  author: "Marianne Casamance"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Croquants_de_Provence_2.JPG"
 draft: false
 ---
 

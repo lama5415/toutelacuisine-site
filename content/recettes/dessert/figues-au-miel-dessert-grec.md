@@ -17,6 +17,12 @@ recipe_id: 63
 slug: "figues-au-miel-dessert-grec"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/figues-au-miel-dessert-grec.webp"
+illustration_credit:
+  author: "cyclonebill"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bagt_figen_med_lavendelhonning_(4983868866).jpg"
 draft: false
 ---
 

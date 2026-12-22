@@ -17,6 +17,12 @@ recipe_id: 130
 slug: "ratatouille"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/ratatouille.webp"
+illustration_credit:
+  author: "Arnaud 25"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Ratatouille_001.jpg"
 draft: false
 ---
 

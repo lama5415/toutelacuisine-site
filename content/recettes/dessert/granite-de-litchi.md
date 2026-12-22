@@ -17,6 +17,12 @@ recipe_id: 38
 slug: "granite-litchi"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/granite-de-litchi.webp"
+illustration_credit:
+  author: "cyclonebill"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Granit%C3%A9_af_%C3%A6ble-_og_safransnaps.jpg"
 draft: false
 ---
 

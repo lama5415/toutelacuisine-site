@@ -17,6 +17,12 @@ recipe_id: 247
 slug: "jus-dorange-a-leau-de-fleur-doranger-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/jus-dorange-a-leau-de-fleur-doranger.webp"
+illustration_credit:
+  author: "Rebeloasisx"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Glass_of_Fresh_Orange_Juice.jpg"
 draft: false
 ---
 

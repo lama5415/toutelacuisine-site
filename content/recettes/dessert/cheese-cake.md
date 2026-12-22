@@ -17,6 +17,12 @@ recipe_id: 264
 slug: "cheese-cake"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/cheese-cake.webp"
+illustration_credit:
+  author: "Geoff Peters"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Cheesecake_dessert_(3250237208).jpg"
 draft: false
 ---
 

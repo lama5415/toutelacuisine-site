@@ -17,6 +17,12 @@ recipe_id: 159
 slug: "capellini-a-la-vietnamienne-bo-bun-a-la-francaise"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/capellini-a-la-vietnamienne-bo-bun-a-la-francaise.webp"
+illustration_credit:
+  author: "Ngô Trung"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3_gi%C3%B2.jpg"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 97
 slug: "liqueur-de-verveine"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/liqueur-de-verveine.webp"
+illustration_credit:
+  author: "Marianne Casamance"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Produits_du_Velay.JPG"
 draft: false
 ---
 

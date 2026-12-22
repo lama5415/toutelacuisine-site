@@ -17,6 +17,12 @@ recipe_id: 158
 slug: "flan-au-caramel"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/flan-au-caramel.webp"
+illustration_credit:
+  author: "muriel amaury"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_au_caramel_2.jpg"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 325
 slug: "ratatouille-a-la-lucho-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/ratatouille-a-la-lucho.webp"
+illustration_credit:
+  author: "Koichi Oda"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Ratatouille_-_Flickr_-_odako1.jpg"
 draft: false
 ---
 
