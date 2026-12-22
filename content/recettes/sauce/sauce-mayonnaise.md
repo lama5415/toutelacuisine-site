@@ -17,6 +17,12 @@ recipe_id: 59
 slug: "sauce-mayonnaise"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/sauce-mayonnaise.webp"
+illustration_credit:
+  author: "Jason Terk"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Fresh_mayonnaise.jpg"
 draft: false
 ---
 

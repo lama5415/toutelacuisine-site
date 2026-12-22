@@ -17,6 +17,12 @@ recipe_id: 45
 slug: "melon-au-porto"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/melon-au-porto.webp"
+illustration_credit:
+  author: "Nikodem Nijaki"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Prosciutto_con_melone_IMGP0937.jpg"
 draft: false
 ---
 

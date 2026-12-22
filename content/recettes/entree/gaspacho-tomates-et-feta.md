@@ -17,6 +17,12 @@ recipe_id: 72
 slug: "gaspacho-tomates-et-feta"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/gaspacho-tomates-et-feta.webp"
+illustration_credit:
+  author: "cyclonebill"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Gazpacho_(8894306052).jpg"
 draft: false
 ---
 

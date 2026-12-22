@@ -17,6 +17,12 @@ recipe_id: 112
 slug: "coulis-de-tomates"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/coulis-de-tomates.webp"
+illustration_credit:
+  author: "Dennis Klein klein2"
+  license: "CC0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source: "https://commons.wikimedia.org/wiki/File:Fresh_Tomato_Sauce_(Unsplash).jpg"
 draft: false
 ---
 

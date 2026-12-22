@@ -17,6 +17,12 @@ recipe_id: 143
 slug: "papoutsakia-lightaubergines-farcies-a-la-grecque"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/papoutsakia-lightaubergines-farcies-a-la-grecque.webp"
+illustration_credit:
+  author: "E4024"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Karniyarik.jpg"
 draft: false
 ---
 

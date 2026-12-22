@@ -17,6 +17,12 @@ recipe_id: 88
 slug: "poulet-au-citron"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/poulet-au-citron.webp"
+illustration_credit:
+  author: "Kavi3d"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:ChickenTandoori-Nashik-Maharashtra-002.jpg"
 draft: false
 ---
 

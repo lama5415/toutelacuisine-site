@@ -17,6 +17,12 @@ recipe_id: 249
 slug: "pommes-damour-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/pommes-damour.webp"
+illustration_credit:
+  author: "Constantin Barbu"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Candy_apples_in_a_row.jpg"
 draft: false
 ---
 

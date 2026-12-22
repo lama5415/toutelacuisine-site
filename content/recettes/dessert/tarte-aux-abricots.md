@@ -17,6 +17,12 @@ recipe_id: 98
 slug: "tarte-aux-abricots"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/tarte-aux-abricots.webp"
+illustration_credit:
+  author: "Camille Gévaudan"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Tartelette_aux_abricots.jpg"
 draft: false
 ---
 

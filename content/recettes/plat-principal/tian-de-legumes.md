@@ -17,6 +17,12 @@ recipe_id: 104
 slug: "tian-de-legumes"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/tian-de-legumes.webp"
+illustration_credit:
+  author: "Behnam N"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:%D8%B1%D8%A7%D8%AA%D8%A7%D8%AA%D9%88%DB%8C%DB%8C.jpg"
 draft: false
 ---
 

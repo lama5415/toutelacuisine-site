@@ -17,6 +17,12 @@ recipe_id: 62
 slug: "guacamole-tout-simple"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/guacamole-tout-simple.webp"
+illustration_credit:
+  author: "stu_spivack"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:El_tango_guacamole.jpg"
 draft: false
 ---
 

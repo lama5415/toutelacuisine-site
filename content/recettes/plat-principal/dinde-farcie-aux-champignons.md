@@ -17,6 +17,12 @@ recipe_id: 210
 slug: "dinde-farcie-aux-champignons-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/dinde-farcie-aux-champignons.webp"
+illustration_credit:
+  author: "Mark Miller"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:2021_roast_turkey.jpg"
 draft: false
 ---
 

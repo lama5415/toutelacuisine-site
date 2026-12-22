@@ -17,6 +17,12 @@ recipe_id: 146
 slug: "poulet-au-curry"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/poulet-au-curry.webp"
+illustration_credit:
+  author: "pelican"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Chicken_curry_(4581190454).jpg"
 draft: false
 ---
 

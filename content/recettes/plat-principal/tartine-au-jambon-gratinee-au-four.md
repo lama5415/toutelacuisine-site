@@ -17,6 +17,12 @@ recipe_id: 221
 slug: "tartine-au-jambon-gratinee-au-four"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/tartine-au-jambon-gratinee-au-four.webp"
+illustration_credit:
+  author: "毒島みるく"
+  license: "CC0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source: "https://commons.wikimedia.org/wiki/File:Croque-monsieur_of_Mister_Donut_in_Japan.jpg"
 draft: false
 ---
 

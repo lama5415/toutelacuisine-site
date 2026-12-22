@@ -17,6 +17,12 @@ recipe_id: 127
 slug: "tarte-au-fromage"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/tarte-au-fromage.webp"
+illustration_credit:
+  author: "Katrin Gilger"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bacon-Lauch-Quiche_(5352670978).jpg"
 draft: false
 ---
 

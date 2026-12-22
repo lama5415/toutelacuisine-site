@@ -17,6 +17,12 @@ recipe_id: 66
 slug: "tarte-du-soleil-chevre-poivrons-tomates-lardons"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/tarte-du-soleil-chevre-poivrons-tomates-lardons.webp"
+illustration_credit:
+  author: "Benoît Prieur"
+  license: "CC0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source: "https://commons.wikimedia.org/wiki/File:Pr%C3%A9paration_d%27une_tarte_%C3%A0_la_tomate_(06)_-_sortie_du_four.jpg"
 draft: false
 ---
 

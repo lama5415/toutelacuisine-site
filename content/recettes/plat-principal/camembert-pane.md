@@ -17,6 +17,12 @@ recipe_id: 64
 slug: "camembert-pane"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/camembert-pane.webp"
+illustration_credit:
+  author: "Dezidor"
+  license: "CC BY 3.0"
+  license_url: "https://creativecommons.org/licenses/by/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Sma%C5%BEen%C3%BD_hermel%C3%ADn,_tatarsk%C3%A1_om%C3%A1%C4%8Dka,_hranolky,_obloha.jpg"
 draft: false
 ---
 

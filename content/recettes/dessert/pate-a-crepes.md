@@ -17,6 +17,12 @@ recipe_id: 81
 slug: "pate-a-crepes"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/pate-a-crepes.webp"
+illustration_credit:
+  author: "Misaochan2"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Crepes_3.jpg"
 draft: false
 ---
 

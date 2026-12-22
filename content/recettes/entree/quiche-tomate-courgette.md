@@ -17,6 +17,12 @@ recipe_id: 94
 slug: "quiche-tomate-courgette"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/quiche-tomate-courgette.webp"
+illustration_credit:
+  author: "Pohled 111"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Francouzsk%C3%BD_kol%C3%A1%C4%8D_quiche_s_%C5%BEampiony_-_jedna_porce.jpg"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 42
 slug: "beignets-crevette"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/beignets-de-crevette.webp"
+illustration_credit:
+  author: "Kurt Bauschardt"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Deep-Fried_Shrimp_(16507010215).jpg"
 draft: false
 ---
 

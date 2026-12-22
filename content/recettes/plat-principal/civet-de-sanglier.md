@@ -17,6 +17,12 @@ recipe_id: 167
 slug: "civet-de-sanglier"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/civet-de-sanglier.webp"
+illustration_credit:
+  author: "juantiagues"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Rago%C3%BBt_de_sanglier_aux_ch%C3%A2taignes.jpg"
 draft: false
 ---
 

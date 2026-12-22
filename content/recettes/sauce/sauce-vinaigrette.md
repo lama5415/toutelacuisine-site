@@ -17,6 +17,12 @@ recipe_id: 19
 slug: "sauce-vinaigrette"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/sauce-vinaigrette.webp"
+illustration_credit:
+  author: "jules"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Salad_Dressing-2_(23044326320).jpg"
 draft: false
 ---
 

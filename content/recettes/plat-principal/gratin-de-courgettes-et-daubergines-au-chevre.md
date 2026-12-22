@@ -17,6 +17,12 @@ recipe_id: 69
 slug: "gratin-de-courgettes-et-daubergines-au-chevre"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/gratin-de-courgettes-et-daubergines-au-chevre.webp"
+illustration_credit:
+  author: "Karen and Brad Emerson"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Summer_squash_gratin_(4752861118).jpg"
 draft: false
 ---
 

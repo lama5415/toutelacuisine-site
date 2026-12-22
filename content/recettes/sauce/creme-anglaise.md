@@ -17,6 +17,12 @@ recipe_id: 189
 slug: "creme-anglaise"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/creme-anglaise.webp"
+illustration_credit:
+  author: "David Monniaux"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Creme_anglaise_p1050164.jpg"
 draft: false
 ---
 

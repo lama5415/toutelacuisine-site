@@ -17,6 +17,12 @@ recipe_id: 187
 slug: "saumon-a-la-poele-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/saumon-a-la-poele.webp"
+illustration_credit:
+  author: "Famartin"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:2021-02-23_20_32_58_Herb-grilled_salmon,_asparagus_and_broccoli_at_the_Olive_Garden_in_Fair_Lakes,_Fairfax_County,_Virginia.jpg"
 draft: false
 ---
 

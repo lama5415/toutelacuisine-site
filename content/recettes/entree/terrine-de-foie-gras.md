@@ -17,6 +17,12 @@ recipe_id: 145
 slug: "terrine-de-foie-gras-"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/terrine-de-foie-gras.webp"
+illustration_credit:
+  author: "Nikodem Nijaki"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Foie_gras_IMGP2376.jpg"
 draft: false
 ---
 
