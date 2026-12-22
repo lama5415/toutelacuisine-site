@@ -574,6 +574,7 @@ a:hover { text-decoration: underline; }
   font-size: 1.25rem;
 }
 .recipe-tips ul { margin-bottom: 0; }
+.recipe-sources { font-size: 0.9rem; color: var(--text-muted); }
 .recipe-wine p { margin-bottom: 0; }
 
 /* --------------------------------------------------------------------------
