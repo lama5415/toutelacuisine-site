@@ -17,6 +17,12 @@ recipe_id: 297
 slug: "magrets-de-canard-grilles-et-poelee-dananas-au-gingembre"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/magrets-de-canard-grilles-et-poelee-dananas-au-gingembre.webp"
+illustration_credit:
+  author: "stu_spivack"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Magret_de_canard_de_Haute-Provence_et_sa_verdure.jpg"
 draft: false
 ---
 

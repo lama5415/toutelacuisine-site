@@ -17,6 +17,12 @@ recipe_id: 13
 slug: "gratin-aubergine-tomate"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/gratin-daubergine-a-la-tomate.webp"
+illustration_credit:
+  author: "Schellenberg"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Parmigiana_di_melanzane.jpg"
 draft: false
 ---
 

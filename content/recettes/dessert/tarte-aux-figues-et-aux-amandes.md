@@ -17,6 +17,12 @@ recipe_id: 183
 slug: "tarte-aux-figues-et-aux-amandes"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/tarte-aux-figues-et-aux-amandes.webp"
+illustration_credit:
+  author: "Rod Waddington"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Black_Genoa_Fig_Tart_(7264664772).jpg"
 draft: false
 ---
 

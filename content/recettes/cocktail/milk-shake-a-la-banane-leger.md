@@ -17,6 +17,12 @@ recipe_id: 87
 slug: "milk-shake-a-la-banane-leger"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/milk-shake-a-la-banane-leger.webp"
+illustration_credit:
+  author: "Uri Tours"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Banana_shake_at_the_Pyongyang_Hotel_Cafe_(1st_floor)_(10195085415).jpg"
 draft: false
 ---
 

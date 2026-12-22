@@ -17,6 +17,12 @@ recipe_id: 115
 slug: "tartiflette"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/tartiflette.webp"
+illustration_credit:
+  author: "Arnaud 25"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Tartiflette_4.jpg"
 draft: false
 ---
 

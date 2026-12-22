@@ -17,6 +17,12 @@ recipe_id: 260
 slug: "sandwich-jambon-beurre-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/sandwich-jambon-beurre.webp"
+illustration_credit:
+  author: "Boulanger: Nat / Photographer: Nat"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Sandwich_jambon-beurre.jpg"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 58
 slug: "tortilla-aux-pommes-de-terre"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/tortilla-aux-pommes-de-terre.webp"
+illustration_credit:
+  author: "Tamorlan"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Estudio_-_Tortilla_Espa%C3%B1ola.JPG"
 draft: false
 ---
 

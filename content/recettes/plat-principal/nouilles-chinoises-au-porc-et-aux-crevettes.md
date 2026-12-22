@@ -17,6 +17,12 @@ recipe_id: 170
 slug: "nouilles-chinoises-au-porc-et-aux-crevettes"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/nouilles-chinoises-au-porc-et-aux-crevettes.webp"
+illustration_credit:
+  author: "bryan..."
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Fried_Instant_Noodle_with_Shrimp_at_Hong_Kong_Cha_Shui_Tan_(14753802822).jpg"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 329
 slug: "pate-a-gaufres-legere-et-facile-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/pate-a-gaufres-legere-et-facile.webp"
+illustration_credit:
+  author: "Acabashi"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Banana,_ice_cream_and_toffee_sauce_on_waffle_at_The_Queen%27s_Head,_Boreham,_Essex,_England.jpg"
 draft: false
 ---
 

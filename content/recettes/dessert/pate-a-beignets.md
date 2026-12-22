@@ -17,6 +17,12 @@ recipe_id: 243
 slug: "pate-a-beignets"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/pate-a-beignets.webp"
+illustration_credit:
+  author: "Paul Lowry"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Beignets_at_Coffee_Call,_Baton_Rouge_Louisiana_2008.jpg"
 draft: false
 ---
 

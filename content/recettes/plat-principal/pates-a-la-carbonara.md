@@ -17,6 +17,12 @@ recipe_id: 100
 slug: "pates-a-la-carbonara"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/pates-a-la-carbonara.webp"
+illustration_credit:
+  author: "Kolforn"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:-2019-01-28_Spaghetti_carbonara,_Cromer.JPG"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 198
 slug: "emince-de-dinde-aux-champignons-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/emince-de-dinde-aux-champignons.webp"
+illustration_credit:
+  author: "Xocolatl"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Z%C3%BCrcher_Geschnetzeltes.jpg"
 draft: false
 ---
 

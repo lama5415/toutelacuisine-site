@@ -17,6 +17,12 @@ recipe_id: 101
 slug: "truites-en-papillote"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/truites-en-papillote.webp"
+illustration_credit:
+  author: "Thelmadatter"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:TroutDishXolyTenango.JPG"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 128
 slug: "creme-de-pomme-suisse"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/creme-de-pomme-suisse.webp"
+illustration_credit:
+  author: "Taken"
+  license: "CC0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source: "https://commons.wikimedia.org/wiki/File:Apple-sauce-544676.jpg"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 28
 slug: "quenelles-en-sauce-blanche"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/quenelles-en-sauce-blanche.webp"
+illustration_credit:
+  author: "Tangopaso"
+  license: "Domaine public"
+  license_url: ""
+  source: "https://commons.wikimedia.org/wiki/File:Brasserie_le_Terminus_(Tournus)_-_Quenelle_de_brochet.jpg"
 draft: false
 ---
 

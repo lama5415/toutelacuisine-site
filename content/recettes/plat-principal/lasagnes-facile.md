@@ -17,6 +17,12 @@ recipe_id: 186
 slug: "lasagnes-facile-"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/lasagnes-facile.webp"
+illustration_credit:
+  author: "jules"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Veggie_lasagne,_September_2011.jpg"
 draft: false
 ---
 

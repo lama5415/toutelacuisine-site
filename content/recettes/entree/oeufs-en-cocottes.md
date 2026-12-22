@@ -17,6 +17,12 @@ recipe_id: 261
 slug: "oeufs-en-cocottes-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/oeufs-en-cocottes.webp"
+illustration_credit:
+  author: "Kolforn"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:-2019-02-07_Breakfast_Bake,_Cromer.JPG"
 draft: false
 ---
 

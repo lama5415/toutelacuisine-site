@@ -17,6 +17,12 @@ recipe_id: 136
 slug: "omelette-aux-pommes-de-terre"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/omelette-aux-pommes-de-terre.webp"
+illustration_credit:
+  author: "Kolforn"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:-2019-10-27_Potato_%26_onion_frittata,_Cromer.JPG"
 draft: false
 ---
 

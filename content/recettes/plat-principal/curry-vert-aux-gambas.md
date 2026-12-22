@@ -17,6 +17,12 @@ recipe_id: 140
 slug: "curry-vert-aux-gambas"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/curry-vert-aux-gambas.webp"
+illustration_credit:
+  author: "pelican"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Green_curry_(45895542355).jpg"
 draft: false
 ---
 

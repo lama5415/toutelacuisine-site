@@ -17,6 +17,12 @@ recipe_id: 150
 slug: "cotes-de-porc-a-la-moutarde"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/cotes-de-porc-a-la-moutarde.webp"
+illustration_credit:
+  author: "Alex Munsell alexmunsell"
+  license: "CC0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source: "https://commons.wikimedia.org/wiki/File:Alex_Munsell_2015-05-20_(Unsplash_Yr4n8O_3UPc).jpg"
 draft: false
 ---
 

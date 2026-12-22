@@ -17,6 +17,12 @@ recipe_id: 114
 slug: "snickerdoodles"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/snickerdoodles.webp"
+illustration_credit:
+  author: "jim Winstead"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Pile_of_snickerdoodles.jpg"
 draft: false
 ---
 

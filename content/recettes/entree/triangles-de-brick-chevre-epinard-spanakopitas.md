@@ -17,6 +17,12 @@ recipe_id: 99
 slug: "triangles-de-brick-chevre-epinard-spanakopitas"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/triangles-de-brick-chevre-epinard-spanakopitas.webp"
+illustration_credit:
+  author: "Jaume Escofet"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Spanakopita_(15878501828).jpg"
 draft: false
 ---
 

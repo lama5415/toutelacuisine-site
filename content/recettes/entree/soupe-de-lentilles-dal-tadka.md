@@ -17,6 +17,12 @@ recipe_id: 166
 slug: "soupe-de-lentilles-dal-tadka"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/soupe-de-lentilles-dal-tadka.webp"
+illustration_credit:
+  author: "AugustineKajur"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Dal_Tadka-Delhi.jpg"
 draft: false
 ---
 

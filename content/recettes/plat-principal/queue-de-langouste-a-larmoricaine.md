@@ -17,6 +17,12 @@ recipe_id: 285
 slug: "queue-de-langouste-a-larmoricaine-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/queue-de-langouste-a-larmoricaine.webp"
+illustration_credit:
+  author: "Benreis"
+  license: "CC BY 3.0"
+  license_url: "https://creativecommons.org/licenses/by/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Icelandic_Lobster_saut%C3%A9ed_in_garlic_butter_Duus_Keflarvik.jpg"
 draft: false
 ---
 

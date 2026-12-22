@@ -17,6 +17,12 @@ recipe_id: 20
 slug: "tarte-aux-pommes-simple"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/tarte-aux-pommes-simple.webp"
+illustration_credit:
+  author: "Katrin Morenz"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Apfeltarte_mit_Marzipan_(5479529034).jpg"
 draft: false
 ---
 

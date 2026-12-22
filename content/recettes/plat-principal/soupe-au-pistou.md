@@ -17,6 +17,12 @@ recipe_id: 76
 slug: "soupe-au-pistou"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/soupe-au-pistou.webp"
+illustration_credit:
+  author: "120 / V. Mourre"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Pistour-4.JPG"
 draft: false
 ---
 
