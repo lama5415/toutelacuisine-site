@@ -63,6 +63,10 @@
     </aside>
     {{ end }}
 
+    {{ with .Params.recipe_sources }}
+    <p class="recipe-sources">Quantités et temps d'après {{ range $i, $s := . }}{{ if $i }} et {{ end }}<a href="{{ $s.url }}" target="_blank" rel="noopener">{{ $s.name }}</a>{{ end }}. Texte rédigé par Toute La Cuisine.</p>
+    {{ end }}
+
     {{ .Content }}
     {{ else }}
     {{/* Format historique : corps markdown avec ## Ingrédients / ## Préparation */}}
