@@ -19,10 +19,10 @@ image_original: ""
 image_thumb: ""
 illustration: "/images/illustrations/poulet-au-citron.webp"
 illustration_credit:
-  author: "Author has given permission for Mark Miller to release this image under a Creative Commons"
+  author: "Kavi3d"
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-  source: "https://commons.wikimedia.org/wiki/File:Chicken_dinner.jpg"
+  source: "https://commons.wikimedia.org/wiki/File:ChickenTandoori-Nashik-Maharashtra-002.jpg"
 draft: false
 ---
 
