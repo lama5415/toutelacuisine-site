@@ -93,25 +93,8 @@ a:hover { text-decoration: underline; }
 
 .header-curve { display: none; }
 
-.logo { display: flex; align-items: center; gap: 0.9rem; color: var(--text); position: relative; z-index: 1; }
-.logo:hover { text-decoration: none; }
-.logo-hat { width: clamp(56px, 7.2vw, 112px); flex: none; }
-.logo-text { display: flex; flex-direction: column; align-items: center; }
-.logo-name {
-  font-family: var(--serif);
-  font-weight: 700;
-  font-size: clamp(1.5rem, 3.7vw, 3.55rem);
-  line-height: 1.05;
-  letter-spacing: -0.025em;
-  white-space: nowrap;
-}
-.logo-tagline {
-  font-family: var(--script);
-  font-weight: 500;
-  font-size: clamp(1.05rem, 1.85vw, 1.75rem);
-  line-height: 1.1;
-  white-space: nowrap;
-}
+.logo { flex: none; position: relative; z-index: 1; }
+.logo img { width: auto; height: 112px; }
 
 .site-nav { display: flex; align-items: center; gap: clamp(0.75rem, 1.6vw, 1.75rem); }
 .nav-item { position: relative; }
@@ -165,16 +148,17 @@ a:hover { text-decoration: underline; }
 }
 
 @media (min-width: 1241px) {
-  /* le logo cède de la place au menu sur les écrans moyens */
-  .logo-name { font-size: clamp(2.3rem, calc(5.9vw - 2.15rem), 3.55rem); }
-  .logo-tagline { font-size: clamp(1.2rem, calc(3vw - 1.1rem), 1.75rem); }
+  /* le logo déborde sous l'en-tête, porté par la courbe sur l'accueil */
+  .logo img { height: 168px; margin: -0.1rem 0; }
+  .site-header-home .logo img { margin-bottom: -26px; }
   .header-curve {
     display: block;
     position: absolute;
     top: calc(100% - 1px);
-    left: 0;
-    width: 48%;
-    height: 28px;
+    /* centrée sous le logo (marge de 3rem + demi-largeur du logo) */
+    left: calc(max(0px, 50vw - 800px) - 62px);
+    width: 420px;
+    height: 36px;
     fill: var(--bg);
     pointer-events: none;
   }
@@ -213,9 +197,7 @@ a:hover { text-decoration: underline; }
   .nav-toggle:checked + .nav-toggle-label span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 }
 @media (max-width: 480px) {
-  .logo { gap: 0.5rem; }
-  .logo-hat { width: 48px; }
-  .logo-tagline { font-size: 0.95rem; }
+  .logo img { height: 92px; }
 }
 
 /* --------------------------------------------------------------------------

@@ -1,7 +1,7 @@
 // Service worker : cache du shell de l'appli uniquement (cache-first sur /app/).
 // Incrémenter CACHE à chaque modification des fichiers de l'appli.
 
-const CACHE = "tlc-app-v3";
+const CACHE = "tlc-app-v4";
 const SHELL = [
   "/app/",
   "/app/app.css",
