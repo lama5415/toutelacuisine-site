@@ -33,7 +33,13 @@ cuisine: "Grecque"
 recipe_sources:
   - name: "Du bocal à l'assiette"
     url: "https://dubocalalassiette.fr/blog/brochettes-grecques-porc/"
-  - name: "Du bocal à l'assiette"
+  - name: "Du bocal à l'assiette (marinade)"
     url: "https://dubocalalassiette.fr/blog/souvlakis-de-porc/"
+illustration: "/images/illustrations/souvlaki.webp"
+illustration_credit:
+  author: "Leeturtle"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Greek_chicken_souvlaki_merida.jpg"
 draft: false
 ---

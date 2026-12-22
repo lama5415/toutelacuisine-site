@@ -39,5 +39,11 @@ recipe_sources:
     url: "https://www.demotivateur.fr/food/pizza-margherita-44674"
   - name: "Meilleur du Chef"
     url: "https://www.meilleurduchef.com/fr/recette/pizza-margherita.html"
+illustration: "/images/illustrations/pizza-margherita.webp"
+illustration_credit:
+  author: "Missvain"
+  license: "CC BY 4.0"
+  license_url: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_12.jpg"
 draft: false
 ---

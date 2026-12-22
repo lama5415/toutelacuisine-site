@@ -40,5 +40,11 @@ cuisine: "Espagnole"
 recipe_sources:
   - name: "Visit València"
     url: "https://www.visitvalencia.com/que-hacer-valencia/gastronomia/que-comer-valencia/receta-paella-valenciana"
+illustration: "/images/illustrations/paella-valencienne.webp"
+illustration_credit:
+  author: "Jan Harenburg"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:01_Paella_Valenciana_original.jpg"
 draft: false
 ---

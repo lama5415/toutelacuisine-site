@@ -74,6 +74,8 @@
     {{ end }}
   </div>
 
+  {{ partial "rating.html" . }}
+
   {{ with .Params.tags }}
   <div class="recipe-tags">
     {{ range . }}<a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/" class="chip">#{{ . }}</a>{{ end }}

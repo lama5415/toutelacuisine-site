@@ -4,6 +4,7 @@
 
 [build.environment]
   HUGO_VERSION = "0.163.3"
+  NODE_VERSION = "22"
 
 # Les pages du CMS ne doivent pas être mises en cache agressivement
 [[headers]]

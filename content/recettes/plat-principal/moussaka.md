@@ -41,5 +41,11 @@ cuisine: "Grecque"
 recipe_sources:
   - name: "Meilleur du Chef"
     url: "https://www.meilleurduchef.com/fr/recette/moussaka.html"
+illustration: "/images/illustrations/moussaka.webp"
+illustration_credit:
+  author: "Benoît Prieur"
+  license: "CC0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source: "https://commons.wikimedia.org/wiki/File:Moussaka_du_chef_%C3%A0_la_b%C3%A9chamel_gratin%C3%A9e_(Du_Conseil_%C3%A0_l%27assiette)_septembre_2021.jpg"
 draft: false
 ---

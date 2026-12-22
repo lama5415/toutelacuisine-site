@@ -37,5 +37,11 @@ recipe_sources:
     url: "https://www.demotivateur.fr/food/le-risotto-milanais-cremeux-et-raffine-pour-un-repas-ensoleille-facile-a-realiser-15324"
   - name: "Demotivateur Food (pour le vin)"
     url: "https://www.demotivateur.fr/food/risotto-aux-gambas-flambees-41928"
+illustration: "/images/illustrations/risotto-a-la-milanaise.webp"
+illustration_credit:
+  author: "Giorgio Minguzzi"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Risotto_allo_zafferano_(5515171837).jpg"
 draft: false
 ---
