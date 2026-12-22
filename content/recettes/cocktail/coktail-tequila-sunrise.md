@@ -17,6 +17,12 @@ recipe_id: 93
 slug: "coktail-tequila-sunrise"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/coktail-tequila-sunrise.webp"
+illustration_credit:
+  author: "Christian Benseler"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Tequila_sunrise_(12937660083).jpg"
 draft: false
 ---
 

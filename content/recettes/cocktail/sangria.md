@@ -17,6 +17,12 @@ recipe_id: 176
 slug: "sangria"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/sangria.webp"
+illustration_credit:
+  author: "Juan Emilio Prades Bel"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Sangria_afrutada.JPG"
 draft: false
 ---
 

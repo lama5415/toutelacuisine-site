@@ -17,6 +17,12 @@ recipe_id: 95
 slug: "coktail-mojito"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/coktail-mojito.webp"
+illustration_credit:
+  author: "Calpay"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Citrojito_Mojito.jpg"
 draft: false
 ---
 

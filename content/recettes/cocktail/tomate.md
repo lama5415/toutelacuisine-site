@@ -17,6 +17,12 @@ recipe_id: 181
 slug: "tomate"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/tomate.webp"
+illustration_credit:
+  author: "Leridant~commonswiki"
+  license: "CC BY-SA 2.5"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.5"
+  source: "https://commons.wikimedia.org/wiki/File:Dilution-grenadine.jpg"
 draft: false
 ---
 

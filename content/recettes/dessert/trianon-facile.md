@@ -17,6 +17,12 @@ recipe_id: 152
 slug: "trianon-facile"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/trianon-facile.webp"
+illustration_credit:
+  author: "N i c o l a"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Apple_Chocolate_Mousse_Pavlos_way--)_IMG_0444_(5468866047).jpg"
 draft: false
 ---
 

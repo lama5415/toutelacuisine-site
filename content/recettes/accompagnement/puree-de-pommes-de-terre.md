@@ -17,6 +17,12 @@ recipe_id: 248
 slug: "puree-de-pommes-de-terre-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/puree-de-pommes-de-terre.webp"
+illustration_credit:
+  author: "Guilhem Vellut"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Currywurst_with_mashed_potatoes_@_Le_Stube_@_Paris_(33503349964).jpg"
 draft: false
 ---
 

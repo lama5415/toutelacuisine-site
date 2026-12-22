@@ -17,6 +17,12 @@ recipe_id: 174
 slug: "bloody-mary"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/bloody-mary.webp"
+illustration_credit:
+  author: "William Clifford (williac)"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bloody_Mary.jpg"
 draft: false
 ---
 

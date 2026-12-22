@@ -17,6 +17,12 @@ recipe_id: 106
 slug: "gateau-roule"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/gateau-roule.webp"
+illustration_credit:
+  author: "Kolforn"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:-2016-04-07_Homemade_strawberry_swiss_roll,_Triningham.JPG"
 draft: false
 ---
 

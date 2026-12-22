@@ -17,6 +17,12 @@ recipe_id: 113
 slug: "cookies"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/cookies.webp"
+illustration_credit:
+  author: "Brigitte Tohm"
+  license: "CC0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source: "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_e_bolachas.jpg"
 draft: false
 ---
 

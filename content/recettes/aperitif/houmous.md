@@ -17,6 +17,12 @@ recipe_id: 37
 slug: "houmous"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/houmous.webp"
+illustration_credit:
+  author: "Ella Olsson"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Hummus_Dip_(30863436677).jpg"
 draft: false
 ---
 

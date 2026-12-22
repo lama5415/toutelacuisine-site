@@ -17,6 +17,12 @@ recipe_id: 70
 slug: "merveilles"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/merveilles.webp"
+illustration_credit:
+  author: "Marcin Floryan"
+  license: "CC BY 2.5"
+  license_url: "https://creativecommons.org/licenses/by/2.5"
+  source: "https://commons.wikimedia.org/wiki/File:Faworki_(plate).jpg"
 draft: false
 ---
 

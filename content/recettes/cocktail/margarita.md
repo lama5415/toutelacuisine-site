@@ -17,6 +17,12 @@ recipe_id: 126
 slug: "margarita"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/margarita.webp"
+illustration_credit:
+  author: "Rkolarsky"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Classic_margarita_with_Cointreau,_good_tequila_and_fresh_lime_juice.jpg"
 draft: false
 ---
 

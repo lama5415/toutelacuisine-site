@@ -17,6 +17,12 @@ recipe_id: 46
 slug: "pourpier-en-legume-saute"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/pourpier-en-legume-saute.webp"
+illustration_credit:
+  author: "Lemur12"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Glistrida_Greek_salad.JPG"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 36
 slug: "caviar-daubergine"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/caviar-daubergine.webp"
+illustration_credit:
+  author: "Charles Haynes"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Baba_Ganouj_(4009288211).jpg"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 161
 slug: "vin-chaud"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/vin-chaud.webp"
+illustration_credit:
+  author: "Angela Huster"
+  license: "CC0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source: "https://commons.wikimedia.org/wiki/File:Gl%C3%BChwein-Zubereitung.JPG"
 draft: false
 ---
 

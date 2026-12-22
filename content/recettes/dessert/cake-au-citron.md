@@ -17,6 +17,12 @@ recipe_id: 239
 slug: "cake-au-citron-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/cake-au-citron.webp"
+illustration_credit:
+  author: "Stacy"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Lemon_bundt_cake_(3),_January_2010.jpg"
 draft: false
 ---
 

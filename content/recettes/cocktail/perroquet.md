@@ -17,6 +17,12 @@ recipe_id: 182
 slug: "perroquet"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/perroquet.webp"
+illustration_credit:
+  author: "Gloria"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Diabolo_menthe_%C3%A0_Montmartre_(7499547216).jpg"
 draft: false
 ---
 

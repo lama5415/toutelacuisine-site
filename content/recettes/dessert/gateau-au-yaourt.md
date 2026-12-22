@@ -17,6 +17,12 @@ recipe_id: 71
 slug: "gateau-au-yaourt"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/gateau-au-yaourt.webp"
+illustration_credit:
+  author: "Famartin"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:2020-04-23_19_14_35_Freshly_baked_pound_cake_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"
 draft: false
 ---
 

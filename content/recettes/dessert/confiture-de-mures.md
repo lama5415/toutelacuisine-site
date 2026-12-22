@@ -17,6 +17,12 @@ recipe_id: 144
 slug: "confiture-de-mures"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/confiture-de-mures.webp"
+illustration_credit:
+  author: "Ssofija"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BB%D0%B0%D1%82%D0%BA%D0%BE_%D0%BE%D0%B4_%D0%BA%D0%B0%D0%BF%D0%B8%D0%BD%D0%B8_03.jpg"
 draft: false
 ---
 

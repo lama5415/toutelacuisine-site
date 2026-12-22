@@ -17,6 +17,12 @@ recipe_id: 328
 slug: "soupe-de-courgettes-rapide-facon-valettes-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/soupe-de-courgettes-rapide-facon-valettes.webp"
+illustration_credit:
+  author: "Tiia Monto"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Pea_soup_2.jpg"
 draft: false
 ---
 

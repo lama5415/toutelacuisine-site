@@ -17,6 +17,12 @@ recipe_id: 178
 slug: "tequila-sunrise"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/tequila-sunrise.webp"
+illustration_credit:
+  author: "Benjamin Nussbaum"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Tequila_Sunrise_(2411086102).jpg"
 draft: false
 ---
 

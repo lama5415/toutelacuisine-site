@@ -17,6 +17,12 @@ recipe_id: 60
 slug: "omelette-nature"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/omelette-nature.webp"
+illustration_credit:
+  author: "Renee Comet"
+  license: "Domaine public"
+  license_url: ""
+  source: "https://commons.wikimedia.org/wiki/File:FoodOmelete.jpg"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 259
 slug: "pain-surprise-facile"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/pain-surprise-facile.webp"
+illustration_credit:
+  author: "Payton Walton"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Canapes_and_finger_sandwiches._High_Tea_at_the_Savoy_Hotel.jpg"
 draft: false
 ---
 

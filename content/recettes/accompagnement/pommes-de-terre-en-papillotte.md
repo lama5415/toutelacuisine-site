@@ -17,6 +17,12 @@ recipe_id: 131
 slug: "pommes-de-terre-en-papillotte"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/pommes-de-terre-en-papillotte.webp"
+illustration_credit:
+  author: "Alana G Kelly"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Baked_Potatos.jpg"
 draft: false
 ---
 

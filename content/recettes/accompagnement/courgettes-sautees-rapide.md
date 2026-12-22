@@ -17,6 +17,12 @@ recipe_id: 132
 slug: "courgettes-sautees-rapide"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/courgettes-sautees-rapide.webp"
+illustration_credit:
+  author: "Popo le Chien"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Concia_di_zucchine.jpg"
 draft: false
 ---
 

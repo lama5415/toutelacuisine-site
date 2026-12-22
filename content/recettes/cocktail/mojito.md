@@ -17,6 +17,12 @@ recipe_id: 179
 slug: "mojito"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/mojito.webp"
+illustration_credit:
+  author: "Dktue"
+  license: "CC0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  source: "https://commons.wikimedia.org/wiki/File:Mojito_mit_Teelicht_im_Collegium_in_T%C3%BCbingen.jpg"
 draft: false
 ---
 

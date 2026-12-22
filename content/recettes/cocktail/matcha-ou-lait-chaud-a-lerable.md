@@ -17,6 +17,12 @@ recipe_id: 193
 slug: "matcha-ou-lait-chaud-a-lerable"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/matcha-ou-lait-chaud-a-lerable.webp"
+illustration_credit:
+  author: "Theo Crazzolara"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Hot_Chocolate_with_Cinnamon_(40792838441).jpg"
 draft: false
 ---
 

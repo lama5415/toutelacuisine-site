@@ -17,6 +17,12 @@ recipe_id: 268
 slug: "tomates-a-la-provencale-au-four-1"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/tomates-a-la-provencale-au-four.webp"
+illustration_credit:
+  author: "Véronique PAGNIER"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Tomates_farcies.jpg"
 draft: false
 ---
 

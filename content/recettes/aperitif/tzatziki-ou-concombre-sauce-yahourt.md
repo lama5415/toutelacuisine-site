@@ -17,6 +17,12 @@ recipe_id: 116
 slug: "tzatziki-ou-concombre-sauce-yahourt"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/tzatziki-ou-concombre-sauce-yahourt.webp"
+illustration_credit:
+  author: "Nikodem Nijaki"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Tzatziki_IMGP1480.jpg"
 draft: false
 ---
 

@@ -17,6 +17,12 @@ recipe_id: 177
 slug: "caipirinha"
 image_original: ""
 image_thumb: ""
+illustration: "/images/illustrations/caipirinha.webp"
+illustration_credit:
+  author: "turismobahia"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Ilh%C3%A9us-Ba._Foto-_Gabriel_Carvalho_-_Setur_-_7741936040.jpg"
 draft: false
 ---
 
