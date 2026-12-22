@@ -1,0 +1,10 @@
+{{- /* "1 h 15", "20 minutes", "35 mn" → durée ISO 8601. Les durées floues ou avec repos ("20 minutes + 1 nuit") renvoient "". */ -}}
+{{- $s := lower . | replaceRE `environ|\.` "" | replaceRE `\bune\b` "1" | strings.TrimSpace -}}
+{{- $out := "" -}}
+{{- with findRESubmatch `^(\d+)\s*(?:minutes?|min|mn)$` $s }}{{ $m := int (index (index . 0) 1) }}{{ if gt $m 0 }}{{ $out = printf "PT%dM" $m }}{{ end }}{{ end -}}
+{{- with findRESubmatch `^(\d+)\s*(?:heures?|h)\s*(\d*)$` $s -}}
+  {{- $g := index . 0 -}}
+  {{- $out = printf "PT%sH" (index $g 1) -}}
+  {{- with index $g 2 }}{{ $out = printf "%s%sM" $out . }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

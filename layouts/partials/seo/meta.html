@@ -1,0 +1,52 @@
+{{- $desc := partial "seo/description.html" . -}}
+{{- $isRecipe := and .IsPage (eq .Section "recettes") -}}
+{{- $img := dict "path" "" "res" false -}}
+{{- if $isRecipe }}{{ $img = partial "seo/image.html" . }}{{ end -}}
+{{- $share := "" -}}
+{{- $w := 0 }}{{ $h := 0 -}}
+{{- with $img.res -}}
+  {{- if and (ge .Width 600) (ge .Height 315) -}}
+    {{- $j := .Fill "1200x630 jpg q80" }}{{ $share = $j.Permalink }}{{ $w = $j.Width }}{{ $h = $j.Height -}}
+  {{- else }}{{ $share = $img.path | absURL }}{{ $w = .Width }}{{ $h = .Height }}{{ end -}}
+{{- else }}{{ with $img.path }}{{ $share = . | absURL }}{{ end }}{{ end -}}
+{{- if not $share }}{{ with resources.Get "/images/design/accueil.webp" }}{{ $j := .Fill "1200x630 jpg q80" }}{{ $share = $j.Permalink }}{{ $w = $j.Width }}{{ $h = $j.Height }}{{ end }}{{ end }}
+  <meta name="description" content="{{ $desc }}">
+  {{- if or .IsPage .IsHome }}
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  {{- end }}
+  <meta property="og:site_name" content="Toute La Cuisine">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:type" content="{{ if $isRecipe }}article{{ else }}website{{ end }}">
+  <meta property="og:title" content="{{ if .IsHome }}Toute La Cuisine{{ else }}{{ .Title }}{{ end }}">
+  <meta property="og:description" content="{{ $desc }}">
+  {{- with $share }}
+  <meta property="og:image" content="{{ . }}">
+  {{- if $w }}
+  <meta property="og:image:width" content="{{ $w }}">
+  <meta property="og:image:height" content="{{ $h }}">
+  {{- end }}
+  <meta name="twitter:card" content="{{ if ge $w 600 }}summary_large_image{{ else }}summary{{ end }}">
+  {{- end }}
+{{- if $isRecipe -}}
+  {{- $p := partial "seo/recipe-parts.html" . -}}
+  {{- $steps := slice -}}
+  {{- range $p.steps }}{{ $steps = $steps | append (dict "@type" "HowToStep" "text" .) }}{{ end -}}
+  {{- $author := dict "@type" "Organization" "name" "Toute La Cuisine" -}}
+  {{- with .Params.author }}{{ if ne . "Toute La Cuisine" }}{{ $author = dict "@type" "Person" "name" . }}{{ with $.Params.author_link }}{{ $author = merge $author (dict "url" (. | absURL)) }}{{ end }}{{ end }}{{ end -}}
+  {{- $r := dict "@context" "https://schema.org" "@type" "Recipe" "name" .Title "description" $desc "url" .Permalink "inLanguage" "fr" "author" $author "recipeIngredient" $p.ingredients "recipeInstructions" $steps -}}
+  {{- if not .Date.IsZero }}{{ $r = merge $r (dict "datePublished" (.Date.Format "2006-01-02")) }}{{ end -}}
+  {{- with $img.path -}}
+    {{- $images := slice (. | absURL) -}}
+    {{- if and $share (ne $share (. | absURL)) }}{{ $images = $images | append $share }}{{ end -}}
+    {{- $r = merge $r (dict "image" $images) -}}
+  {{- end -}}
+  {{- with .Params.prep_time }}{{ with partial "seo/duration.html" . }}{{ $r = merge $r (dict "prepTime" .) }}{{ end }}{{ end -}}
+  {{- with .Params.cook_time }}{{ with partial "seo/duration.html" . }}{{ $r = merge $r (dict "cookTime" .) }}{{ end }}{{ end -}}
+  {{- with .Params.serves }}{{ $r = merge $r (dict "recipeYield" .) }}{{ end -}}
+  {{- with index (.Params.categories | default slice) 0 }}{{ $r = merge $r (dict "recipeCategory" .) }}{{ end -}}
+  {{- with .Params.tags }}{{ $r = merge $r (dict "keywords" (delimit . ", ")) }}{{ end }}
+  <script type="application/ld+json">{{ $r | jsonify | safeJS }}</script>
+{{- else if .IsHome }}
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" "Toute La Cuisine" "alternateName" "TouteLaCuisine.com" "url" .Permalink | jsonify | safeJS }}</script>
+{{- end }}

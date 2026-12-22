@@ -1,0 +1,17 @@
+{{- /* Ingrédients et étapes en texte brut, pour les deux formats de recettes. */ -}}
+{{- $ing := slice -}}{{- $steps := slice -}}
+{{- if .Params.ingredients -}}
+  {{- range .Params.ingredients }}{{ $ing = $ing | append . }}{{ end -}}
+  {{- range .Params.steps }}{{ with .text }}{{ $steps = $steps | append . }}{{ end }}{{ end -}}
+{{- else -}}
+  {{- $parts := split .Content "</h2>" -}}
+  {{- if ge (len $parts) 3 -}}
+    {{- range findRESubmatch `(?s)<(?:li|p)>(.*?)(?:</li>|</p>|<ul>)` (index $parts 1) -}}
+      {{- $t := index . 1 | plainify | htmlUnescape | strings.TrimSpace }}{{ with $t }}{{ $ing = $ing | append . }}{{ end -}}
+    {{- end -}}
+    {{- range findRESubmatch `(?s)<(?:li|p)>(.*?)(?:</li>|</p>|<ul>)` (index $parts 2) -}}
+      {{- $t := index . 1 | plainify | htmlUnescape | strings.TrimSpace }}{{ with $t }}{{ $steps = $steps | append . }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return dict "ingredients" $ing "steps" $steps -}}
