@@ -1,0 +1,18 @@
+{{- /* Description propre à chaque page (résultats Google et partages). */ -}}
+{{- $d := site.Params.description -}}
+{{- if .Description }}{{ $d = .Description }}
+{{- else if and .IsPage (eq .Section "recettes") -}}
+  {{- $infos := slice -}}
+  {{- with .Params.prep_time }}{{ if lt (len .) 40 }}{{ $infos = $infos | append (printf "préparation %s" (lower . | strings.TrimSuffix ".")) }}{{ end }}{{ end -}}
+  {{- with .Params.cook_time }}{{ if and (lt (len .) 25) (not (findRE `^0|cuisson|frigo|réfrig|macération` .)) }}{{ $infos = $infos | append (printf "cuisson %s" (lower . | strings.TrimSuffix ".")) }}{{ end }}{{ end -}}
+  {{- with .Params.serves }}{{ with findRE `\d+(?:\s*(?:à|ou|-)\s*\d+)?\s+personnes?` (lower .) 1 }}{{ $infos = $infos | append (printf "pour %s" (index . 0)) }}{{ end }}{{ end -}}
+  {{- $d = printf "La recette « %s »" .Title -}}
+  {{- with $infos }}{{ $d = printf "%s : %s" $d (delimit . ", ") }}{{ end -}}
+  {{- $d = printf "%s. Ingrédients et préparation étape par étape." $d -}}
+{{- else if eq .Kind "term" -}}
+  {{- $n := len .Pages -}}
+  {{- $d = printf "%s : %d recette%s à découvrir sur Toute La Cuisine, avec ingrédients et préparation." .Title $n (cond (gt $n 1) "s" "") -}}
+{{- else if and .IsPage (eq .Section "users") (where site.RegularPages "Params.author" .Title) -}}
+  {{- $d = printf "Les recettes de cuisine partagées par %s sur Toute La Cuisine." .Title -}}
+{{- end -}}
+{{- return $d -}}

@@ -39,3 +39,10 @@ markup:
   goldmark:
     renderer:
       unsafe: false
+
+# static/images est aussi lu comme "asset" pour fabriquer les vignettes de partage
+module:
+  mounts:
+    - { source: 'assets', target: 'assets' }
+    - { source: 'static/images', target: 'assets/images' }
+    - { source: 'static', target: 'static' }

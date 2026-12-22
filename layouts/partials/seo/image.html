@@ -1,0 +1,12 @@
+{{- /* Photo de la recette : renvoie dict "path" (chemin du site) et "res" (ressource, ou nil). */ -}}
+{{- $path := "" -}}
+{{- with .Params.image }}{{ $path = . }}{{ else }}
+  {{- with .Params.image_original }}{{ $path = printf "/images/recettes/%s" . }}{{ else }}
+    {{- with .Params.image_thumb }}{{ $path = printf "/images/recettes/thumbs/%s" . }}{{ else }}
+      {{- with .Params.illustration }}{{ $path = . }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $res := false -}}
+{{- if hasPrefix $path "/images/" }}{{ with resources.Get $path }}{{ $res = . }}{{ end }}{{ end -}}
+{{- return dict "path" $path "res" $res -}}
