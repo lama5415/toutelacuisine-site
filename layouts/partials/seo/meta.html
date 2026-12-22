@@ -45,6 +45,7 @@
   {{- with .Params.cook_time }}{{ with partial "seo/duration.html" . }}{{ $r = merge $r (dict "cookTime" .) }}{{ end }}{{ end -}}
   {{- with .Params.serves }}{{ $r = merge $r (dict "recipeYield" .) }}{{ end -}}
   {{- with index (.Params.categories | default slice) 0 }}{{ $r = merge $r (dict "recipeCategory" .) }}{{ end -}}
+  {{- with .Params.cuisine }}{{ $r = merge $r (dict "recipeCuisine" .) }}{{ end -}}
   {{- with .Params.tags }}{{ $r = merge $r (dict "keywords" (delimit . ", ")) }}{{ end }}
   <script type="application/ld+json">{{ $r | jsonify | safeJS }}</script>
 {{- else if .IsHome }}
