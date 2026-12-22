@@ -525,6 +525,8 @@ a:hover { text-decoration: underline; }
 .recipe-content ul { padding-left: 1.25rem; margin-bottom: 1rem; }
 .recipe-content li { margin-bottom: 0.25rem; }
 .recipe-content p { margin-bottom: 1rem; }
+.recipe-content > ol { padding-left: 1.5rem; margin-bottom: 0.5rem; }
+.recipe-content > ol > li::marker { color: var(--vert); font-weight: 700; }
 
 .recipe-content figure { margin: 0 0 1.5rem; }
 .recipe-content figcaption { font-size: 0.85rem; color: var(--text-muted); margin-top: 0.4rem; }

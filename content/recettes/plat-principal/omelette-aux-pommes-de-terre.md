@@ -35,7 +35,7 @@ draft: false
 ## Préparation
 
 Eplucher les pommes de terre, les couper en rondelles et les faire revenir dans une poêle avec un peu d'huile.
-Battre les oeufs en omelette et les verser sur les pommes de terre
-et laisser cuire pendant 5 ou 10 minutes selon votre goût.
-Vous pouvez décorer ce plat avec du persil hâché et le servir avec une salade verte.
 
+Battre les oeufs en omelette et les verser sur les pommes de terre et laisser cuire pendant 5 ou 10 minutes selon votre goût.
+
+Vous pouvez décorer ce plat avec du persil hâché et le servir avec une salade verte.

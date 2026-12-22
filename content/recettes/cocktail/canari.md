@@ -28,12 +28,11 @@ draft: false
 
 ## Ingrédients
 
-- 2
-- 5 cl de pastis; 1
-- 5 cl de sirop de citron; Eau
+- 2,5 cl de pastis
+- 1,5 cl de sirop de citron
+- eau
 
 
 ## Préparation
 
 Mélanger le sirop et le pastis dans un verre à pastis. Ajouter de l'eau. Boire avec modération.
-

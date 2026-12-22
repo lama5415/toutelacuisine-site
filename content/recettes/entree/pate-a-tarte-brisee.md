@@ -37,5 +37,7 @@ draft: false
 ## Préparation
 
 Verser la farine dans un récipient et faire un puit pour mettre le beurre fondu. Ajouter le sel et mélanger le tout.
-Verser un peu d'eau et mélanger rapidement pour obtenir une boule qui se détache des parois.Etaler la pâte obtenue avec un rouleau à patisserie ou une bouteille.
 
+Verser un peu d'eau et mélanger rapidement pour obtenir une boule qui se détache des parois.
+
+Etaler la pâte obtenue avec un rouleau à patisserie ou une bouteille.

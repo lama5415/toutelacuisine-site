@@ -38,5 +38,5 @@ draft: false
 ## Préparation
 
 Mettez la farine dans une casserole et diluez la avec deux cuillères à soupe de lait.
-Mettez la casserole sur un feu très très doux et tournez sans interruption. A mesure que le mélange épaissit, rajoutez le lait jusqu'à obtenir une sauce pas trop épaisse. Ajoutez un morceau de beurre. Salez, poivrez.
 
+Mettez la casserole sur un feu très très doux et tournez sans interruption. A mesure que le mélange épaissit, rajoutez le lait jusqu'à obtenir une sauce pas trop épaisse. Ajoutez un morceau de beurre. Salez, poivrez.

@@ -35,5 +35,8 @@ draft: false
 
 ## Préparation
 
-Faire cuire les champignons dans une poêle et mélanger la crème fraiche.Pendant ce temps, couper le filet de dinde en petits morceaux et le faire revenir. Rajouter la crème fraiche et les champignons.Mélanger avec le riz et c'est prêt. (Le riz on l'a déjà fait cuire)
+Faire cuire les champignons dans une poêle et mélanger la crème fraiche.
 
+Pendant ce temps, couper le filet de dinde en petits morceaux et le faire revenir. Rajouter la crème fraiche et les champignons.
+
+Mélanger avec le riz et c'est prêt. (Le riz on l'a déjà fait cuire)

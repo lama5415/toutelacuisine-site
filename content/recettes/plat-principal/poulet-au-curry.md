@@ -41,5 +41,6 @@ draft: false
 - Ajouter une échalote coupée en petits morceaux puis 2 bonnes cuillères à café de curry .
 - Mélanger. Laissser cuire le poulet.
 - Au bout d'une vingtaine de minutes mettre un verre de vin blanc.
-- Dix minutes avant la fin de la cuisson ajouter une petite brique de crème fraiche sur feu doux.Ce plat se déguste, de préférence, avec du riz nature.
+- Dix minutes avant la fin de la cuisson ajouter une petite brique de crème fraiche sur feu doux.
 
+Ce plat se déguste, de préférence, avec du riz nature.

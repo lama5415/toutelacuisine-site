@@ -41,6 +41,13 @@ draft: false
 ## Préparation
 
 Râpez le concombre, et mettez le à égoutter dans une passoire 15 minutes.
-Pendant ce temps, écrasez l'ail. Hachez finement la menthe et le coriandre.
-Dans un saladier, mettez les yaourts, le concombre, l'ail écrasé, le jus du citron, la menthe, la coriandre, le sel et le poivre. Mélangez le tout.Mettez au frais pendant au moins 1 heure.Servir bien frais avec du pain pita ou tel quel en entrée.Vous pouvez également le servir en apéritif avec des légumes frais (carotte, radis, choux fleur, ...) coupées en bâtonnets à tremper dedans !
 
+Pendant ce temps, écrasez l'ail. Hachez finement la menthe et le coriandre.
+
+Dans un saladier, mettez les yaourts, le concombre, l'ail écrasé, le jus du citron, la menthe, la coriandre, le sel et le poivre. Mélangez le tout.
+
+Mettez au frais pendant au moins 1 heure.
+
+Servir bien frais avec du pain pita ou tel quel en entrée.
+
+Vous pouvez également le servir en apéritif avec des légumes frais (carotte, radis, choux fleur, ...) coupées en bâtonnets à tremper dedans !

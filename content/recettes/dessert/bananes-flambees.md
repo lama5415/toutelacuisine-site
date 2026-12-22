@@ -37,5 +37,8 @@ draft: false
 
 ## Préparation
 
-Épluchez les bananes et coupez-les en deux dans le sens de longueur.Faites fondre le beurre dans une poêle. Faites cuire les bananes 2 à 3 minutes sur chaque face.Ajoutez le sucre et le rhum et montez le feu. Faites flamber et servez immédiatement avec une boule de glace!
+Épluchez les bananes et coupez-les en deux dans le sens de longueur.
 
+Faites fondre le beurre dans une poêle. Faites cuire les bananes 2 à 3 minutes sur chaque face.
+
+Ajoutez le sucre et le rhum et montez le feu. Faites flamber et servez immédiatement avec une boule de glace!

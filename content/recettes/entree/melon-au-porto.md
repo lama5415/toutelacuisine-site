@@ -35,6 +35,7 @@ draft: false
 ## Préparation
 
 Découper chacun des melons en deux parties égales. Retirer les pépins à l'aide d'une petite cuillère.
-Avec un couteau faites quelques entailles dans la chair du melon. Verser le porto dans chacunes des moitiés de melon. Grâce aux entailles, le porto va pénétrer plus facilement dans le melon.
-Mettez au réfrigérateur 30 minutes avant de déguster.
 
+Avec un couteau faites quelques entailles dans la chair du melon. Verser le porto dans chacunes des moitiés de melon. Grâce aux entailles, le porto va pénétrer plus facilement dans le melon.
+
+Mettez au réfrigérateur 30 minutes avant de déguster.

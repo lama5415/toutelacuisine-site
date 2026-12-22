@@ -35,6 +35,8 @@ draft: false
 
 ## Préparation
 
-Mélangez tous les ingrédients et mixez les avec 6 glaçons. Cela donnera un mélange onctueux dû à la glace pilée. Si jamais vous voulez quelque chose d'encore plus onctueux, vous pouvez ajouter un peu de crème fraîche.Pour la déco du verre, vous pouvez utiliser un carré d'ananas, ou une cerise confite, ou même les feuilles de l'ananas !
-A consommer avec modération !
+Mélangez tous les ingrédients et mixez les avec 6 glaçons. Cela donnera un mélange onctueux dû à la glace pilée. Si jamais vous voulez quelque chose d'encore plus onctueux, vous pouvez ajouter un peu de crème fraîche.
 
+Pour la déco du verre, vous pouvez utiliser un carré d'ananas, ou une cerise confite, ou même les feuilles de l'ananas !
+
+A consommer avec modération !

@@ -40,6 +40,8 @@ draft: false
 
 ## Préparation
 
-Preparez le bloody mary dans un shaker. Agiter les ingrédients  avec des glaçons, afin de refroidir mais sans diluer. Verser dans le verre, puis ajouter à votre gout le sel de céleri, sel et poivre. Vous pouvez, pour la déco, utiliser une tige de céleri et meme, une rondelle de citron!
-A consommer avec modération !
+Preparez le bloody mary dans un shaker. Agiter les ingrédients  avec des glaçons, afin de refroidir mais sans diluer. Verser dans le verre, puis ajouter à votre gout le sel de céleri, sel et poivre.
 
+Vous pouvez, pour la déco, utiliser une tige de céleri et meme, une rondelle de citron!
+
+A consommer avec modération !

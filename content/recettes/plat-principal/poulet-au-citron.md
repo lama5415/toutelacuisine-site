@@ -42,9 +42,15 @@ draft: false
 ## Préparation
 
 Découpez les blancs de poulet en lanières d'environ 1 cm.
-Émincez finement l'oignon, l'ail.
-Pressez le citron.
-Faites chauffez l'huile dans une poêle. Faites revenir le poulet, l'ail, les oignons, le paprika à feu vif pendant 10 minutes. Tournez souvent.
-Hachez finement le persil.
-Un fois que les blancs de poulets sont dorés, ajoutez le jus de citron et le persil. Laissez cuire 2 minutes. Salez, poivrez à votre convenance.Vous pouvez déguster ce plat avec du riz ou des pommes de terre sautées.
 
+Émincez finement l'oignon, l'ail.
+
+Pressez le citron.
+
+Faites chauffez l'huile dans une poêle. Faites revenir le poulet, l'ail, les oignons, le paprika à feu vif pendant 10 minutes. Tournez souvent.
+
+Hachez finement le persil.
+
+Un fois que les blancs de poulets sont dorés, ajoutez le jus de citron et le persil. Laissez cuire 2 minutes. Salez, poivrez à votre convenance.
+
+Vous pouvez déguster ce plat avec du riz ou des pommes de terre sautées.

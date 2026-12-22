@@ -37,5 +37,8 @@ draft: false
 
 ## Préparation
 
-Mélanger la farine, la levure et le sel dans un saladier.Faire un puit au milieu et y casser l'œuf. Mélanger avec le fouet en ajoutant l'eau petit à petit jusqu'à obtenir une pâte, homogène, fluide mais assez épaisse. En respectant les proportions données, la pâte devrait avoir la bonne consistance.Laisser reposer avant utilisation.
+Mélanger la farine, la levure et le sel dans un saladier.
 
+Faire un puit au milieu et y casser l'œuf. Mélanger avec le fouet en ajoutant l'eau petit à petit jusqu'à obtenir une pâte, homogène, fluide mais assez épaisse. En respectant les proportions données, la pâte devrait avoir la bonne consistance.
+
+Laisser reposer avant utilisation.

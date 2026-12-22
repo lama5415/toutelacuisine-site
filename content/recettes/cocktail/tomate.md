@@ -28,12 +28,11 @@ draft: false
 
 ## Ingrédients
 
-- 2
-- 5 cl de pastis; 1
-- 5 cl de sirop de grenadine; eau
+- 2,5 cl de pastis
+- 1,5 cl de sirop de grenadine
+- eau
 
 
 ## Préparation
 
 Verser le pastis puis le sirop de grenadine dans un verre. Ajouter de l'eau. Servir frais avec des glaçons. Boire avec modération.
-

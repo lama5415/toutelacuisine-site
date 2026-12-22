@@ -39,5 +39,10 @@ draft: false
 
 ## Préparation
 
-Faire revenir les échalottes et les andouillettes dans un peu de beurre, à feu doux, pendant environ un quart d'heure.Lorsque les andouillettes sont dorées, ajouter le vin blanc et laisser cuire encore 5 minutes.Baisser le feu, incorporer la crème fraiche et la moutarde. Saler, poivrer et faire chauffer 5 minutes de plus.Servir chaud, avec des pommes de terre sautées et une salade.
+Faire revenir les échalottes et les andouillettes dans un peu de beurre, à feu doux, pendant environ un quart d'heure.
 
+Lorsque les andouillettes sont dorées, ajouter le vin blanc et laisser cuire encore 5 minutes.
+
+Baisser le feu, incorporer la crème fraiche et la moutarde. Saler, poivrer et faire chauffer 5 minutes de plus.
+
+Servir chaud, avec des pommes de terre sautées et une salade.

@@ -34,10 +34,7 @@ draft: false
 - haricot vert
 - ail
 - thym
-- épices(gingembre
-- cumin
-- curcuma
-- en poudre)
+- épices (gingembre, cumin, curcuma en poudre)
 
 
 ## Préparation
@@ -48,5 +45,10 @@ draft: false
 - Faire revenir dans une poëlle l'oignon dans un peu d'huile.
 - Ajouter une cuillère à café de gingembre, une cuillère à café de cumin, et une demi cuillère à café de curcuma.
 - Mettre ensuite les tomates. Saupoudrer de thym. Laisser cuire quelques minutes.
-- Ajouter les légumes blanchis.On peut décorer le plat avec quelques branches de coriandre fraiche hachées menues.Ce plat accompagne le riz blanc nature.D'autres légumes peuvent être utilisés : aubergine, choux fleur, courgette, petits pois...
+- Ajouter les légumes blanchis.
 
+On peut décorer le plat avec quelques branches de coriandre fraiche hachées menues.
+
+Ce plat accompagne le riz blanc nature.
+
+D'autres légumes peuvent être utilisés : aubergine, choux fleur, courgette, petits pois...

@@ -37,6 +37,9 @@ draft: false
 ## Préparation
 
 Coupez les bananes en morceaux.
-Mixez les morceaux de bananes, le lait (frais de préférence), le sucre et les glaçons jusqu'à obtenir un mélange liquide et homogène.
-Versez dans deux grands verres.C'est prêt !
 
+Mixez les morceaux de bananes, le lait (frais de préférence), le sucre et les glaçons jusqu'à obtenir un mélange liquide et homogène.
+
+Versez dans deux grands verres.
+
+C'est prêt !

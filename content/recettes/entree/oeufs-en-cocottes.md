@@ -37,5 +37,10 @@ draft: false
 
 ## Préparation
 
-Préchauffer le four à 240° (thermostat 8).Pendant ce temps, beurrer 6 petits ramequins. Casser un oeuf dans chacun d'eux. Recouvrir d'une ou deux cuillères de crème fraiche. Assaisoner de sel, de poivre et de noix de muscade.Disposer les ramequins dans un plat allant au four. Verser de l'eau dans ce plat, sur une hauteur de 2 cm.Faire cuire au bain marie à four chaud pendant 8 à 10 minutes.
+Préchauffer le four à 240° (thermostat 8).
 
+Pendant ce temps, beurrer 6 petits ramequins. Casser un oeuf dans chacun d'eux. Recouvrir d'une ou deux cuillères de crème fraiche. Assaisoner de sel, de poivre et de noix de muscade.
+
+Disposer les ramequins dans un plat allant au four. Verser de l'eau dans ce plat, sur une hauteur de 2 cm.
+
+Faire cuire au bain marie à four chaud pendant 8 à 10 minutes.

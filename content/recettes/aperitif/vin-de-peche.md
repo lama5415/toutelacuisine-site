@@ -37,8 +37,14 @@ draft: false
 ## Préparation
 
 Dans un récipient ou grand bocal, y mettre:
+
 - 1 litre de vin rosé
 - 70 feuilles de pêche
 - 30 morceaux de sucre
-- 1 verre d'eau de vie (environ 10 centilitres)Faire macérer 2 mois dans un endroit au frais, mais pas au frigo.Filtrer.A déguster avec modération...
+- 1 verre d'eau de vie (environ 10 centilitres)
 
+Faire macérer 2 mois dans un endroit au frais, mais pas au frigo.
+
+Filtrer.
+
+A déguster avec modération...

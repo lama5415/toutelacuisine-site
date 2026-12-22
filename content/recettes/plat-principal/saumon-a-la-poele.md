@@ -41,5 +41,10 @@ draft: false
 - Faire dorer la deuxième face.
 - Dès que les morceaux sont un peu colorés, les tourner à nouveau.
 - Remettre le couvercle.
-- Finir la cuisson en baissant le feu.L'avantage de couvrir la poêle d'un couvercle c'est d'éviter les projections de gras, tout en donnant du moelleux à la chair.Le degré de cuisson se repère par la coloration de la chair qui blanchit sur la tranche. Le saumon se consomme cuit "à point".Le plat peut s'accompagner de pâtes fraîches natures, de riz nature, d'épinards... avec une tranche de citron.
+- Finir la cuisson en baissant le feu.
 
+L'avantage de couvrir la poêle d'un couvercle c'est d'éviter les projections de gras, tout en donnant du moelleux à la chair.
+
+Le degré de cuisson se repère par la coloration de la chair qui blanchit sur la tranche. Le saumon se consomme cuit "à point".
+
+Le plat peut s'accompagner de pâtes fraîches natures, de riz nature, d'épinards... avec une tranche de citron.

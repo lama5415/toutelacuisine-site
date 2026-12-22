@@ -30,4 +30,3 @@ draft: false
 ## Préparation
 
 Verser le sirop de grenadine puis la limonade. Compléter avec la bière.
-

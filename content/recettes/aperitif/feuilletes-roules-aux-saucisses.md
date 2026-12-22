@@ -31,5 +31,12 @@ draft: false
 
 ## Préparation
 
-Dérouler la pâte sur le plan de travail et la badigeonner de moutarde.Découper des bandes de pâte d'une largeur suffisante pour enrouler chaque saucisse sur un tour et demi.Découper ensuite les rouleaux de saucisses obtenus, en faisant des rondelles de 2 cm environ.Disposer ces rondelles sur du papier sulfurisé et enfourner à four chaud à 180°Au bout d'un quart d'heure, les rondelles commencent à prendre une belle couleur, elles sont cuites.
+Dérouler la pâte sur le plan de travail et la badigeonner de moutarde.
 
+Découper des bandes de pâte d'une largeur suffisante pour enrouler chaque saucisse sur un tour et demi.
+
+Découper ensuite les rouleaux de saucisses obtenus, en faisant des rondelles de 2 cm environ.
+
+Disposer ces rondelles sur du papier sulfurisé et enfourner à four chaud à 180°
+
+Au bout d'un quart d'heure, les rondelles commencent à prendre une belle couleur, elles sont cuites.

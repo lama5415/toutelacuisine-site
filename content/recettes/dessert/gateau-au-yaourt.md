@@ -42,9 +42,13 @@ draft: false
 ## Préparation
 
 Battez les œufs avec le sucre jusqu'à ce que le mélange blanchisse.
-Ajoutez alternativement la farine et l'huile. Bien mélangez pour obtenir une pâte homogène.
-Ajoutez une petite pincée de sel, la vanille, la levure, pour finir avec le rhum.
-Bien mélangez à nouveau et ajoutez la levure.
-Beurrez un moule à manqué et versez y la préparation.
-Mettre à four chaud thermostat 6 pendant 30 minutes. Pour vérifier la cuisson, plantez une lame de couteau dans le gâteau, si celle-ci ressort propre, c'est cuit !
 
+Ajoutez alternativement la farine et l'huile. Bien mélangez pour obtenir une pâte homogène.
+
+Ajoutez une petite pincée de sel, la vanille, la levure, pour finir avec le rhum.
+
+Bien mélangez à nouveau et ajoutez la levure.
+
+Beurrez un moule à manqué et versez y la préparation.
+
+Mettre à four chaud thermostat 6 pendant 30 minutes. Pour vérifier la cuisson, plantez une lame de couteau dans le gâteau, si celle-ci ressort propre, c'est cuit !

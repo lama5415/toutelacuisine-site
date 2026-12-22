@@ -36,5 +36,12 @@ draft: false
 
 ## Préparation
 
-Laver puis couper en petits morceaux les aubergines et le poivron et les faire revenir dans de l'huile d'olives pendant 10 minutes.Ajouter les courgettes coupées en petits morceaux et faire cuirele mélange pendant 15 minutes.Puis ajouter les tomates pelées, mélanger. Saler, poivrer et ajouter le thym et le romarin.Laisser cuire à feu doux pendant encore 1 heure ou plus.Servir chaud, tiède ou froid selon la saison
+Laver puis couper en petits morceaux les aubergines et le poivron et les faire revenir dans de l'huile d'olives pendant 10 minutes.
 
+Ajouter les courgettes coupées en petits morceaux et faire cuirele mélange pendant 15 minutes.
+
+Puis ajouter les tomates pelées, mélanger. Saler, poivrer et ajouter le thym et le romarin.
+
+Laisser cuire à feu doux pendant encore 1 heure ou plus.
+
+Servir chaud, tiède ou froid selon la saison

@@ -43,4 +43,3 @@ draft: false
 - Laisser cuire 7 minutes à gros bouillons.  La confiture doit former une perle lorsqu'on fait tomber une goutte de la cuillère.
 - Mettre la confiture dans des pots préalablement ébouillantés.
 - Visser les couvercles des pots que vous retournez.
-

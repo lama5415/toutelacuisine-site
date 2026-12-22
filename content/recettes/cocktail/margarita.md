@@ -36,5 +36,5 @@ draft: false
 ## Préparation
 
 Mettez tous les ingrédients dans un shaker avec des glaçons.
-Frapper puis verser dans un verre.
 
+Frapper puis verser dans un verre.

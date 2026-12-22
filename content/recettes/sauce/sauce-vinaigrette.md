@@ -39,6 +39,7 @@ draft: false
 ## Préparation
 
 Dans un bol, délayer la moutarde avec le vinaigre. Ajouter l'huile d'olive et l'huile de colza.
-Mélanger de façon a obtenir une sauce homogène.
-Saler, poivrer à votre convenance.
 
+Mélanger de façon a obtenir une sauce homogène.
+
+Saler, poivrer à votre convenance.

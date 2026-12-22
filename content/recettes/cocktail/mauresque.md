@@ -28,12 +28,13 @@ draft: false
 
 ## Ingrédients
 
-- 2
-- 5 cl de pastis; 1
-- 5 cl de sirop d'orgeat; eau
+- 2,5 cl de pastis
+- 1,5 cl de sirop d'orgeat
+- eau
 
 
 ## Préparation
 
-Verser le sirop et le pastis dans un verre à pastis. Compléter avec de l'eau fraiche.Servir avec des glaçons et consommer avec modération :)
+Verser le sirop et le pastis dans un verre à pastis. Compléter avec de l'eau fraiche.
 
+Servir avec des glaçons et consommer avec modération :)

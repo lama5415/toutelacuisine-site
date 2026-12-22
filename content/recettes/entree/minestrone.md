@@ -38,5 +38,8 @@ draft: false
 
 ## Préparation
 
-Laver, nettoyer, éplucher les légumes. Les couper en petits morceaux ou en fines rondelles et les faire blondir à feu moyen dans une grande casserole avec 6 cuillerées d'huile d'olive.Couvrir et baisser le feu afin que les légumes cuisent le plus longtemps possible dans leur eau de cuisson. Lorsque cette eau est évaporée, saler, poivrer et couvrir largement les légumes avec de l'eau bouillante. Faire cuire encore une bonne heure en laissant à couvert.Pour allonger la soupe, on peut ajouter une poignée de riz ou de pâtes dans l'eau et laisser cuire encore une quinzaine de minutes.
+Laver, nettoyer, éplucher les légumes. Les couper en petits morceaux ou en fines rondelles et les faire blondir à feu moyen dans une grande casserole avec 6 cuillerées d'huile d'olive.
 
+Couvrir et baisser le feu afin que les légumes cuisent le plus longtemps possible dans leur eau de cuisson. Lorsque cette eau est évaporée, saler, poivrer et couvrir largement les légumes avec de l'eau bouillante. Faire cuire encore une bonne heure en laissant à couvert.
+
+Pour allonger la soupe, on peut ajouter une poignée de riz ou de pâtes dans l'eau et laisser cuire encore une quinzaine de minutes.

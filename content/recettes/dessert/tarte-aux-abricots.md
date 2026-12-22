@@ -35,5 +35,10 @@ draft: false
 
 ## Préparation
 
-Coupez les abricots en deux et retirez les noyaux.Étalez la pâte et saupoudrez de 50 g de sucre. Placez les moitiés d'abricots sur la pâte en commençant par les bord et en finissant par le centre. Laisser le moins d'espace possible entre les abricots. Saupoudrez le reste du sucre.Préchauffez le four à 180° (thermostat 6/7). Enfournez la tarte 30 minutes jusqu'à ce que les abricots soient bien caramélisés.Vous pouvez la déguster avec de la glace à la vanille !!!
+Coupez les abricots en deux et retirez les noyaux.
 
+Étalez la pâte et saupoudrez de 50 g de sucre. Placez les moitiés d'abricots sur la pâte en commençant par les bord et en finissant par le centre. Laisser le moins d'espace possible entre les abricots. Saupoudrez le reste du sucre.
+
+Préchauffez le four à 180° (thermostat 6/7). Enfournez la tarte 30 minutes jusqu'à ce que les abricots soient bien caramélisés.
+
+Vous pouvez la déguster avec de la glace à la vanille !!!
