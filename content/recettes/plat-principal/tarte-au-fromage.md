@@ -32,8 +32,7 @@ draft: false
 - 50 à 100g de lardons
 - 1 oignon
 - 250 g de gruyère rapé
-- 1
-- 5 dl de crème fraîche liquide
+- 1,5 dl de crème fraîche liquide
 - 2 oeufs
 - 1 cuillère de farine
 - du sel
@@ -43,6 +42,14 @@ draft: false
 
 ## Préparation
 
-Eplucher et émincer les oignons.Faire revenir les lardons et les oignons. Les étaler sur la pâte.
-Recouvrir de gruyère râpé.Dans un bol, battre les oeufs avec la crème fraiche, une petite cuillère a soupe de farine et un doigt de vin blanc. Ajouter la noix de muscade et le paprika. Saler, poivrer (Si vous utilisez du vrai gruyère, vous n'avez pas besoin de saler).Verser le mélange sur le gruyère. Mettre à four chaud (th 7) pendant 35 minutes.Servir avec une salade verte.
+Eplucher et émincer les oignons.
 
+Faire revenir les lardons et les oignons. Les étaler sur la pâte.
+
+Recouvrir de gruyère râpé.
+
+Dans un bol, battre les oeufs avec la crème fraiche, une petite cuillère a soupe de farine et un doigt de vin blanc. Ajouter la noix de muscade et le paprika. Saler, poivrer (Si vous utilisez du vrai gruyère, vous n'avez pas besoin de saler).
+
+Verser le mélange sur le gruyère. Mettre à four chaud (th 7) pendant 35 minutes.
+
+Servir avec une salade verte.

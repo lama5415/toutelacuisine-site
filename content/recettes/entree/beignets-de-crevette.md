@@ -43,8 +43,13 @@ draft: false
 ## Préparation
 
 Préparation de la pâte :
-Mélanger tous les ingrédients jusqu’à obtention d’une pâte homogène et assez épaisse.
-Laisser reposer 2 heures.Cuisson des beignets:
-Plonger les queues de crevettes dans la pâte à beignets.
-Faire chauffer l’huile de friture. Une fois que celle-ci est bien chaude, y déposer les queues de crevettes. Faire gonfler et dorer. Egoutter et servir.
 
+Mélanger tous les ingrédients jusqu’à obtention d’une pâte homogène et assez épaisse.
+
+Laisser reposer 2 heures.
+
+Cuisson des beignets:
+
+Plonger les queues de crevettes dans la pâte à beignets.
+
+Faire chauffer l’huile de friture. Une fois que celle-ci est bien chaude, y déposer les queues de crevettes. Faire gonfler et dorer. Egoutter et servir.

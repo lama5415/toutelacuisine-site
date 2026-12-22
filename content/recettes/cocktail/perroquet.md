@@ -28,12 +28,11 @@ draft: false
 
 ## Ingrédients
 
-- 2
-- 5 cl de pastis; 1
-- 5 cl de sirop de menthe; eau
+- 2,5 cl de pastis
+- 1,5 cl de sirop de menthe
+- eau
 
 
 ## Préparation
 
 Verser le pastis et le sirop de menthe dans un verre. Compléter avec de l'eau. Servir frais avec des glaçons.
-

@@ -29,22 +29,27 @@ draft: false
 ## Ingrédients
 
 - 1 à 2 pommes de terre par personne selon la taille
-beurre
-ciboulette
-sel
+- beurre
+- ciboulette
+- sel
 - poivre
-herbes de provence
-aluminium
-
+- herbes de provence
+- aluminium
 
 ## Préparation
 
 Préchauffez votre four à 200 degrés
-Lavez les pommes de terre, puis emballez les séparement dans du papier d'aluminium
-Quand le four est chaud, enfournez les pommes de terre pendant 40 minutes.
-Au bout de 4O minutes, vérifiez la cuisson en rentrant un couteau dans une pomme de terre. Si le couteau y rentre facilement, c'est que la cuisson est ok.
-Coupez chaque pomme de terre en 2, mettez la noisette de beurre ainsi que tous les assaisonnements.
-Réemballez les pommes de terre dans l'aluminium, et remettez au four une quinzaine de minutes !
-Et voila, c'est pret !
-Servez chaud, en accompagnement d'une viande rouge, ou tout simplement avec une bonne salade verte pour un repas plus léger !
 
+Lavez les pommes de terre, puis emballez les séparement dans du papier d'aluminium
+
+Quand le four est chaud, enfournez les pommes de terre pendant 40 minutes.
+
+Au bout de 4O minutes, vérifiez la cuisson en rentrant un couteau dans une pomme de terre. Si le couteau y rentre facilement, c'est que la cuisson est ok.
+
+Coupez chaque pomme de terre en 2, mettez la noisette de beurre ainsi que tous les assaisonnements.
+
+Réemballez les pommes de terre dans l'aluminium, et remettez au four une quinzaine de minutes !
+
+Et voila, c'est pret !
+
+Servez chaud, en accompagnement d'une viande rouge, ou tout simplement avec une bonne salade verte pour un repas plus léger !

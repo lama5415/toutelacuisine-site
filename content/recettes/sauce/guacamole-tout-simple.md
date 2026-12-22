@@ -39,7 +39,11 @@ draft: false
 ## Préparation
 
 Pelez les avocats puis mixez les.
-Rajoutez les cuillères de yaourt, les quelques gouttes de citron (pour que la préparation ne noircisse pas ! ), et mélangez bien.
-Rajoutez les épices à votre convenance.
-Et voila, c'est prêt !Vous pouvez tremper des tortillas et servir cela à l'apéritif, ou vous en servir pour agrémenter vos fajitas/sandwichs!!
 
+Rajoutez les cuillères de yaourt, les quelques gouttes de citron (pour que la préparation ne noircisse pas ! ), et mélangez bien.
+
+Rajoutez les épices à votre convenance.
+
+Et voila, c'est prêt !
+
+Vous pouvez tremper des tortillas et servir cela à l'apéritif, ou vous en servir pour agrémenter vos fajitas/sandwichs!!

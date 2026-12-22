@@ -36,5 +36,5 @@ draft: false
 ## Préparation
 
 Utilisez un shaker pour cette recette. Mélangez dans ce shaker la tequila et le jus d'orange et versez dans un verre rempli de 2 ou 3 glacons.
-Versez doucement le sirop  dans le verre afin que celui-ci tombe au fond. Si vous voulez affiner le dégradé, donnez un petit coup de cuillere ! Pour la déco, vous pouvez utiliser une rondelle d'orange ! A consommer avec modération !
 
+Versez doucement le sirop  dans le verre afin que celui-ci tombe au fond. Si vous voulez affiner le dégradé, donnez un petit coup de cuillere ! Pour la déco, vous pouvez utiliser une rondelle d'orange ! A consommer avec modération !

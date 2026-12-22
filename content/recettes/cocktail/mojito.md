@@ -38,8 +38,11 @@ draft: false
 ## Préparation
 
 Préparez le Mojito directement dans le verre.
-Mettez les feuilles de menthe dans le verre, ajoutez y le sucre et le jus de citron. Pilez afin de faire sortir l'essence de la menthe sans la broyer. Ajoutez le rhum, 4 glaçons et mélangez. Remplissez la moitié restante du verre d'eau gazeuse.
-Mélanger doucement avec une paille.
-Pour la déco, vous pouvez rajouter quelques feuilles de menthe !
-A consommer avec modération !
 
+Mettez les feuilles de menthe dans le verre, ajoutez y le sucre et le jus de citron. Pilez afin de faire sortir l'essence de la menthe sans la broyer. Ajoutez le rhum, 4 glaçons et mélangez. Remplissez la moitié restante du verre d'eau gazeuse.
+
+Mélanger doucement avec une paille.
+
+Pour la déco, vous pouvez rajouter quelques feuilles de menthe !
+
+A consommer avec modération !

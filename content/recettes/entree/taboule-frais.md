@@ -37,6 +37,6 @@ draft: false
 
 ## Préparation
 
-Dans un grand saladier, mettre le couscous, l'oignon émincé, le persil haché, la menthe hachée, les tomates coupées en petits dés,
-le jus de citron, et 6 cuillères à soupe d'huile d'olive.Saler, poivrer, et mélanger le tout. Mettre au réfrigérateur pendant au moins deux heures avant de servir.
+Dans un grand saladier, mettre le couscous, l'oignon émincé, le persil haché, la menthe hachée, les tomates coupées en petits dés, le jus de citron, et 6 cuillères à soupe d'huile d'olive.
 
+Saler, poivrer, et mélanger le tout. Mettre au réfrigérateur pendant au moins deux heures avant de servir.

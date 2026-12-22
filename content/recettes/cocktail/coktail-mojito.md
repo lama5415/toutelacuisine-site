@@ -38,6 +38,7 @@ draft: false
 ## Préparation
 
 Dans un shaker, mettez le rhum, le jus de citron, la menthe, le sucre et la glace.
-Mélangez en secouant énergiquement.
-Versez dans un verre et c'est prêt !
 
+Mélangez en secouant énergiquement.
+
+Versez dans un verre et c'est prêt !

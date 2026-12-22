@@ -33,11 +33,13 @@ draft: false
 - 100 cl de jus d'orange
 - 100 cl de jus d'ananas
 - 100 cl de jus de pamplemousses
-cannelle (facultatif)
+- cannelle (facultatif)
 - thé (facultatif)
-
 
 ## Préparation
 
-Faites infuser 3 sachets de thé et un bâton de cannelle (ou de la cannelle en poudre) dans un verre d'eau bouillante.Versez cette infusion ainsi que tous les autres ingrédients dans une grande bouteille à eau de 5 l ou dans un saladier avec une louche pour que ce soit plus convivial, et mélangez bien. Mettez au réfrigérateur et servez frais.A consommer avec modération !
+Faites infuser 3 sachets de thé et un bâton de cannelle (ou de la cannelle en poudre) dans un verre d'eau bouillante.
 
+Versez cette infusion ainsi que tous les autres ingrédients dans une grande bouteille à eau de 5 l ou dans un saladier avec une louche pour que ce soit plus convivial, et mélangez bien. Mettez au réfrigérateur et servez frais.
+
+A consommer avec modération !

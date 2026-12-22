@@ -36,10 +36,15 @@ draft: false
 ## Préparation
 
 Laver les brins de pourpier. Les mettre à égouter dans une passoire.
-Dans une poële faire revenir un demi oignon coupé en lamelles, sans les brunir.
-Y ajouter les brins de pourpier et mélanger.
-Verser un demi verre d'eau.
-Saler, couvrir.
-Laisser mijoter 5 minutes.
-On peut compléter l'assaisonnement par quelques gouttes de nuoc mam.
 
+Dans une poële faire revenir un demi oignon coupé en lamelles, sans les brunir.
+
+Y ajouter les brins de pourpier et mélanger.
+
+Verser un demi verre d'eau.
+
+Saler, couvrir.
+
+Laisser mijoter 5 minutes.
+
+On peut compléter l'assaisonnement par quelques gouttes de nuoc mam.

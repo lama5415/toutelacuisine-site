@@ -33,5 +33,8 @@ draft: false
 
 ## Préparation
 
-Faire tremper quelques tranches de pain de mie dans du lait de soja. Laisser imprégner le tout.Écraser ou mixer en enlevant le surplus de lait. Rajouter au mélange, dans un saladier, 3 œufs entiers, une boîte de thon entier à l'huile d'olive, un demi paquet de levure chimique. Assaisonner et mixer à nouveau.Remplir un moule à cake préalablement beurré et faire cuire au four à 200°C pendant 25 minutes environ.
+Faire tremper quelques tranches de pain de mie dans du lait de soja. Laisser imprégner le tout.
 
+Écraser ou mixer en enlevant le surplus de lait. Rajouter au mélange, dans un saladier, 3 œufs entiers, une boîte de thon entier à l'huile d'olive, un demi paquet de levure chimique. Assaisonner et mixer à nouveau.
+
+Remplir un moule à cake préalablement beurré et faire cuire au four à 200°C pendant 25 minutes environ.

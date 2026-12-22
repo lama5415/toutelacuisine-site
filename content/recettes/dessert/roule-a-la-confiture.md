@@ -37,13 +37,21 @@ draft: false
 ## Préparation
 
 Séparez le blanc des jaunes des oeufs.
-Battez les oeufs en neige.
-Dans une terrine à part, mélangez les jaunes d'oeuf avec le sucre jusqu'à ce que le mélange blanchisse.
-Ajoutez la farine, le sucre vanillé, la levure. Mélnagez bien puis incorporez délicatement les blancs en neige.
-La pate doit être assez ferme.
-Versez cette pate sur la tole du four, que vous aurez auparavant tapissée de papier sulfurisé beurré.
-Enfournez le tout pendant 10 minutes a th7 ou 210 degrés.
-A la sortie du four, roulez ensemble le papier et le biscuit. Laissez refroidir une vingtaine de minutes.
-A ce moment, déroulez avec précaution le gateau, etalez de la confiture dessus. Retirez le papier délicatement, et enroulez à nouveau le gateau.
-Servez le saupoudré de sucre glace, mmmm !!
 
+Battez les oeufs en neige.
+
+Dans une terrine à part, mélangez les jaunes d'oeuf avec le sucre jusqu'à ce que le mélange blanchisse.
+
+Ajoutez la farine, le sucre vanillé, la levure. Mélnagez bien puis incorporez délicatement les blancs en neige.
+
+La pate doit être assez ferme.
+
+Versez cette pate sur la tole du four, que vous aurez auparavant tapissée de papier sulfurisé beurré.
+
+Enfournez le tout pendant 10 minutes a th7 ou 210 degrés.
+
+A la sortie du four, roulez ensemble le papier et le biscuit. Laissez refroidir une vingtaine de minutes.
+
+A ce moment, déroulez avec précaution le gateau, etalez de la confiture dessus. Retirez le papier délicatement, et enroulez à nouveau le gateau.
+
+Servez le saupoudré de sucre glace, mmmm !!

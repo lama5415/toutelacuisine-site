@@ -37,9 +37,15 @@ draft: false
 ## Préparation
 
 Éplucher les pommes, les couper en 2. Enlever le centre et découper les moitiés en fines tranches.
-Penser à préchauffer le four.
-Étaler la pâte dans un moule à tarte.
-Disposer les fines tranches de pommes en rangs serrés (elles réduisent à la cuisson !)
-Saupoudrez la tarte avec le sucre roux et parsemer de petits dés de beurre.
-Mettre à four chaud (thermostat 6 - 7) jusqu'à ce que la pâte et les pommes soient dorées.Vous pouvez la manger froide ou tiède avec une boule glace à la vanille !!!
 
+Penser à préchauffer le four.
+
+Étaler la pâte dans un moule à tarte.
+
+Disposer les fines tranches de pommes en rangs serrés (elles réduisent à la cuisson !)
+
+Saupoudrez la tarte avec le sucre roux et parsemer de petits dés de beurre.
+
+Mettre à four chaud (thermostat 6 - 7) jusqu'à ce que la pâte et les pommes soient dorées.
+
+Vous pouvez la manger froide ou tiède avec une boule glace à la vanille !!!

@@ -37,6 +37,7 @@ draft: false
 ## Préparation
 
 Dans un shaker, mettez la tequila, le jus d'orange, les glaçons et mélangez en secouant vigoureusement.
-Versez le mélange dans les verres. Ajoutez lentement la grenadine pour qu'elle se dépose au fond du verre.
-Servez!
 
+Versez le mélange dans les verres. Ajoutez lentement la grenadine pour qu'elle se dépose au fond du verre.
+
+Servez!

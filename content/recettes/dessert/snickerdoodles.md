@@ -41,7 +41,18 @@ draft: false
 
 ## Préparation
 
-Dans un saladier, battre le beurre mou avec le sucre en poudre, la cassonade et le sucre vanillé. Ajouter le bicarbonate, la levure et l'œuf et battre jusqu'à obtenir une pâte homogène. Ajouter la farine et mélanger jusqu'à ce qu'elle soit incorporée. Ajouter la cannelle moulue. Réserver au frigo pendant 30 minutes.Préchauffer le four à 160°C.Sortir la pâte du frigo et former des petites boules de pâte que vous façonnerez de la taille d'une noix. Rouler les boules dans le mélange de sucre et de cannelle, et les placer sur une plaque de cuisson recouverte de papier sulfurisé et les aplatir un peu à l'aide de la paume de la main.
-Espacez les bien car elles vont gonfler et s'étaler pendant la cuisson.
-Enfourner pendant 12 minutes, attendre que les gâteaux refroidissent pour les manipuler, cela évitera qu'ils ne se cassent.Et donc, bon appétit !
+Dans un saladier, battre le beurre mou avec le sucre en poudre, la cassonade et le sucre vanillé. Ajouter le bicarbonate, la levure et l'œuf et battre jusqu'à obtenir une pâte homogène.
 
+Ajouter la farine et mélanger jusqu'à ce qu'elle soit incorporée. Ajouter la cannelle moulue. Réserver au frigo pendant 30 minutes.
+
+Préchauffer le four à 160°C.
+
+Sortir la pâte du frigo et former des petites boules de pâte que vous façonnerez de la taille d'une noix.
+
+Rouler les boules dans le mélange de sucre et de cannelle, et les placer sur une plaque de cuisson recouverte de papier sulfurisé et les aplatir un peu à l'aide de la paume de la main.
+
+Espacez les bien car elles vont gonfler et s'étaler pendant la cuisson.
+
+Enfourner pendant 12 minutes, attendre que les gâteaux refroidissent pour les manipuler, cela évitera qu'ils ne se cassent.
+
+Et donc, bon appétit !

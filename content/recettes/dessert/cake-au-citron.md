@@ -39,5 +39,14 @@ draft: false
 
 ## Préparation
 
-Beurrer un plat à cake et le mettre au frigo.Préchauffer le four à 180°c.Mélanger la farine, le sucre, le sachet de levure et la pincée de sel. Faire un puit au centre du mélange. Y mettre les œufs, le jus de citron et le beurre mou.  Mélanger pour obtenir une pâte homogène.Sortir le plat à cake du réfrigérateur et y verser la pâte.Enfourner à mi-hauteur pendant 40 minutes. Vérifier la cuisson en plantant la pointe d'un couteau dans le cake. Elle doit ressortir chaude et sèche.Lorsque le cake est cuit. Attendre cinq minutes après sa sortie du four avant de le démouler.
+Beurrer un plat à cake et le mettre au frigo.
 
+Préchauffer le four à 180°c.
+
+Mélanger la farine, le sucre, le sachet de levure et la pincée de sel. Faire un puit au centre du mélange. Y mettre les œufs, le jus de citron et le beurre mou.  Mélanger pour obtenir une pâte homogène.
+
+Sortir le plat à cake du réfrigérateur et y verser la pâte.
+
+Enfourner à mi-hauteur pendant 40 minutes. Vérifier la cuisson en plantant la pointe d'un couteau dans le cake. Elle doit ressortir chaude et sèche.
+
+Lorsque le cake est cuit. Attendre cinq minutes après sa sortie du four avant de le démouler.

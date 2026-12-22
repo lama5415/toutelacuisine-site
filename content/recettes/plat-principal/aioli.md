@@ -43,6 +43,14 @@ draft: false
 
 ## Préparation
 
-La veille, faites dessaler la morue si besoin, et faites cuire les bulots.Le lendemain, épluchez les gousses d'ail. Pilez l'ail dans un mortier et montez une mayonnaise en ajoutant le jaune d'oeuf et l'huile d'olive. Quand la sauce est bien ferme, réservez au frais.Lavez et épluchez les légumes. Faites les cuire à la cocotte séparément. Faites cuire les oeufs et, une fois dur, épluchez les coquilles.Faites cuire la morue.Disposer tous les légumes dans un plat autour du poisson sans oublier les oeufs durs et les bulots. Présenter l'aïli à part.
-Ce plat peut se servir froid ou tiède.
+La veille, faites dessaler la morue si besoin, et faites cuire les bulots.
 
+Le lendemain, épluchez les gousses d'ail. Pilez l'ail dans un mortier et montez une mayonnaise en ajoutant le jaune d'oeuf et l'huile d'olive. Quand la sauce est bien ferme, réservez au frais.
+
+Lavez et épluchez les légumes. Faites les cuire à la cocotte séparément. Faites cuire les oeufs et, une fois dur, épluchez les coquilles.
+
+Faites cuire la morue.
+
+Disposer tous les légumes dans un plat autour du poisson sans oublier les oeufs durs et les bulots. Présenter l'aïli à part.
+
+Ce plat peut se servir froid ou tiède.

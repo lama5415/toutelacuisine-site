@@ -36,5 +36,8 @@ draft: false
 
 ## Préparation
 
-Coupez la 1/2 baguette dans la longueur.Beurrez une des deux faces. Disposez la tranche de jambon sur le beurre en la pliant. Pour relever le sandwich, vous pouvez ajouter des moitiés de cornichon. Recouvrez avec la deuxième face de pain.Dégustez ce sandwich avec un peu de salade !
+Coupez la 1/2 baguette dans la longueur.
 
+Beurrez une des deux faces. Disposez la tranche de jambon sur le beurre en la pliant. Pour relever le sandwich, vous pouvez ajouter des moitiés de cornichon. Recouvrez avec la deuxième face de pain.
+
+Dégustez ce sandwich avec un peu de salade !

@@ -41,4 +41,3 @@ draft: false
 ## Préparation
 
 Ramollir le chocolat puis ajouter le beurre pour obtenir une pâte bien lisse. Ajouter le sucre, la farine, la vanille, la crème fraîche et les jaunes d’œufs. Incorporer la levure et les blancs battus en neige. Verser dans un moule haut beurré et cuire à feu moyen 35 minutes.
-

@@ -39,4 +39,3 @@ draft: false
 ## Préparation
 
 Verser le vin dans une casserole. Ajouter les épices et le sucre. Chauffer sans laisser bouillir pendant 15 minutes. Servir brulant.
-

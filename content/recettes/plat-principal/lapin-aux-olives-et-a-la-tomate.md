@@ -34,5 +34,10 @@ draft: false
 
 ## Préparation
 
-Faire rissoler les cuisses de lapin avec la gousse d'ail dans 2 cuillères d'huile d'olive.Au bout d'environ 5 minutes, lorsque la viande est colorée, verser le vin blanc et attendre que celui-ci s'évapore.Ajouter alors les tomates en morceaux et les olives. Saler, poivrer, couvrir, et laisser cuire une bonne demi heure.Ce plat peut être accompagné de pomme de terre cuite à l'eau ou de purée.
+Faire rissoler les cuisses de lapin avec la gousse d'ail dans 2 cuillères d'huile d'olive.
 
+Au bout d'environ 5 minutes, lorsque la viande est colorée, verser le vin blanc et attendre que celui-ci s'évapore.
+
+Ajouter alors les tomates en morceaux et les olives. Saler, poivrer, couvrir, et laisser cuire une bonne demi heure.
+
+Ce plat peut être accompagné de pomme de terre cuite à l'eau ou de purée.

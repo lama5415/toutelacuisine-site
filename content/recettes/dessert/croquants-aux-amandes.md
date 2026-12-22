@@ -41,9 +41,13 @@ draft: false
 - Battre les oeufs et le sucre.
 - Ajouter la farine, la levure, la vanille et les amandes.
 - Bien mélanger le tout.
-On obtient une pâte que l'on roule en petits boudins.- Prendre une plaque de patisserie.
+
+On obtient une pâte que l'on roule en petits boudins.
+
+- Prendre une plaque de patisserie.
 - La recouvrir de papier sulférisé.
 - Placer les petits boudins de pâte sur la plaque.
 - Les couper en petits morceaux d'un centimètre environ.
-- Préchauffer le four à 220° C et faire cuire au four pendant 20 minutes.On peut remplacer les amandes par des noisettes.
+- Préchauffer le four à 220° C et faire cuire au four pendant 20 minutes.
 
+On peut remplacer les amandes par des noisettes.

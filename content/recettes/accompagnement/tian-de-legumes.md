@@ -33,5 +33,12 @@ draft: false
 
 ## Préparation
 
-Pour un plat de 30 x 24- Faire dorer à la poêle les oignons émincés.- Tartiner le fond du plat de tapenade.- Répartir les oignons sur la tapenade.- Couper les 3 légumes en rondelles assez minces.- Les aligner en rangées serrées intercalées (aubergine, tomate, courgette, etc....) à votre guise.- Saler, poivrer + muscade et ajouter un filet d'huile d'olives- Mettre au four 4 ou 150° pendant 1 heure environ
+Pour un plat de 30 x 24
 
+- Faire dorer à la poêle les oignons émincés.
+- Tartiner le fond du plat de tapenade.
+- Répartir les oignons sur la tapenade.
+- Couper les 3 légumes en rondelles assez minces.
+- Les aligner en rangées serrées intercalées (aubergine, tomate, courgette, etc....) à votre guise.
+- Saler, poivrer + muscade et ajouter un filet d'huile d'olives
+- Mettre au four 4 ou 150° pendant 1 heure environ

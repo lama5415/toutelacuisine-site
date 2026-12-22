@@ -36,5 +36,7 @@ draft: false
 ## Préparation
 
 Pressez les 5 oranges à jus.
-Ajoutez 1 cuillère d'eau de fleur d'oranger. Versez le jus dans deux verres et saupoudrez de cannelle à votre convenance.Dégustez sans attendre (que les vitamines ne s'évaporent) !
 
+Ajoutez 1 cuillère d'eau de fleur d'oranger. Versez le jus dans deux verres et saupoudrez de cannelle à votre convenance.
+
+Dégustez sans attendre (que les vitamines ne s'évaporent) !
