@@ -12,6 +12,7 @@
   <div class="footer-bottom">
     <nav class="footer-links" aria-label="Pied de page">
       {{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
+      <a href="/credits-photos/">Crédits photos</a>
     </nav>
     <p>{{ site.Params.description }} · {{ now.Year }}</p>
   </div>

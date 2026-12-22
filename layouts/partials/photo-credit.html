@@ -1,0 +1,3 @@
+{{- /* Crédit d'une photo : { author, license, license_url, source } */ -}}
+<a href="{{ .source }}" rel="noopener">{{ .author }}</a>, {{ with .license_url }}<a href="{{ . }}" rel="license noopener">{{ $.license }}</a>{{ else }}{{ .license }}{{ end }}, via Wikimedia Commons
+{{- "" -}}
