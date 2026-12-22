@@ -17,7 +17,12 @@ recipe_id: 56
 slug: "spaghettis-bolognaise"
 image_original: ""
 image_thumb: ""
-illustration: "/images/design/spaghettis.webp"
+illustration: "/images/illustrations/spaghettis-bolognaise.webp"
+illustration_credit:
+  author: "Dan Brian Gerona"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Lutong_Bahay_-_Bolognese_Spaghetti.jpg"
 draft: false
 ---
 

@@ -17,7 +17,12 @@ recipe_id: 118
 slug: "biriani-de-legumes"
 image_original: ""
 image_thumb: ""
-illustration: "/images/design/legumes.webp"
+illustration: "/images/illustrations/biriani-de-legumes.webp"
+illustration_credit:
+  author: "Jennifer"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Vegan_Thai_Red_Curry_(6933047123).jpg"
 draft: false
 ---
 

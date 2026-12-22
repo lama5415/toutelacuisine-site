@@ -205,7 +205,7 @@ a:hover { text-decoration: underline; }
    -------------------------------------------------------------------------- */
 
 .hero {
-  background: #dccfc1 url("/images/design/hero.webp") 35% center / cover no-repeat;
+  background: #f3eae0 url("/images/design/accueil.webp") 35% center / cover no-repeat;
   min-height: clamp(330px, 24.8vw, 560px);
   display: flex;
   align-items: center;
@@ -232,13 +232,13 @@ a:hover { text-decoration: underline; }
 }
 
 @media (max-width: 800px) {
-  .hero { background: linear-gradient(#f3eae0, #e6d9cb); display: block; }
+  .hero { background: #f3eae0; display: block; }
   .hero-text { width: auto; padding: 1.75rem 1rem 1.5rem; }
   .hero::after {
     content: "";
     display: block;
-    aspect-ratio: 820 / 380;
-    background: url("/images/design/hero-mobile.webp") center / cover;
+    aspect-ratio: 1100 / 560;
+    background: url("/images/design/accueil-mobile.webp") center / cover;
   }
 }
 
@@ -676,7 +676,7 @@ a:hover { text-decoration: underline; }
 
 .band-leaf { position: absolute; bottom: 0; pointer-events: none; }
 .band-leaf-left { left: 0; width: 118px; }
-.band-leaf-right { right: 0; width: 114px; }
+.band-leaf-right { right: 0; width: 114px; transform: scaleX(-1); }
 
 @media (max-width: 1250px) {
   .footer-band { flex-direction: column; }
