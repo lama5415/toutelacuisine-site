@@ -12,12 +12,19 @@ menu:
     - name: 'Accueil'
       url: '/'
       weight: 1
+      params: { icon: 'home' }
     - name: 'Recettes'
       url: '/recettes/'
       weight: 2
-    - name: 'Nos Cuisiniers'
+      params: { icon: 'utensils', categories: true }
+    - name: 'Cuisiniers'
       url: '/users/'
       weight: 3
+      params: { icon: 'users' }
+    - name: 'À propos'
+      url: '/a-propos/'
+      weight: 4
+      params: { icon: 'info' }
 
 taxonomies:
   category: 'categories'

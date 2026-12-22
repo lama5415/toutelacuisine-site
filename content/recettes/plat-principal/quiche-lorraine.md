@@ -17,6 +17,7 @@ recipe_id: 138
 slug: "quiche-lorraine"
 image_original: ""
 image_thumb: ""
+illustration: "/images/design/quiche.webp"
 draft: false
 ---
 

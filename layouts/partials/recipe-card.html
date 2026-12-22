@@ -7,18 +7,21 @@
       <img src="/images/recettes/thumbs/{{ .Params.image_thumb }}" alt="{{ .Title }}" loading="lazy">
       {{ else if .Params.image_original }}
       <img src="/images/recettes/{{ .Params.image_original }}" alt="{{ .Title }}" loading="lazy">
+      {{ else if .Params.illustration }}
+      <img src="{{ .Params.illustration }}" alt="{{ .Title }}" loading="lazy">
       {{ else }}
-      <div class="card-placeholder" aria-hidden="true">{{ partial "category-emoji.html" (index .Params.categories 0 | default "") }}</div>
+      <div class="card-placeholder" aria-hidden="true">{{ partial "category-icon.html" (index .Params.categories 0 | default "") }}</div>
       {{ end }}
       {{ with index .Params.categories 0 }}<span class="card-category">{{ . }}</span>{{ end }}
     </div>
     <div class="card-body">
       <h3 class="card-title">{{ .Title }}</h3>
+      {{ with .Params.author }}<p class="card-author">par {{ . }}</p>{{ end }}
       <div class="card-meta">
-        {{ with .Params.author }}<span class="card-author">👤 {{ . }}</span>{{ end }}
-        {{ with .Params.prep_time }}<span>⏱️ {{ . }}</span>{{ end }}
-        {{ with .Params.difficulty }}<span>{{ . }}</span>{{ end }}
+        {{ with .Params.prep_time }}<span>{{ partial "icon.html" "clock" }}{{ replaceRE `\b(minutes?|mn)\b` "min" . }}</span>{{ end }}
+        {{ with .Params.difficulty }}<span>{{ partial "icon.html" "hat" }}{{ . | title }}</span>{{ end }}
       </div>
+      <span class="btn btn-primary card-btn">Voir la recette {{ partial "icon.html" "arrow" }}</span>
     </div>
   </a>
 </article>

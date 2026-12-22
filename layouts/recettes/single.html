@@ -20,7 +20,9 @@
   <div class="recipe-content">
     {{ with .Params.image }}
     <figure><img src="{{ . }}" alt="{{ $.Title }}"></figure>
-    {{ end }}
+    {{ else }}{{ with .Params.illustration }}{{ if not (or $.Params.image_original $.Params.image_thumb) }}
+    <figure><img src="{{ . }}" alt=""><figcaption>Photo d'illustration</figcaption></figure>
+    {{ end }}{{ end }}{{ end }}
 
     {{ if .Params.ingredients }}
     {{/* Format structuré (PWA / Decap ≥ 2026) */}}
@@ -47,7 +49,7 @@
 
     {{ with .Params.tips }}
     <aside class="recipe-tips">
-      <h2>💡 Astuces</h2>
+      <h2>{{ partial "icon.html" "bulb" }}Astuces</h2>
       <ul>
         {{ range . }}<li>{{ . }}</li>{{ end }}
       </ul>
@@ -56,7 +58,7 @@
 
     {{ with .Params.wine_pairing }}
     <aside class="recipe-wine">
-      <h2>🍷 Accord mets-vin</h2>
+      <h2>{{ partial "icon.html" "wine" }}Accord mets-vin</h2>
       <p>{{ . }}</p>
     </aside>
     {{ end }}

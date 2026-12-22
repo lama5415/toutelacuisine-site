@@ -1,0 +1,11 @@
+{{- $icons := dict
+  "plat principal" "utensils"
+  "dessert" "cake"
+  "entrée" "bowl"
+  "accompagnement" "carrot"
+  "apéritif" "olive"
+  "cocktail" "glass"
+  "sauce" "ladle"
+-}}
+{{- /* les titres de taxonomie arrivent capitalisés (« Plat Principal ») */ -}}
+{{- partial "icon.html" (index $icons (. | lower) | default "hat") -}}
