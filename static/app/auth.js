@@ -28,8 +28,23 @@ export function login() {
       "width=600,height=700"
     );
     if (!popup) {
-      reject(new Error("Popup bloquée : autorisez les popups pour ce site."));
+      reject(new Error("Votre navigateur a bloqué la fenêtre de GitHub. Autorisez les fenêtres pop-up pour ce site, puis réessayez."));
       return;
+    }
+
+    // Fenêtre fermée (ou coupée du site par le navigateur) sans réponse : on le
+    // dit, au lieu de rester sans rien afficher.
+    let closedTicks = 0;
+    const watch = setInterval(() => {
+      closedTicks = popup.closed ? closedTicks + 1 : 0;
+      if (closedTicks < 3) return;
+      finish();
+      reject(new Error("La connexion n'a pas abouti : le site n'a pas reçu la réponse de GitHub. Réessayez en ouvrant toutelacuisine.com/app dans Chrome, Safari ou Firefox, et laissez la fenêtre se fermer toute seule."));
+    }, 500);
+
+    function finish() {
+      clearInterval(watch);
+      window.removeEventListener("message", onMessage);
     }
 
     function onMessage(e) {
@@ -43,13 +58,13 @@ export function login() {
       const KO = "authorization:github:error:";
       if (typeof e.data !== "string") return;
       if (e.data.startsWith(OK)) {
-        window.removeEventListener("message", onMessage);
+        finish();
         popup.close();
         const { token } = JSON.parse(e.data.slice(OK.length));
         localStorage.setItem(TOKEN_KEY, token);
         resolve(token);
       } else if (e.data.startsWith(KO)) {
-        window.removeEventListener("message", onMessage);
+        finish();
         popup.close();
         reject(new Error("Connexion GitHub refusée."));
       }

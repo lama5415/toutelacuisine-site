@@ -416,7 +416,9 @@ async function startApp() {
 
 $("#login-btn").addEventListener("click", async () => {
   try {
-    await login();
+    const pending = login();
+    showLogin("Terminez la connexion dans la fenêtre de GitHub qui vient de s'ouvrir.");
+    await pending;
     startApp();
   } catch (e) {
     showLogin(e.message);

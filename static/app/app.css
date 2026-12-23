@@ -34,6 +34,10 @@ input, select, textarea {
 
 /* ----- Connexion ----- */
 
+/* « hidden » doit toujours gagner sur les display: flex/grid des composants,
+   sinon l'écran de connexion reste affiché une fois connecté. */
+[hidden] { display: none !important; }
+
 .login-screen {
   min-height: 100vh;
   display: flex;
