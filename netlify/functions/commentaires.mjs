@@ -1,12 +1,14 @@
 // Commentaires des recettes, stockés dans Netlify Blobs.
 // Un commentaire arrive « en attente » ; il n'est visible qu'une fois accepté
 // depuis /moderation/ par un collaborateur du dépôt GitHub (droit d'écriture).
-// Clés : « attente|recettes/categorie/slug|identifiant » puis « publie|… ».
+// Clés : « attente|recettes/categorie/slug|identifiant » puis « publie|… »,
+// et « utile|recettes/categorie/slug|identifiant|visiteur » pour chaque clic sur « Utile ».
 import { getStore } from "@netlify/blobs";
-import { CHEMIN, estUneRecette, json, nomStore } from "../lib/commun.mjs";
+import { CHEMIN, VISITEUR, estUneRecette, json, nomStore } from "../lib/commun.mjs";
 
 const DEPOT = "lama5415/toutelacuisine-site";
 const CLE = /^(attente|publie)\|[a-z0-9_/-]+\|[a-z0-9-]+$/;
+const ID = /^\d{17}-[a-f0-9]{8}$/;
 const MAX_ATTENTE = 300;
 const LIEN = /https?:|www\.|\[url|<a\s|\b[a-z0-9-]+\.(?:com|net|org|info|biz|ru|cn|xyz)\b/i;
 
@@ -22,6 +24,11 @@ async function lire(store, prefix, max = 200) {
   const liste = await Promise.all(cles.map(async (cle) => ({ cle, ...(await store.get(cle, { type: "json" })) })));
   return liste.filter((c) => c.texte);
 }
+
+const supprimerTout = async (store, prefix) => {
+  const { blobs } = await store.list({ prefix });
+  await Promise.all(blobs.map((b) => store.delete(b.key)));
+};
 
 async function estModerateur(req) {
   const autorisation = req.headers.get("authorization") ?? "";
@@ -47,8 +54,14 @@ export default async (req, context) => {
     }
     const chemin = url.searchParams.get("recette") ?? "";
     if (!CHEMIN.test(chemin)) return json({ erreur: "recette invalide" }, 400);
-    const liste = await lire(store, `publie|${chemin.slice(1, -1)}|`);
-    return json(liste.map(({ nom, texte, date }) => ({ nom, texte, date })), 200, { "netlify-cdn-cache-control": "public, s-maxage=60" });
+    const base = chemin.slice(1, -1);
+    const [liste, utiles] = await Promise.all([lire(store, `publie|${base}|`), store.list({ prefix: `utile|${base}|` })]);
+    const compte = {};
+    for (const { key } of utiles.blobs) compte[key.split("|")[2]] = (compte[key.split("|")[2]] ?? 0) + 1;
+    return json(liste.map(({ cle, nom, titre, note, texte, date }) => {
+      const id = cle.split("|")[2];
+      return { id, nom, titre, note, texte, date, utile: compte[id] ?? 0 };
+    }), 200, { "netlify-cdn-cache-control": "public, s-maxage=60" });
   }
 
   const origine = req.headers.get("origin");
@@ -62,6 +75,7 @@ export default async (req, context) => {
     if (typeof cle !== "string" || !CLE.test(cle)) return json({ erreur: "commentaire invalide" }, 400);
     if (action === "supprimer") {
       await store.delete(cle);
+      await supprimerTout(store, `utile|${cle.split("|").slice(1).join("|")}|`);
       return json({ ok: true });
     }
     if (action === "publier" && cle.startsWith("attente|")) {
@@ -74,16 +88,32 @@ export default async (req, context) => {
     return json({ erreur: "action inconnue" }, 400);
   }
 
+  // Bouton « Utile » : un clic par visiteur et par commentaire, annulable.
+  if (url.searchParams.has("utile")) {
+    const { recette, id, visiteur, utile } = corps;
+    if (![[recette, CHEMIN], [id, ID], [visiteur, VISITEUR]].every(([v, forme]) => typeof v === "string" && forme.test(v)))
+      return json({ erreur: "demande invalide" }, 400);
+    const commentaire = `${recette.slice(1, -1)}|${id}`;
+    if (!(await store.get(`publie|${commentaire}`))) return json({ erreur: "commentaire introuvable" }, 404);
+    const cle = `utile|${commentaire}|${visiteur}`;
+    if (utile) await store.set(cle, "1"); else await store.delete(cle);
+    const { blobs } = await store.list({ prefix: `utile|${commentaire}|` });
+    return json({ utile: blobs.length });
+  }
+
   // Champ invisible rempli uniquement par les robots : on fait comme si tout allait bien.
   if (corps.site) return json({ ok: true }, 201);
 
-  const { recette } = corps;
+  const { recette, note } = corps;
+  const titre = nettoyer(corps.titre).replace(/\s+/g, " ");
   const nom = nettoyer(corps.nom).replace(/\s+/g, " ");
   const texte = nettoyer(corps.texte);
   if (typeof recette !== "string" || !CHEMIN.test(recette)) return json({ erreur: "Recette invalide." }, 400);
+  if (!Number.isInteger(note) || note < 1 || note > 5) return json({ erreur: "Choisissez d'abord une note de 1 à 5 toques." }, 400);
+  if (titre.length > 80) return json({ erreur: "Le titre est trop long (80 caractères maximum)." }, 400);
   if (nom.length < 2 || nom.length > 40) return json({ erreur: "Indiquez un prénom ou un pseudo (2 à 40 caractères)." }, 400);
   if (texte.length < 3 || texte.length > 1000) return json({ erreur: "Le commentaire doit faire entre 3 et 1000 caractères." }, 400);
-  if (LIEN.test(nom) || LIEN.test(texte)) return json({ erreur: "Les liens ne sont pas acceptés dans les commentaires." }, 400);
+  if ([nom, titre, texte].some((v) => LIEN.test(v))) return json({ erreur: "Les liens ne sont pas acceptés dans les commentaires." }, 400);
   if (!(await estUneRecette(recette, url.origin))) return json({ erreur: "Recette inconnue." }, 404);
 
   const { blobs } = await store.list({ prefix: "attente|" });
@@ -91,7 +121,7 @@ export default async (req, context) => {
 
   const date = new Date().toISOString();
   const id = `${date.replace(/\D/g, "")}-${crypto.randomUUID().slice(0, 8)}`;
-  await store.setJSON(`attente|${recette.slice(1, -1)}|${id}`, { nom, texte, date });
+  await store.setJSON(`attente|${recette.slice(1, -1)}|${id}`, { nom, titre, note, texte, date });
   return json({ ok: true }, 201);
 };
 

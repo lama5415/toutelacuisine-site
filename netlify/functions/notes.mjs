@@ -2,9 +2,8 @@
 // Un vote = une clé vide « chemin/de/la/recette|visiteur|note » : pas de compteur
 // partagé, donc deux votes simultanés ne peuvent pas s'écraser.
 import { getStore } from "@netlify/blobs";
-import { CHEMIN, estUneRecette, json, nomStore } from "../lib/commun.mjs";
+import { CHEMIN, VISITEUR, estUneRecette, json, nomStore } from "../lib/commun.mjs";
 
-const VISITEUR = /^[a-f0-9-]{36}$/;
 
 const prefixe = (chemin) => `${chemin.slice(1, -1)}|`;
 
@@ -18,7 +17,8 @@ function compter(blobs) {
   const recettes = new Map();
   for (const [cle, note] of votes) {
     const chemin = `/${cle.split("|")[0]}/`;
-    const r = recettes.get(chemin) ?? { nombre: 0, somme: 0 };
+    const r = recettes.get(chemin) ?? { nombre: 0, somme: 0, repartition: [0, 0, 0, 0, 0] };
+    r.repartition[note - 1] += 1;
     r.nombre += 1;
     r.somme += note;
     recettes.set(chemin, r);
@@ -30,7 +30,9 @@ const arrondi = ({ nombre, somme }) => ({ nombre, moyenne: nombre ? Math.round((
 
 async function total(store, chemin) {
   const { blobs } = await store.list({ prefix: prefixe(chemin) });
-  return arrondi(compter(blobs).get(chemin) ?? { nombre: 0, somme: 0 });
+  const r = compter(blobs).get(chemin) ?? { nombre: 0, somme: 0, repartition: [0, 0, 0, 0, 0] };
+  // repartition : nombre de votes à 1, 2, 3, 4 et 5 toques.
+  return { ...arrondi(r), repartition: r.repartition };
 }
 
 // Les mieux notées d'abord. Trois notes fictives de 3 sont ajoutées à chaque

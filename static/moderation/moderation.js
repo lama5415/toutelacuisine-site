@@ -27,7 +27,7 @@ async function agir(action, cle) {
     : action === "publier" ? "Commentaire publié. Il apparaîtra sur la recette d'ici une minute." : "Commentaire supprimé.";
 }
 
-function carte({ cle, nom, texte, date }, enAttente) {
+function carte({ cle, nom, titre, note, texte, date }, enAttente) {
   const chemin = `/${cle.split("|")[1]}/`;
   const c = el("article", "com");
   const tete = el("p", "com-tete");
@@ -43,7 +43,10 @@ function carte({ cle, nom, texte, date }, enAttente) {
   const non = el("button", "btn btn-ghost", "Supprimer");
   non.onclick = () => { if (confirm(`Supprimer définitivement le commentaire de ${nom} ?`)) agir("supprimer", cle); };
   actions.append(non);
-  c.append(tete, el("p", "com-texte", texte), actions);
+  c.append(tete);
+  if (note) c.append(el("p", "com-note", `${note}/5 toques`));
+  if (titre) c.append(el("p", "com-titre", titre));
+  c.append(el("p", "com-texte", texte), actions);
   return c;
 }
 
