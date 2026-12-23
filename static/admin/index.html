@@ -7,6 +7,31 @@
   <title>Administration — TouteLaCuisine</title>
 </head>
 <body>
+  <div id="aide-connexion" role="alert" hidden style="position:fixed;z-index:99999;top:0;left:0;right:0;padding:14px 18px;background:#fff3cd;color:#4a3800;font:16px/1.4 sans-serif;text-align:center"></div>
+  <script>
+    // Decap n'affiche rien quand la fenêtre de connexion est bloquée ou fermée
+    // sans réponse : on explique alors quoi faire.
+    (function () {
+      var ouvrir = window.open, aide = document.getElementById("aide-connexion"), minuteur;
+      function dire(texte) { aide.textContent = texte; aide.hidden = !texte; }
+      window.addEventListener("message", function (e) {
+        if (e.origin === "https://api.netlify.com" && /^authorization:github:/.test(e.data)) { clearInterval(minuteur); dire(""); }
+      });
+      window.open = function (url) {
+        var w = ouvrir.apply(window, arguments), ferme = 0;
+        if (!/^https:\/\/api\.netlify\.com\/auth/.test(url)) return w;
+        clearInterval(minuteur); dire("");
+        if (!w) { dire("Votre navigateur a bloqué la fenêtre de GitHub. Autorisez les fenêtres pop-up pour ce site, puis réessayez."); return w; }
+        minuteur = setInterval(function () {
+          ferme = w.closed ? ferme + 1 : 0;
+          if (ferme < 3) return;
+          clearInterval(minuteur);
+          dire("La connexion n'a pas abouti : le site n'a pas reçu la réponse de GitHub. Réessayez dans Chrome, Safari ou Firefox, et laissez la fenêtre se fermer toute seule.");
+        }, 500);
+        return w;
+      };
+    })();
+  </script>
   <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
 </body>
 </html>
