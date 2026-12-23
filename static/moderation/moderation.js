@@ -77,7 +77,7 @@ function carteRecette(r) {
   const c = el("article", "com");
   c.append(el("p", "com-tete", `${r.author} · ${new Date(r.date).toLocaleString("fr-FR", { dateStyle: "long", timeStyle: "short" })}`), el("p", "com-titre", r.title));
   c.append(el("p", "", [CATEGORIES[r.category], r.difficulty, `budget : ${r.cost.toLowerCase()}`, r.serves,
-    r.prep_time && `préparation : ${r.prep_time}`, r.cook_time && `cuisson : ${r.cook_time}`, ...r.tags.map((t) => `#${t}`)].filter(Boolean).join(" · ")));
+    r.prep_time && `préparation : ${r.prep_time}`, r.cook_time && `cuisson : ${r.cook_time}`, ...r.tags.map((t) => `#${t.replace(/^#+/, "")}`)].filter(Boolean).join(" · ")));
   if (r.mainPhoto) c.append(imageRecette(r.id));
   const liste = (balise, titre, lignes) => {
     const l = el(balise, "");
