@@ -1,9 +1,9 @@
 <div class="recipe-badges">
-  {{ with .Params.difficulty }}<span class="badge">{{ partial "icon.html" "hat" }}{{ . | title }}</span>{{ end }}
+  {{ with .Params.difficulty }}<span class="badge">{{ partial "icon.html" "level" }}{{ . | title }}</span>{{ end }}
   {{ with .Params.cost }}<span class="badge">{{ partial "icon.html" "coin" }}{{ . }}</span>{{ end }}
   {{ with .Params.prep_time }}<span class="badge">{{ partial "icon.html" "clock" }}Préparation : {{ . }}</span>{{ end }}
   {{ with .Params.cook_time }}<span class="badge">{{ partial "icon.html" "flame" }}Cuisson : {{ . }}</span>{{ end }}
   {{ with .Params.serves }}<span class="badge">{{ partial "icon.html" "utensils" }}{{ . }}</span>{{ end }}
   {{ if gt (.Params.votes | default 0) 0 }}<span class="badge">{{ partial "icon.html" "thumb" }}{{ .Params.votes }}</span>{{ end }}
-  <span class="badge" data-note-badge hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="fill:#e0b03a;stroke:#a87a12"><path d="m12 2.6 2.9 6 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.5l6.5-.9z"/></svg><span></span></span>
+  <span class="badge note-toque" data-note-badge hidden>{{ partial "icon.html" "toque" }}<span></span></span>
 </div>

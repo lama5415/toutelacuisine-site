@@ -1,12 +1,12 @@
-{{- /* Notes en étoiles : affichées et envoyées par assets/js/notes.js (cachées sans JavaScript). */ -}}
+{{- /* Notes en toques : affichées et envoyées par assets/js/notes.js (cachées sans JavaScript). */ -}}
 <section class="notes" data-notes="{{ .RelPermalink }}" hidden>
   <h2>Vous avez essayé cette recette ?</h2>
   <form>
     <fieldset>
       <legend>Donnez-lui une note</legend>
-      <div class="notes-etoiles">
+      <div class="notes-toques">
         {{ range $i, $mot := slice "Pas bon" "Moyen" "Bon" "Très bon" "Excellent" }}{{ $n := add $i 1 }}
-        <label title="{{ $mot }}"><input type="radio" name="note" value="{{ $n }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 6 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.5l6.5-.9z"/></svg><span class="notes-sr">{{ $n }} étoile{{ if gt $n 1 }}s{{ end }} : {{ $mot }}</span></label>
+        <label title="{{ $mot }}"><input type="radio" name="note" value="{{ $n }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 20.5v-7A4.7 4.7 0 1 1 7.8 5a4.8 4.8 0 0 1 8.4 0 4.7 4.7 0 1 1 1.3 8.5v7zM6.5 17c3.5-.8 7.5-.8 11 0"/></svg><span class="notes-sr">{{ $n }} toque{{ if gt $n 1 }}s{{ end }} : {{ $mot }}</span></label>
         {{ end }}
       </div>
     </fieldset>

@@ -1,10 +1,10 @@
-// Notes en étoiles d'une recette (voir netlify/functions/notes.mjs).
+// Notes en toques d'une recette (voir netlify/functions/notes.mjs).
 (() => {
   const bloc = document.querySelector("[data-notes]");
   if (!bloc) return;
   const recette = bloc.dataset.notes;
   const choix = [...bloc.querySelectorAll("input")];
-  const etoiles = bloc.querySelector(".notes-etoiles");
+  const toques = bloc.querySelector(".notes-toques");
   const total = bloc.querySelector(".notes-total");
   const message = bloc.querySelector(".notes-message");
   const retirer = bloc.querySelector(".notes-retirer");
@@ -42,7 +42,7 @@
 
   function afficherChoix(note) {
     choix.forEach((c) => { c.checked = Number(c.value) === note; });
-    etoiles.dataset.note = note;
+    toques.dataset.note = note;
     retirer.hidden = !note;
   }
 
@@ -72,14 +72,14 @@
 
   // Le vote part au clic, ou avec Entrée/Espace au clavier : les flèches ne font que choisir.
   let clavier = false;
-  etoiles.addEventListener("keydown", (e) => {
+  toques.addEventListener("keydown", (e) => {
     clavier = e.key.startsWith("Arrow");
     if ((e.key === "Enter" || e.key === " ") && e.target.checked) { e.preventDefault(); voter(Number(e.target.value)); }
   });
-  etoiles.addEventListener("pointerdown", () => { clavier = false; });
-  etoiles.addEventListener("change", (e) => {
+  toques.addEventListener("pointerdown", () => { clavier = false; });
+  toques.addEventListener("change", (e) => {
     const note = Number(e.target.value);
-    if (clavier) { etoiles.dataset.note = note; message.textContent = "Appuyez sur Entrée pour valider votre note."; }
+    if (clavier) { toques.dataset.note = note; message.textContent = "Appuyez sur Entrée pour valider votre note."; }
     else voter(note);
   });
   bloc.querySelector("form").addEventListener("submit", (e) => e.preventDefault());
