@@ -4,7 +4,7 @@
 // Clés : « attente|recettes/categorie/slug|identifiant » puis « publie|… »,
 // et « utile|recettes/categorie/slug|identifiant|visiteur » pour chaque clic sur « Utile ».
 import { getStore } from "@netlify/blobs";
-import { CHEMIN, LIEN, VISITEUR, estModerateur, estUneRecette, json, nettoyer, nomStore, nouvelId } from "../lib/commun.mjs";
+import { CHEMIN, LIEN, VISITEUR, estUneRecette, json, nettoyer, nomStore, nouvelId, refusModerateur } from "../lib/commun.mjs";
 
 const CLE = /^(attente|publie)\|[a-z0-9_/-]+\|[a-z0-9-]+$/;
 const ID = /^\d{17}-[a-f0-9]{8}$/;
@@ -29,7 +29,8 @@ export default async (req, context) => {
   const moderation = url.searchParams.has("moderation");
 
   if (req.method !== "GET" && req.method !== "POST") return json({ erreur: "méthode non autorisée" }, 405);
-  if (moderation && !(await estModerateur(req))) return json({ erreur: "accès réservé" }, 403);
+  const refus = moderation ? await refusModerateur(req) : null;
+  if (refus) return refus;
 
   if (req.method === "GET") {
     if (moderation) {

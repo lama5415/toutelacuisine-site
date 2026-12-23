@@ -134,15 +134,25 @@ function carteRecette(r) {
 
 /* ----- Chargement ----- */
 
+const nomDuCompte = () => fetch("https://api.github.com/user", { headers: { Authorization: `Bearer ${getToken()}` } })
+  .then((r) => r.json()).then((u) => (u.login ? `« ${u.login} »` : ""), () => "");
+
 async function charger() {
   const [r, p] = await Promise.all([API, API_RECETTES].map((a) => fetch(a, { headers: entetes() }).catch(() => null)));
-  if (r?.status === 403) {
-    clearToken();
-    return connexion("Connexion expirée, ou compte GitHub sans droit d'écriture sur le site. Reconnectez-vous.");
+  if (!r?.ok || !p?.ok) {
+    const echec = r?.ok ? p : r;
+    const { code } = await echec?.json().catch(() => ({})) ?? {};
+    if (code === "connexion" || code === "droits") {
+      const compte = code === "droits" ? await nomDuCompte() : "";
+      clearToken();
+      return connexion(code === "droits"
+        ? `Vous êtes connecté à GitHub avec le compte ${compte || "d'une autre personne"}, qui n'a pas le droit de modifier le site. Déconnectez-vous de github.com, puis reconnectez-vous avec le bon compte.`
+        : "La connexion a expiré, ou GitHub l'a refusée. Reconnectez-vous.");
+    }
+    return connexion(`La connexion à GitHub a réussi, mais la liste n'a pas pu être chargée (${code ?? echec?.status ?? "pas de réseau"}). Rechargez la page dans un instant.`);
   }
   $("#login-screen").hidden = true;
   $("#page").hidden = false;
-  if (!r?.ok || !p?.ok) { $("#etat").textContent = "Impossible de charger la page. Rechargez-la."; return; }
   const { attente: recettes } = await p.json();
   $("#nb-recettes").textContent = recettes.length ? `(${recettes.length})` : "";
   $("#recettes").replaceChildren(...(recettes.length ? recettes.map(carteRecette) : [el("p", "vide", "Aucune recette à valider pour le moment.")]));
