@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Commentaires — TouteLaCuisine</title>
+  <title>Relecture — TouteLaCuisine</title>
   <link rel="icon" href="/app/icons/icon-192.png">
   <link rel="stylesheet" href="/app/app.css">
   <style>
@@ -16,6 +16,10 @@
     .com-texte { white-space: pre-line; overflow-wrap: anywhere; margin: 0.4rem 0 0.75rem; }
     .com-note { color: #8a5f00; font-weight: 600; margin-top: 0.4rem; }
     .com-titre { font-weight: 700; }
+    .com img { display: block; max-width: 100%; max-height: 320px; border-radius: 10px; margin: 0.6rem 0; }
+    .com h3 { margin: 0.6rem 0 0.2rem; }
+    .com ul, .com ol { padding-left: 1.4rem; overflow-wrap: anywhere; }
+    .com-actions { margin-top: 0.75rem; }
     .com-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
     .vide, #etat { color: var(--text-muted); }
   </style>
@@ -23,20 +27,22 @@
 <body>
   <div id="login-screen" class="login-screen" hidden>
     <h1>Toute<span>La</span>Cuisine</h1>
-    <p>Relecture des commentaires, réservée aux contributeurs du site.</p>
+    <p>Relecture des recettes et des commentaires, réservée aux contributeurs du site.</p>
     <button id="login-btn" class="btn btn-primary btn-big">Se connecter avec GitHub</button>
     <p id="login-error" class="error" hidden></p>
   </div>
   <div id="page" hidden>
     <header class="app-header">
-      <div class="app-title">Les <span>commentaires</span></div>
+      <div class="app-title">La <span>relecture</span></div>
       <a class="user-chip" href="/app/">Nouvelle recette</a>
     </header>
     <main>
       <p id="etat" role="status"></p>
-      <h2>À valider <span id="nb-attente"></span></h2>
+      <h2>Recettes proposées <span id="nb-recettes"></span></h2>
+      <div id="recettes"></div>
+      <h2>Commentaires à valider <span id="nb-attente"></span></h2>
       <div id="attente"></div>
-      <h2>Déjà en ligne</h2>
+      <h2>Commentaires en ligne</h2>
       <div id="publies"></div>
     </main>
   </div>

@@ -21,9 +21,13 @@ menu:
       url: '/users/'
       weight: 3
       params: { icon: 'users' }
+    - name: 'Proposer une recette'
+      url: '/proposer/'
+      weight: 4
+      params: { icon: 'plus' }
     - name: 'À propos'
       url: '/a-propos/'
-      weight: 4
+      weight: 5
       params: { icon: 'info' }
 
 taxonomies:

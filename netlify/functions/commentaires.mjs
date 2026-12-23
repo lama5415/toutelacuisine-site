@@ -4,18 +4,11 @@
 // Clés : « attente|recettes/categorie/slug|identifiant » puis « publie|… »,
 // et « utile|recettes/categorie/slug|identifiant|visiteur » pour chaque clic sur « Utile ».
 import { getStore } from "@netlify/blobs";
-import { CHEMIN, VISITEUR, estUneRecette, json, nomStore } from "../lib/commun.mjs";
+import { CHEMIN, LIEN, VISITEUR, estModerateur, estUneRecette, json, nettoyer, nomStore, nouvelId } from "../lib/commun.mjs";
 
-const DEPOT = "lama5415/toutelacuisine-site";
 const CLE = /^(attente|publie)\|[a-z0-9_/-]+\|[a-z0-9-]+$/;
 const ID = /^\d{17}-[a-f0-9]{8}$/;
 const MAX_ATTENTE = 300;
-const LIEN = /https?:|www\.|\[url|<a\s|\b[a-z0-9-]+\.(?:com|net|org|info|biz|ru|cn|xyz)\b/i;
-
-const nettoyer = (v) =>
-  typeof v === "string"
-    ? v.normalize("NFC").replace(/\r\n?/g, "\n").replace(/[\p{Cc}\p{Cf}]/gu, (c) => (c === "\n" || c === "\u200d" ? c : "")).replace(/\n{3,}/g, "\n\n").trim()
-    : "";
 
 async function lire(store, prefix, max = 200) {
   const { blobs } = await store.list({ prefix });
@@ -29,15 +22,6 @@ const supprimerTout = async (store, prefix) => {
   const { blobs } = await store.list({ prefix });
   await Promise.all(blobs.map((b) => store.delete(b.key)));
 };
-
-async function estModerateur(req) {
-  const autorisation = req.headers.get("authorization") ?? "";
-  if (!/^Bearer [\w-]{10,255}$/.test(autorisation)) return false;
-  const r = await fetch(`https://api.github.com/repos/${DEPOT}`, {
-    headers: { authorization: autorisation, accept: "application/vnd.github+json", "user-agent": "toutelacuisine-site" },
-  });
-  return r.ok && (await r.json()).permissions?.push === true;
-}
 
 export default async (req, context) => {
   const url = new URL(req.url);
@@ -119,8 +103,7 @@ export default async (req, context) => {
   const { blobs } = await store.list({ prefix: "attente|" });
   if (blobs.length >= MAX_ATTENTE) return json({ erreur: "Trop de commentaires sont en attente. Réessayez plus tard." }, 503);
 
-  const date = new Date().toISOString();
-  const id = `${date.replace(/\D/g, "")}-${crypto.randomUUID().slice(0, 8)}`;
+  const { id, date } = nouvelId();
   await store.setJSON(`attente|${recette.slice(1, -1)}|${id}`, { nom, titre, note, texte, date });
   return json({ ok: true }, 201);
 };

@@ -1,0 +1,61 @@
+{{ define "main" }}
+<article class="container section proposer">
+  <h1 class="page-title">{{ .Title }}</h1>
+  <p>Partagez votre recette maison, sans créer de compte. Nous la relisons, puis elle paraît sur le site avec votre prénom.</p>
+  <noscript><p>Ce formulaire a besoin de JavaScript pour fonctionner.</p></noscript>
+  <form class="avis-form proposer-form" hidden>
+    <label for="r-titre">Nom de la recette</label>
+    <input id="r-titre" name="titre" required minlength="3" maxlength="100" placeholder="Ex. : Gratin de courgettes de ma grand-mère">
+
+    <div class="proposer-grille">
+      <div><label for="r-categorie">Catégorie</label>
+        <select id="r-categorie" name="categorie" required>
+          <option value="">Choisir…</option>
+          <option value="aperitif">Apéritif</option>
+          <option value="entree">Entrée</option>
+          <option value="plat-principal">Plat principal</option>
+          <option value="accompagnement">Accompagnement</option>
+          <option value="sauce">Sauce</option>
+          <option value="dessert">Dessert</option>
+          <option value="cocktail">Cocktail</option>
+        </select></div>
+      <div><label for="r-difficulte">Difficulté</label>
+        <select id="r-difficulte" name="difficulte"><option>Facile</option><option>Moyen</option><option>Difficile</option></select></div>
+      <div><label for="r-budget">Budget</label>
+        <select id="r-budget" name="budget"><option value="Bon Marché">Bon marché</option><option>Moyen</option><option>Cher</option></select></div>
+      <div><label for="r-personnes">Pour combien de personnes ?</label>
+        <input id="r-personnes" name="personnes" type="number" inputmode="numeric" min="1" max="100" required></div>
+      <div><label for="r-preparation">Préparation (minutes)</label>
+        <input id="r-preparation" name="preparation" type="number" inputmode="numeric" min="1" max="2880" required></div>
+      <div><label for="r-cuisson">Cuisson (minutes, 0 si aucune)</label>
+        <input id="r-cuisson" name="cuisson" type="number" inputmode="numeric" min="0" max="2880" required></div>
+    </div>
+
+    <label for="r-ingredients">Ingrédients</label>
+    <p class="avis-info" id="aide-ingredients">Un ingrédient par ligne, avec la quantité.</p>
+    <textarea id="r-ingredients" name="ingredients" required rows="7" maxlength="4000" aria-describedby="aide-ingredients" placeholder="4 courgettes&#10;20 cl de crème&#10;100 g de gruyère râpé"></textarea>
+
+    <label for="r-etapes">Étapes de la recette</label>
+    <p class="avis-info" id="aide-etapes">Une étape par ligne. Les numéros s'ajoutent tout seuls.</p>
+    <textarea id="r-etapes" name="etapes" required rows="9" maxlength="10000" aria-describedby="aide-etapes" placeholder="Préchauffer le four à 180 °C.&#10;Couper les courgettes en rondelles."></textarea>
+
+    <label for="r-astuce">Votre astuce <small>(facultatif)</small></label>
+    <input id="r-astuce" name="astuce" maxlength="500">
+
+    <label for="r-photo">Une photo de votre plat <small>(facultatif)</small></label>
+    <input id="r-photo" type="file" accept="image/*">
+    <p class="proposer-photo" hidden><img alt="Aperçu de votre photo"><button type="button" class="notes-retirer">Retirer la photo</button></p>
+
+    <label for="r-nom">Votre prénom ou pseudo</label>
+    <input id="r-nom" name="nom" required minlength="2" maxlength="40" autocomplete="nickname">
+
+    <p class="notes-sr" aria-hidden="true"><label>Ne pas remplir <input name="site" tabindex="-1" autocomplete="off"></label></p>
+    <label class="proposer-accord"><input type="checkbox" name="accord" required> <span>J'ai écrit ce texte avec mes propres mots, la photo est à moi, et j'accepte qu'ils soient publiés sur Toute La Cuisine.</span></label>
+    <button class="btn btn-primary">Envoyer ma recette</button>
+  </form>
+  <p class="avis-message proposer-message" role="status" tabindex="-1"></p>
+  <button type="button" class="btn btn-primary proposer-autre" hidden>Proposer une autre recette</button>
+</article>
+{{ $js := resources.Get "js/proposer.js" | minify | fingerprint }}
+<script type="module" src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{ end }}
