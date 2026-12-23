@@ -6,4 +6,4 @@ Toute La Cuisine est un site de recettes partagées par une communauté de cuisi
 
 Vous y trouverez des recettes faites maison, de l'apéritif au dessert : parcourez [toutes les recettes](/recettes/), [cherchez un plat ou un ingrédient](/recherche/), ou découvrez [les cuisiniers](/users/) qui les ont partagées.
 
-Vous avez une bonne recette ? [Proposez-la](/proposer/) : aucun compte n'est nécessaire.
+Vous avez une bonne recette ? [Ajoutez-la](/app/) : aucun compte n'est nécessaire.

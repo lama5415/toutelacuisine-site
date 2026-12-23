@@ -12,6 +12,12 @@
   [headers.values]
     Cache-Control = "no-cache"
 
+# Ancienne adresse du formulaire des visiteurs
+[[redirects]]
+  from = "/proposer/*"
+  to = "/app/"
+  status = 301
+
 # La PWA de saisie gère son propre cache (service worker) : no-cache côté CDN
 # pour que sw.js et le shell se mettent à jour dès le déploiement
 [[headers]]

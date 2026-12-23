@@ -63,9 +63,9 @@ Note : le workflow éditorial (brouillon/PR) n'est pas simulé par le backend lo
 en mode fichier — la publication écrit directement le fichier. Le comportement PR
 ne se voit qu'en production avec le backend GitHub.
 
-## 7. PWA de saisie mobile (`/app/`)
+## 7. « Ajouter une recette » (`/app/`)
 
-Alternative à Decap pour saisir une recette depuis un téléphone : formulaire en
+Ouverte aux visiteurs (envoi à relire, §8) et aux contributeurs (publication directe) : formulaire en
 cinq écrans (infos, photo, ingrédients, étapes avec photos, publication), photos
 compressées côté client, brouillon conservé sur l'appareil (IndexedDB).
 
@@ -78,8 +78,8 @@ via l'API GitHub (pas de workflow éditorial), qui déclenche le rebuild Netlify
 
 ### Utilisation
 
-1. Ouvrir `https://toutelacuisine.com/app/` sur le téléphone → « Se connecter
-   avec GitHub » (une seule fois, le jeton est mémorisé).
+1. Ouvrir `https://toutelacuisine.com/app/` sur le téléphone → « Connexion »
+   avec GitHub (une seule fois, le jeton est mémorisé).
 2. Pour l'installer comme appli : menu du navigateur → « Ajouter à l'écran
    d'accueil » (iOS Safari) ou invite d'installation (Android Chrome).
 
@@ -104,6 +104,6 @@ via l'API GitHub (pas de workflow éditorial), qui déclenche le rebuild Netlify
   `netlify/lib/`), données dans Netlify Blobs : rien à configurer.
 - Les commentaires ne sont visibles qu'après validation sur
   `https://toutelacuisine.com/moderation/` (connexion GitHub, rôle **Write**).
-- Recettes proposées sur `/proposer/` : `netlify/functions/recettes.mjs` les garde
-  en attente. « Publier » dans `/moderation/` crée le commit sur `main` avec le
+- `/app/` est ouverte à tous. Sans connexion, la recette est gardée en attente par
+  `netlify/functions/recettes.mjs` ; connecté avec le rôle **Write**, on publie directement. « Publier » dans `/moderation/` crée le commit sur `main` avec le
   compte GitHub du relecteur (même code que `/app/`), puis vide la file.

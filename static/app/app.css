@@ -60,14 +60,15 @@ input, select, textarea {
   z-index: 10;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  gap: 0.25rem;
   background: var(--card-bg);
   border-bottom: 3px solid var(--vert);
   padding: 0.7rem 1rem;
   padding-top: calc(0.7rem + env(safe-area-inset-top));
   box-shadow: var(--shadow);
 }
-.app-title { font-weight: 700; font-size: 1.1rem; }
+.app-title { font-weight: 700; font-size: 1.1rem; margin-right: auto; }
+.app-back { color: var(--vert); white-space: nowrap; margin-right: 0.9rem; }
 .app-title span { color: var(--vert); }
 
 .user-chip {
@@ -403,4 +404,10 @@ main {
 .nav-bar #nav-next { margin-left: auto; }
 
 /* Lien vers la relecture des commentaires, dans l'en-tête */
-#comments-link { flex: none; margin: 0 0.5rem 0 auto; }
+#comments-link, #login-btn { flex: none; max-width: none; }
+
+/* Page ouverte aux visiteurs */
+.intro { max-width: 640px; margin: 0 auto; padding: 1rem 1rem 0; color: var(--text-muted); }
+.login-message { max-width: 640px; margin: 0 auto; padding: 0.75rem 1rem 0; font-weight: 600; }
+.toggle-row input { flex: none; }
+.piege { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

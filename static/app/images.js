@@ -5,10 +5,10 @@
 const MAX_EDGE = 1600;
 const QUALITY = 0.85;
 
-export async function compressImage(file) {
+export async function compressImage(file, maxEdge = MAX_EDGE) {
   const bitmap = await createImageBitmap(file, { imageOrientation: "from-image" });
   try {
-    const scale = Math.min(1, MAX_EDGE / Math.max(bitmap.width, bitmap.height));
+    const scale = Math.min(1, maxEdge / Math.max(bitmap.width, bitmap.height));
     const w = Math.round(bitmap.width * scale);
     const h = Math.round(bitmap.height * scale);
 

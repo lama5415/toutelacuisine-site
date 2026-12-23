@@ -21,8 +21,8 @@ menu:
       url: '/users/'
       weight: 3
       params: { icon: 'users' }
-    - name: 'Proposer une recette'
-      url: '/proposer/'
+    - name: 'Ajouter une recette'
+      url: '/app/'
       weight: 4
       params: { icon: 'plus' }
     - name: 'À propos'

@@ -56,41 +56,40 @@ function carte({ cle, nom, titre, note, texte, date }, enAttente) {
 
 /* ----- Recettes proposées ----- */
 
-// « 45 minutes », « 2 heures » ou « 1 h 15 » : formats compris par layouts/partials/seo/duration.html.
-const minutes = (n) => {
-  const h = Math.floor(n / 60);
-  const m = n % 60;
-  if (h && m) return `${h} h ${String(m).padStart(2, "0")}`;
-  return h ? `${h} heure${h > 1 ? "s" : ""}` : m ? `${m} minute${m > 1 ? "s" : ""}` : "";
-};
-
 const retirerRecette = (id) =>
   fetch(API_RECETTES, { method: "POST", headers: entetes(), body: JSON.stringify({ action: "retirer", id }) }).then((r) => r.ok, () => false);
 
 async function lirePhoto(id) {
-  const r = await fetch(`${API_RECETTES}&photo=${id}`, { headers: entetes() });
+  const r = await fetch(`${API_RECETTES}&photo=${encodeURIComponent(id)}`, { headers: entetes() });
   if (!r.ok) throw new Error("la photo n'a pas pu être chargée");
   return r.blob();
 }
 
+function imageRecette(id) {
+  const img = el("img", "");
+  img.alt = "Photo envoyée";
+  lirePhoto(id).then((b) => { img.src = URL.createObjectURL(b); }, () => { img.replaceWith(el("p", "vide", "La photo n'a pas pu être chargée.")); });
+  return img;
+}
+const photosEtape = (r, i) => Array.from({ length: r.steps[i].photos }, (_, j) => `${r.id}|${i + 1}-${j + 1}`);
+
 function carteRecette(r) {
   const c = el("article", "com");
-  c.append(el("p", "com-tete", `${r.nom} · ${new Date(r.date).toLocaleString("fr-FR", { dateStyle: "long", timeStyle: "short" })}`), el("p", "com-titre", r.titre));
-  c.append(el("p", "", `${CATEGORIES[r.categorie]} · ${r.difficulte} · budget : ${r.budget.toLowerCase()} · ${r.personnes} personne${r.personnes > 1 ? "s" : ""} · préparation ${minutes(r.preparation)}${r.cuisson ? ` · cuisson ${minutes(r.cuisson)}` : ""}`));
-  if (r.photo) {
-    const img = el("img", "");
-    img.alt = `Photo de ${r.nom}`;
-    lirePhoto(r.id).then((b) => { img.src = URL.createObjectURL(b); }, () => { img.replaceWith(el("p", "vide", "La photo n'a pas pu être chargée.")); });
-    c.append(img);
-  }
+  c.append(el("p", "com-tete", `${r.author} · ${new Date(r.date).toLocaleString("fr-FR", { dateStyle: "long", timeStyle: "short" })}`), el("p", "com-titre", r.title));
+  c.append(el("p", "", [CATEGORIES[r.category], r.difficulty, `budget : ${r.cost.toLowerCase()}`, r.serves,
+    r.prep_time && `préparation : ${r.prep_time}`, r.cook_time && `cuisson : ${r.cook_time}`, ...r.tags.map((t) => `#${t}`)].filter(Boolean).join(" · ")));
+  if (r.mainPhoto) c.append(imageRecette(r.id));
   const liste = (balise, titre, lignes) => {
     const l = el(balise, "");
-    l.append(...lignes.map((x) => el("li", "", x)));
-    c.append(el("h3", "", titre), l);
+    l.append(...lignes.map((x) => el("li", "com-ligne", x)));
+    if (lignes.length) c.append(el("h3", "", titre), l);
+    return l;
   };
   liste("ul", "Ingrédients", r.ingredients);
-  liste("ol", "Préparation", r.etapes);
-  if (r.astuce) liste("ul", "Astuce", [r.astuce]);
+  const etapes = liste("ol", "Préparation", r.steps.map((s) => s.text));
+  r.steps.forEach((_, i) => etapes.children[i].append(...photosEtape(r, i).map(imageRecette)));
+  liste("ul", "Astuces", r.tips);
+  if (r.wine_pairing) liste("ul", "Accord mets-vin", [r.wine_pairing]);
 
   const actions = el("div", "com-actions");
   const oui = el("button", "btn btn-primary", "Publier");
@@ -101,19 +100,17 @@ function carteRecette(r) {
   oui.onclick = async () => {
     oui.disabled = non.disabled = true;
     try {
-      const { url } = await publishRecipe({
-        title: r.titre, category: r.categorie, difficulty: r.difficulte, cost: r.budget, tags: [], author: r.nom,
-        prep_time: minutes(r.preparation), cook_time: minutes(r.cuisson), serves: `${r.personnes} personne${r.personnes > 1 ? "s" : ""}`,
-        ingredients: r.ingredients, steps: r.etapes.map((text) => ({ text, photos: [] })), tips: r.astuce ? [r.astuce] : [],
-        // Refaite ici : ce qui part sur le site est toujours un JPEG propre, sans données cachées (lieu, appareil).
-        mainPhoto: r.photo ? await compressImage(await lirePhoto(r.id)) : null, wine_pairing: "", draft: false,
-      }, (message) => { suivi.textContent = message; });
+      // Photos refaites ici : ce qui part sur le site est toujours un JPEG propre, sans données cachées (lieu, appareil).
+      const photo = async (id) => compressImage(await lirePhoto(id));
+      const steps = await Promise.all(r.steps.map(async ({ text }, i) => ({ text, photos: await Promise.all(photosEtape(r, i).map(photo)) })));
+      const { url } = await publishRecipe({ ...r, steps, mainPhoto: r.mainPhoto ? await photo(r.id) : null, draft: false },
+        (message) => { suivi.textContent = message; });
       const retiree = await retirerRecette(r.id);
       const lien = el("a", "", "la voir");
       lien.href = url;
       if (retiree) await charger();
       else suivi.textContent = "Recette publiée, mais restée dans la liste : supprimez-la d'ici, sans la publier à nouveau.";
-      etat.replaceChildren(`« ${r.titre} » est publiée. Elle sera en ligne d'ici 2 minutes : `, lien, ".");
+      etat.replaceChildren(`« ${r.title} » est publiée. Elle sera en ligne d'ici 2 minutes : `, lien, ".");
       etat.scrollIntoView({ block: "center" });
       non.disabled = false;
     } catch (e) {
@@ -122,7 +119,7 @@ function carteRecette(r) {
     }
   };
   non.onclick = async () => {
-    if (!confirm(`Supprimer définitivement la recette « ${r.titre} » de ${r.nom} ?`)) return;
+    if (!confirm(`Supprimer définitivement la recette « ${r.title} » de ${r.author} ?`)) return;
     const ok = await retirerRecette(r.id);
     await charger();
     etat.textContent = ok ? "Recette supprimée." : "L'action n'a pas abouti. Réessayez.";
