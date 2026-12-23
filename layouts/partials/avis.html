@@ -1,0 +1,52 @@
+{{- /* Notes et commentaires : affichés et envoyés par assets/js/avis.js (cachés sans JavaScript).
+       netlify/lib/commun.mjs reconnaît une recette à l'attribut data-notes. */ -}}
+<section class="avis" id="avis" data-notes="{{ .RelPermalink }}" hidden>
+  <h2>Avis des gourmands</h2>
+  <template data-toque>{{ partial "icon.html" "toque" }}</template>
+  <div class="avis-colonnes">
+    <div>
+      <p class="avis-moyenne"></p>
+      <p class="avis-nombre"></p>
+      <ul class="avis-barres"></ul>
+      <form class="notes">
+        <h3>Vous avez essayé cette recette ?</h3>
+        <fieldset>
+          <legend>Donnez-lui une note</legend>
+          <div class="notes-toques">
+            {{ range $i, $mot := slice "Pas bon" "Moyen" "Bon" "Très bon" "Excellent" }}{{ $n := add $i 1 }}
+            <label title="{{ $mot }}"><input type="radio" name="note" value="{{ $n }}">{{ partial "icon.html" "toque" }}<span class="notes-sr">{{ $n }} toque{{ if gt $n 1 }}s{{ end }} : {{ $mot }}</span></label>
+            {{ end }}
+          </div>
+        </fieldset>
+        <p class="notes-message" role="status"></p>
+        <button type="button" class="notes-retirer" hidden>Retirer ma note</button>
+      </form>
+    </div>
+    <div>
+      <form class="avis-form" hidden>
+        <h3>Ajoutez un commentaire <small>(facultatif)</small></h3>
+        <label for="avis-titre">Titre</label>
+        <input id="avis-titre" name="titre" maxlength="80" placeholder="Le plus important à retenir">
+        <label for="avis-texte">Votre commentaire</label>
+        <textarea id="avis-texte" name="texte" required minlength="3" maxlength="1000" rows="4" placeholder="Qu'avez-vous aimé ? Avez-vous changé quelque chose ?"></textarea>
+        <label for="avis-nom">Votre prénom ou pseudo</label>
+        <input id="avis-nom" name="nom" required minlength="2" maxlength="40" autocomplete="nickname">
+        <p class="notes-sr" aria-hidden="true"><label>Ne pas remplir <input name="site" tabindex="-1" autocomplete="off"></label></p>
+        <p class="avis-info">Votre commentaire sera relu avant d'être publié. Il sera visible par tous : n'y mettez pas d'adresse ni de téléphone.</p>
+        <button class="btn btn-primary">Envoyer</button>
+      </form>
+      <p class="avis-message" role="status"></p>
+      <div class="avis-tete">
+        <h3>Commentaires <span class="avis-compte"></span></h3>
+        <select aria-label="Trier les commentaires" hidden>
+          <option value="utile">Les plus utiles</option>
+          <option value="recent">Les plus récents</option>
+        </select>
+      </div>
+      <p class="avis-vide">Aucun commentaire pour le moment. Donnez une note, puis racontez-nous comment la recette s'est passée !</p>
+      <ul class="avis-liste"></ul>
+    </div>
+  </div>
+</section>
+{{ $js := resources.Get "js/avis.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>

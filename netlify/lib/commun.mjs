@@ -1,6 +1,8 @@
 // Outils partagés par les fonctions notes et commentaires.
 export const CHEMIN = /^\/(?:[a-z0-9_-]+\/){1,3}$/;
 
+export const VISITEUR = /^[a-f0-9-]{36}$/;
+
 export const json = (corps, statut = 200, entetes = {}) =>
   new Response(JSON.stringify(corps), {
     status: statut,

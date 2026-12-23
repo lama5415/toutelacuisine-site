@@ -5,5 +5,5 @@
   {{ with .Params.cook_time }}<span class="badge">{{ partial "icon.html" "flame" }}Cuisson : {{ . }}</span>{{ end }}
   {{ with .Params.serves }}<span class="badge">{{ partial "icon.html" "utensils" }}{{ . }}</span>{{ end }}
   {{ if gt (.Params.votes | default 0) 0 }}<span class="badge">{{ partial "icon.html" "thumb" }}{{ .Params.votes }}</span>{{ end }}
-  <span class="badge note-toque" data-note-badge hidden>{{ partial "icon.html" "toque" }}<span></span></span>
+  <a class="badge note-toque" href="#avis" data-note-badge hidden>{{ partial "icon.html" "toque" }}<span></span></a>
 </div>

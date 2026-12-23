@@ -707,15 +707,40 @@ a:hover { text-decoration: underline; }
 }
 
 /* --------------------------------------------------------------------------
-   Notes des recettes (toques)
+   Avis des visiteurs : note en toques et commentaires
    -------------------------------------------------------------------------- */
-.notes { max-width: 800px; margin: 2rem 0 0; padding: 1.25rem; text-align: center; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card-bg); }
+
 .note-toque .icon { fill: #e0b03a; color: #8a5f00; }
-.notes[hidden], .badge[hidden] { display: none; }
-.notes h2 { font-family: var(--serif); font-size: 1.35rem; line-height: 1.3; }
+.badge[hidden], .avis[hidden], .avis [hidden] { display: none; }
+.notes-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.avis { max-width: 800px; margin: 2.5rem 0 0; padding-top: 1.5rem; border-top: 1px solid var(--border); scroll-margin-top: 1rem; }
+.avis h2 { font-family: var(--serif); font-size: 1.6rem; line-height: 1.3; }
+.avis h3 { font-family: var(--serif); font-size: 1.2rem; line-height: 1.3; }
+.avis-colonnes { display: grid; gap: 2rem; margin-top: 1rem; }
+.avis-colonnes > * { min-width: 0; }
+@media (min-width: 760px) { .avis-colonnes { grid-template-columns: 270px 1fr; gap: 2.5rem; } }
+
+/* Rangée de toques, remplie selon la note (--part) */
+.toques { position: relative; display: inline-flex; vertical-align: middle; }
+.toques > span { display: inline-flex; }
+.toques svg { flex: none; width: 1.25em; height: 1.25em; margin-right: 0.12em; fill: transparent; stroke: #a87a12; stroke-width: 1.4; stroke-linejoin: round; }
+.toques > .toques-pleines { position: absolute; inset: 0 auto 0 0; width: var(--part); overflow: hidden; }
+.toques-pleines svg { fill: #e0b03a; }
+
+.avis-moyenne { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.6rem; font-size: 1.15rem; font-weight: 600; }
+.avis-moyenne .toques { font-size: 1.25rem; }
+.avis-nombre { color: var(--text-muted); }
+.avis-barres { list-style: none; padding: 0; margin: 0.75rem 0 1.5rem; }
+.avis-barres li { display: grid; grid-template-columns: 4.9rem 1fr 3rem; align-items: center; gap: 0.6rem; margin: 0.35rem 0; font-size: 0.95rem; white-space: nowrap; }
+.avis-barres li > span:last-child { text-align: right; }
+.avis-barre { height: 18px; border: 1px solid #a9a48d; border-radius: 5px; background: #fff; overflow: hidden; }
+.avis-barre i { display: block; height: 100%; background: #e0b03a; }
+
+.notes { padding-top: 1.25rem; border-top: 1px solid var(--border); }
 .notes fieldset { border: 0; }
-.notes legend { margin: 0.25rem auto 0; color: var(--text-muted); }
-.notes-toques { display: inline-flex; margin: 0.25rem 0; }
+.notes legend { color: var(--text-muted); }
+.notes-toques { display: inline-flex; margin: 0.25rem 0 0 -0.3rem; }
 .notes-toques label { position: relative; padding: 0.3rem; cursor: pointer; }
 .notes-toques input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
 .notes-toques svg { display: block; width: 38px; height: 38px; fill: #e0b03a; stroke: #a87a12; stroke-width: 1.2; stroke-linejoin: round; }
@@ -730,32 +755,31 @@ a:hover { text-decoration: underline; }
   .notes-toques label:hover ~ label svg { fill: transparent; }
 }
 .notes-toques input:focus-visible + svg { outline: 3px solid var(--vert); outline-offset: 2px; border-radius: 6px; }
-.notes-total { font-weight: 600; }
-.notes-message { min-height: 1.6em; color: var(--text-muted); }
-.notes-retirer { font: inherit; font-size: 0.9rem; color: var(--vert); background: none; border: 0; padding: 0.4rem 0.6rem; text-decoration: underline; cursor: pointer; }
-.notes-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.notes-message:empty { display: none; }
+.notes-retirer { font: inherit; font-size: 0.9rem; color: var(--vert); background: none; border: 0; padding: 0.4rem 0; text-decoration: underline; cursor: pointer; }
 
-/* --------------------------------------------------------------------------
-   Commentaires des recettes
-   -------------------------------------------------------------------------- */
+.avis-form { margin-bottom: 1.5rem; padding: 1.25rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card-bg); }
+.avis-form > label { display: block; margin: 0.75rem 0 0.25rem; font-weight: 600; }
+.avis-form > input, .avis-form textarea { display: block; width: 100%; padding: 0.6rem 0.8rem; font: inherit; color: var(--text); background: #fff; border: 1px solid #8d937f; border-radius: 8px; }
+.avis-form textarea { resize: vertical; }
+.avis-form > input:focus-visible, .avis-form textarea:focus-visible, .avis-tete select:focus-visible { outline: 3px solid var(--vert); outline-offset: 1px; }
+.avis-info { margin: 0.6rem 0 0.9rem; font-size: 0.9rem; color: var(--text-muted); }
+.avis-form .btn { border: 0; cursor: pointer; }
+.avis-form .btn:disabled { opacity: 0.6; }
+.avis-message:not(:empty) { margin-bottom: 1rem; font-weight: 600; }
 
-.commentaires { max-width: 800px; margin: 2rem 0 0; }
-.commentaires[hidden], .commentaires-vide[hidden] { display: none; }
-.commentaires h2 { font-family: var(--serif); font-size: 1.6rem; }
-.commentaires-vide { color: var(--text-muted); }
-.commentaires-liste { list-style: none; padding: 0; margin: 0.75rem 0 0; }
-.commentaires-liste li { padding: 0.9rem 0; border-top: 1px solid var(--border); }
-.commentaires-tete { color: var(--text-muted); font-size: 0.95rem; }
-.commentaires-tete strong { color: var(--text); }
-.commentaires-texte { white-space: pre-line; overflow-wrap: anywhere; margin-top: 0.2rem; }
-.commentaires form { margin-top: 1rem; padding: 1.25rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card-bg); }
-.commentaires form h3 { font-family: var(--serif); font-size: 1.2rem; }
-.commentaires form > label { display: block; margin: 0.75rem 0 0.25rem; font-weight: 600; }
-.commentaires form > input, .commentaires textarea { display: block; width: 100%; padding: 0.6rem 0.8rem; font: inherit; color: var(--text); background: #fff; border: 1px solid #8d937f; border-radius: 8px; }
-.commentaires textarea { resize: vertical; }
-.commentaires form > input:focus-visible, .commentaires textarea:focus-visible { outline: 3px solid var(--vert); outline-offset: 1px; }
-.commentaires form > input { max-width: 22rem; }
-.commentaires-info { margin: 0.6rem 0 0.9rem; font-size: 0.9rem; color: var(--text-muted); }
-.commentaires .btn { border: 0; cursor: pointer; }
-.commentaires .btn:disabled { opacity: 0.6; }
-.commentaires-message { min-height: 1.6em; margin-top: 0.5rem; font-weight: 600; }
+.avis-tete { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; }
+.avis-tete select { font: inherit; font-size: 0.95rem; color: var(--text); padding: 0.35rem 0.6rem; border: 1px solid #8d937f; border-radius: 8px; background: var(--card-bg); }
+.avis-vide { margin-top: 0.5rem; color: var(--text-muted); }
+.avis-liste { list-style: none; padding: 0; margin: 0; }
+.avis-liste li { padding: 1.25rem 0; border-bottom: 1px solid var(--border); }
+.avis-liste li:last-child { border-bottom: 0; }
+.avis-auteur { display: flex; align-items: center; gap: 0.6rem; }
+.avis-rond { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--sauge-clair); color: var(--vert-fonce); font-weight: 700; }
+.avis-titre { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.6rem; margin-top: 0.4rem; font-weight: 700; overflow-wrap: anywhere; }
+.avis-date { font-size: 0.9rem; color: var(--text-muted); }
+.avis-texte { margin-top: 0.4rem; white-space: pre-line; overflow-wrap: anywhere; }
+.avis-utile { margin-top: 0.6rem; font-size: 0.9rem; color: var(--text-muted); }
+.avis-liste button { margin-top: 0.4rem; padding: 0.35rem 1.4rem; font: inherit; font-size: 0.95rem; color: var(--text); background: var(--card-bg); border: 1px solid #8d937f; border-radius: 999px; cursor: pointer; }
+.avis-liste button:hover { background: var(--sauge-clair); }
+.avis-liste button[aria-pressed="true"] { color: #fff; background: var(--vert); border-color: var(--vert); }

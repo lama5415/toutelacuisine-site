@@ -5,7 +5,7 @@
   if (!grille) return;
   const toque = document.querySelector("template[data-toque]");
   try {
-    // Après un vote récent (voir notes.js), on évite la copie gardée en cache.
+    // Après un vote récent (voir avis.js), on évite la copie gardée en cache.
     let vote = 0;
     try { vote = Number(localStorage.getItem("tlc-vote-le")); } catch { /* navigation privée */ }
     const frais = Date.now() - vote < 6 * 60 * 1000 ? "&frais=" + Date.now() : "";
