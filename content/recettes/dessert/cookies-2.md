@@ -4,7 +4,7 @@ date: 2026-12-23T11:22:30+00:00
 lastmod: 2026-12-23T11:22:30+00:00
 author: "polo"
 categories: ["Dessert"]
-tags: ["#cuisinesimple"]
+tags: ["cuisinesimple"]
 difficulty: "Facile"
 cost: "Bon Marché"
 prep_time: "15 minutes"

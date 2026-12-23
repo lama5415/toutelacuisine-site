@@ -72,7 +72,9 @@ export function buildMarkdown(state, slug, imagePaths) {
   lines.push(`lastmod: ${now}`);
   if (state.author.trim()) lines.push(`author: ${q(state.author.trim())}`);
   lines.push(`categories: [${q(CATEGORIES[state.category])}]`);
-  if (state.tags.length) lines.push(`tags: [${state.tags.map(q).join(", ")}]`);
+  // Un tag devient une adresse de page : avec « # » ou « ? », Netlify refuse tout le déploiement.
+  const tags = [...new Set(state.tags.map((t) => t.replace(/[#?%/\\]+/g, " ").trim()).filter(Boolean))];
+  if (tags.length) lines.push(`tags: [${tags.map(q).join(", ")}]`);
   lines.push(`difficulty: ${q(state.difficulty)}`);
   lines.push(`cost: ${q(state.cost)}`);
   if (state.prep_time.trim()) lines.push(`prep_time: ${q(state.prep_time.trim())}`);
