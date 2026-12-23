@@ -734,3 +734,28 @@ a:hover { text-decoration: underline; }
 .notes-message { min-height: 1.6em; color: var(--text-muted); }
 .notes-retirer { font: inherit; font-size: 0.9rem; color: var(--vert); background: none; border: 0; padding: 0.4rem 0.6rem; text-decoration: underline; cursor: pointer; }
 .notes-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* --------------------------------------------------------------------------
+   Commentaires des recettes
+   -------------------------------------------------------------------------- */
+
+.commentaires { max-width: 800px; margin: 2rem 0 0; }
+.commentaires[hidden], .commentaires-vide[hidden] { display: none; }
+.commentaires h2 { font-family: var(--serif); font-size: 1.6rem; }
+.commentaires-vide { color: var(--text-muted); }
+.commentaires-liste { list-style: none; padding: 0; margin: 0.75rem 0 0; }
+.commentaires-liste li { padding: 0.9rem 0; border-top: 1px solid var(--border); }
+.commentaires-tete { color: var(--text-muted); font-size: 0.95rem; }
+.commentaires-tete strong { color: var(--text); }
+.commentaires-texte { white-space: pre-line; overflow-wrap: anywhere; margin-top: 0.2rem; }
+.commentaires form { margin-top: 1rem; padding: 1.25rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card-bg); }
+.commentaires form h3 { font-family: var(--serif); font-size: 1.2rem; }
+.commentaires form > label { display: block; margin: 0.75rem 0 0.25rem; font-weight: 600; }
+.commentaires form > input, .commentaires textarea { display: block; width: 100%; padding: 0.6rem 0.8rem; font: inherit; color: var(--text); background: #fff; border: 1px solid #8d937f; border-radius: 8px; }
+.commentaires textarea { resize: vertical; }
+.commentaires form > input:focus-visible, .commentaires textarea:focus-visible { outline: 3px solid var(--vert); outline-offset: 1px; }
+.commentaires form > input { max-width: 22rem; }
+.commentaires-info { margin: 0.6rem 0 0.9rem; font-size: 0.9rem; color: var(--text-muted); }
+.commentaires .btn { border: 0; cursor: pointer; }
+.commentaires .btn:disabled { opacity: 0.6; }
+.commentaires-message { min-height: 1.6em; margin-top: 0.5rem; font-weight: 600; }

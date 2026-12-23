@@ -2,15 +2,9 @@
 // Un vote = une clé vide « chemin/de/la/recette|visiteur|note » : pas de compteur
 // partagé, donc deux votes simultanés ne peuvent pas s'écraser.
 import { getStore } from "@netlify/blobs";
+import { CHEMIN, estUneRecette, json, nomStore } from "../lib/commun.mjs";
 
-const CHEMIN = /^\/(?:[a-z0-9_-]+\/){1,3}$/;
 const VISITEUR = /^[a-f0-9-]{36}$/;
-
-const json = (corps, statut = 200, entetes = {}) =>
-  new Response(JSON.stringify(corps), {
-    status: statut,
-    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", ...entetes },
-  });
 
 const prefixe = (chemin) => `${chemin.slice(1, -1)}|`;
 
@@ -51,16 +45,9 @@ async function classement(store) {
     .map(([recette, r]) => ({ recette, ...arrondi(r) }));
 }
 
-async function estUneRecette(chemin, origine) {
-  const page = await fetch(new URL(chemin, origine));
-  return page.ok && /data-notes[= >]/.test(await page.text());
-}
-
 export default async (req, context) => {
   const url = new URL(req.url);
-  // Les aperçus Netlify ont leurs propres notes, séparées du vrai site.
-  const nom = context?.deploy?.context && context.deploy.context !== "production" ? "notes-apercu" : "notes";
-  const store = getStore({ name: nom, consistency: "strong" });
+  const store = getStore({ name: nomStore("notes", context), consistency: "strong" });
 
   if (req.method === "GET") {
     if (url.searchParams.has("classement"))
