@@ -401,3 +401,6 @@ main {
 }
 .nav-bar .btn { flex: 1; max-width: 200px; }
 .nav-bar #nav-next { margin-left: auto; }
+
+/* Lien vers la relecture des commentaires, dans l'en-tête */
+#comments-link { flex: none; margin: 0 0.5rem 0 auto; }

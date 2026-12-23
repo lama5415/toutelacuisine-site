@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Commentaires — TouteLaCuisine</title>
+  <link rel="icon" href="/app/icons/icon-192.png">
+  <link rel="stylesheet" href="/app/app.css">
+  <style>
+    main { max-width: 760px; margin: 0 auto; padding: 1rem; }
+    h2 { margin: 1.25rem 0 0.5rem; }
+    .com { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; margin-bottom: 0.75rem; }
+    .com-tete { color: var(--text-muted); font-size: 0.9rem; }
+    .com-tete a { color: var(--vert); }
+    .com-texte { white-space: pre-line; overflow-wrap: anywhere; margin: 0.4rem 0 0.75rem; }
+    .com-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .vide, #etat { color: var(--text-muted); }
+  </style>
+</head>
+<body>
+  <div id="login-screen" class="login-screen" hidden>
+    <h1>Toute<span>La</span>Cuisine</h1>
+    <p>Relecture des commentaires, réservée aux contributeurs du site.</p>
+    <button id="login-btn" class="btn btn-primary btn-big">Se connecter avec GitHub</button>
+    <p id="login-error" class="error" hidden></p>
+  </div>
+  <div id="page" hidden>
+    <header class="app-header">
+      <div class="app-title">Les <span>commentaires</span></div>
+      <a class="user-chip" href="/app/">Nouvelle recette</a>
+    </header>
+    <main>
+      <p id="etat" role="status"></p>
+      <h2>À valider <span id="nb-attente"></span></h2>
+      <div id="attente"></div>
+      <h2>Déjà en ligne</h2>
+      <div id="publies"></div>
+    </main>
+  </div>
+  <script type="module" src="/moderation/moderation.js"></script>
+</body>
+</html>

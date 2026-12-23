@@ -20,6 +20,13 @@
     Cache-Control = "no-cache"
 
 [[headers]]
+  for = "/moderation/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+    X-Robots-Tag = "noindex"
+    X-Frame-Options = "DENY"
+
+[[headers]]
   for = "/images/*"
   [headers.values]
     Cache-Control = "public, max-age=2592000"

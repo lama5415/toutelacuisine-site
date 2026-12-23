@@ -388,6 +388,11 @@ async function startApp() {
       const chip = $("#user-chip");
       chip.hidden = false;
       chip.textContent = `@${ghLogin}`;
+      // Nombre de commentaires à valider, sur le lien vers /moderation/.
+      fetch("/api/commentaires?moderation", { headers: { Authorization: `Bearer ${getToken()}` } })
+        .then((r) => r.json())
+        .then(({ attente }) => { if (attente?.length) $("#comments-link").textContent = `Avis (${attente.length})`; })
+        .catch(() => {});
     },
     (e) => {
       if (e.code === "expired" || e.code === "forbidden") showLogin(e.message);

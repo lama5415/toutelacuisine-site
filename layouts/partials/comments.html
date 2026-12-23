@@ -1,0 +1,19 @@
+{{- /* Commentaires : affichés et envoyés par assets/js/commentaires.js (cachés sans JavaScript). */ -}}
+<section class="commentaires" data-commentaires="{{ .RelPermalink }}" hidden>
+  <h2>Commentaires <span class="commentaires-nombre"></span></h2>
+  <p class="commentaires-vide">Aucun commentaire pour le moment. Racontez-nous comment la recette s'est passée !</p>
+  <ul class="commentaires-liste"></ul>
+  <form>
+    <h3>Laisser un commentaire</h3>
+    <label for="com-nom">Votre prénom ou pseudo</label>
+    <input id="com-nom" name="nom" required minlength="2" maxlength="40" autocomplete="nickname">
+    <label for="com-texte">Votre commentaire</label>
+    <textarea id="com-texte" name="texte" required minlength="3" maxlength="1000" rows="4"></textarea>
+    <p class="notes-sr" aria-hidden="true"><label>Ne pas remplir <input name="site" tabindex="-1" autocomplete="off"></label></p>
+    <p class="commentaires-info">Votre commentaire sera relu avant d'être publié. Votre prénom et votre texte seront visibles par tous : n'y mettez pas d'adresse ni de téléphone.</p>
+    <button class="btn btn-primary">Envoyer</button>
+    <p class="commentaires-message" role="status"></p>
+  </form>
+</section>
+{{ $js := resources.Get "js/commentaires.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
