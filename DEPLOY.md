@@ -98,9 +98,12 @@ via l'API GitHub (pas de workflow éditorial), qui déclenche le rebuild Netlify
   sous-domaine Netlify comme sur le domaine final). Le service worker et
   l'installation ne se testent qu'en HTTPS sur le site déployé.
 
-## 8. Notes et commentaires des visiteurs
+## 8. Notes, commentaires et recettes des visiteurs
 
 - `netlify/functions/notes.mjs` et `commentaires.mjs` (code commun dans
   `netlify/lib/`), données dans Netlify Blobs : rien à configurer.
 - Les commentaires ne sont visibles qu'après validation sur
   `https://toutelacuisine.com/moderation/` (connexion GitHub, rôle **Write**).
+- Recettes proposées sur `/proposer/` : `netlify/functions/recettes.mjs` les garde
+  en attente. « Publier » dans `/moderation/` crée le commit sur `main` avec le
+  compte GitHub du relecteur (même code que `/app/`), puis vide la file.

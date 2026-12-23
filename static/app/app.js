@@ -388,10 +388,13 @@ async function startApp() {
       const chip = $("#user-chip");
       chip.hidden = false;
       chip.textContent = `@${ghLogin}`;
-      // Nombre de commentaires à valider, sur le lien vers /moderation/.
-      fetch("/api/commentaires?moderation", { headers: { Authorization: `Bearer ${getToken()}` } })
-        .then((r) => r.json())
-        .then(({ attente }) => { if (attente?.length) $("#comments-link").textContent = `Avis (${attente.length})`; })
+      // Nombre de recettes et de commentaires à valider, sur le lien vers /moderation/.
+      const headers = { Authorization: `Bearer ${getToken()}` };
+      Promise.all(["commentaires", "recettes"].map((f) => fetch(`/api/${f}?moderation`, { headers }).then((r) => r.json())))
+        .then((listes) => {
+          const nombre = listes.reduce((n, { attente }) => n + (attente?.length ?? 0), 0);
+          if (nombre) $("#comments-link").textContent = `Avis (${nombre})`;
+        })
         .catch(() => {});
     },
     (e) => {

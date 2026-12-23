@@ -783,3 +783,20 @@ a:hover { text-decoration: underline; }
 .avis-liste button { margin-top: 0.4rem; padding: 0.35rem 1.4rem; font: inherit; font-size: 0.95rem; color: var(--text); background: var(--card-bg); border: 1px solid #8d937f; border-radius: 999px; cursor: pointer; }
 .avis-liste button:hover { background: var(--sauge-clair); }
 .avis-liste button[aria-pressed="true"] { color: #fff; background: var(--vert); border-color: var(--vert); }
+
+/* --------------------------------------------------------------------------
+   Proposer une recette
+   -------------------------------------------------------------------------- */
+
+.proposer { max-width: 760px; }
+.proposer [hidden] { display: none; }
+.proposer-form { margin-top: 1.25rem; }
+.proposer-form .avis-info { margin: 0 0 0.35rem; }
+.proposer-grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); align-items: end; gap: 0 1rem; }
+.proposer-grille label { display: block; margin: 0.75rem 0 0.25rem; font-weight: 600; }
+.proposer-grille input, .proposer-grille select { width: 100%; min-height: 48px; padding: 0.6rem 0.8rem; font: inherit; color: var(--text); background: #fff; border: 1px solid #8d937f; border-radius: 8px; }
+.proposer-grille :focus-visible { outline: 3px solid var(--vert); outline-offset: 1px; }
+.proposer-photo { margin-top: 0.5rem; }
+.proposer-photo img { display: block; max-width: 100%; max-height: 260px; border-radius: var(--radius); }
+.avis-form > .proposer-accord { display: flex; gap: 0.6rem; margin: 1.25rem 0; font-weight: 400; }
+.proposer-accord input { flex: none; width: 22px; height: 22px; margin-top: 0.1rem; accent-color: var(--vert); }
