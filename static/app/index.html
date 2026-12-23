@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="robots" content="noindex">
+  <meta name="description" content="Partagez votre recette maison avec les gourmands de Toute La Cuisine : sans compte, en quelques minutes.">
+  <link rel="canonical" href="https://toutelacuisine.com/app/">
   <meta name="theme-color" content="#4f6b2f">
-  <title>Nouvelle recette — TouteLaCuisine</title>
+  <title>Ajouter une recette — Toute La Cuisine</title>
   <link rel="manifest" href="/app/manifest.webmanifest">
   <link rel="icon" href="/app/icons/icon-192.png">
   <link rel="apple-touch-icon" href="/app/icons/apple-touch-icon.png">
@@ -13,21 +14,16 @@
 </head>
 <body>
 
-  <!-- Écran de connexion -->
-  <div id="login-screen" class="login-screen" hidden>
-    <h1>Toute<span>La</span>Cuisine</h1>
-    <p>Saisie de recettes réservée aux contributeurs du site.</p>
-    <button id="login-btn" class="btn btn-primary btn-big">Se connecter avec GitHub</button>
-    <p id="login-error" class="error" hidden></p>
-    <p>Pas de compte ? <a href="/proposer/">Proposez votre recette ici</a>.</p>
-  </div>
-
-  <div id="app" hidden>
+  <div id="app">
     <header class="app-header">
-      <div class="app-title">Nouvelle <span>recette</span></div>
-      <a class="user-chip" id="comments-link" href="/moderation/" aria-label="Recettes et commentaires à valider">Avis</a>
+      <a class="app-back" href="/">‹ Le site</a>
+      <h1 class="app-title">Ajouter une <span>recette</span></h1>
+      <button class="user-chip" id="login-btn" hidden>Connexion</button>
+      <a class="user-chip" id="comments-link" href="/moderation/" aria-label="Recettes et commentaires à valider" hidden>Avis</a>
       <div class="user-chip" id="user-chip" hidden></div>
     </header>
+    <p id="login-error" class="login-message" role="status" hidden></p>
+    <p class="intro" data-visiteur hidden>Partagez votre recette maison, sans créer de compte. Nous la relisons, puis elle paraît sur le site avec votre prénom.</p>
 
     <!-- Bannière de reprise de brouillon -->
     <div id="draft-banner" class="draft-banner" hidden>
@@ -108,8 +104,8 @@
           </div>
         </div>
         <label class="field">
-          <span>Votre nom</span>
-          <input type="text" id="f-author" autocomplete="off">
+          <span>Votre prénom ou pseudo</span>
+          <input type="text" id="f-author" autocomplete="nickname" maxlength="40">
         </label>
       </section>
 
@@ -162,11 +158,16 @@
           <span>🍷 Accord mets-vin <em>(optionnel)</em></span>
           <input type="text" id="f-wine" placeholder="ex : un Chinon léger" autocomplete="off">
         </label>
-        <label class="toggle-row">
+        <label class="toggle-row" data-relecteur hidden>
           <input type="checkbox" id="f-draft">
           <span>Enregistrer comme brouillon (non visible sur le site)</span>
         </label>
         <div class="summary" id="summary"></div>
+        <label class="toggle-row" data-visiteur hidden>
+          <input type="checkbox" id="f-accord">
+          <span>J'ai écrit ce texte avec mes propres mots, les photos sont à moi, et j'accepte qu'ils soient publiés sur Toute La Cuisine.</span>
+        </label>
+        <p class="piege" aria-hidden="true"><label>Ne pas remplir <input type="text" id="f-site" tabindex="-1" autocomplete="off"></label></p>
         <p id="publish-error" class="error" hidden></p>
         <button id="publish-btn" class="btn btn-primary btn-big btn-block">Publier la recette</button>
       </section>
@@ -179,10 +180,10 @@
         </div>
         <div id="success-box" class="success-box" hidden>
           <p class="success-emoji">🎉</p>
-          <h2>Recette publiée !</h2>
+          <h2 id="success-title">Recette publiée !</h2>
           <p id="success-text"></p>
           <p><a id="success-link" href="#" target="_blank" rel="noopener"></a></p>
-          <button id="new-recipe-btn" class="btn btn-primary btn-big btn-block">Nouvelle recette</button>
+          <button id="new-recipe-btn" class="btn btn-primary btn-big btn-block">Ajouter une autre recette</button>
         </div>
       </section>
 

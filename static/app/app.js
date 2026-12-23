@@ -1,7 +1,9 @@
-// PWA de saisie de recettes — état, navigation, autosave, publication.
+// Page « Ajouter une recette » (PWA) — état, navigation, autosave, envoi.
+// Visiteur : la recette part dans la file de relecture (netlify/functions/recettes.mjs).
+// Relecteur connecté à GitHub : elle est publiée directement.
 
 import { saveDraft, loadDraft, clearDraft } from "./db.js";
-import { compressImage } from "./images.js";
+import { compressImage, blobToBase64 } from "./images.js";
 import { getToken, login, checkAccess, clearToken } from "./auth.js";
 import { slugify, uniqueSlug, publishRecipe, CATEGORIES } from "./github.js";
 
@@ -30,6 +32,9 @@ function emptyState() {
 }
 
 let state = emptyState();
+let relecteur = false;
+
+const mauvaisePhoto = () => alert("Cette photo n'a pas pu être lue. Essayez-en une autre, au format JPEG par exemple.");
 let currentStep = 0;
 const STEP_COUNT = 5;
 
@@ -51,6 +56,8 @@ function scheduleSave() {
 /* ----- Navigation ----- */
 
 function showStep(n) {
+  // Texte tapé sans appuyer sur « Ajouter » : on ne le perd pas.
+  ajoutsEnAttente.forEach((add) => add());
   currentStep = n;
   document.querySelectorAll(".step").forEach((s) => {
     s.hidden = s.dataset.step !== String(n);
@@ -167,7 +174,7 @@ function renderSteps() {
         const file = fileInput.files[0];
         fileInput.value = "";
         if (!file) return;
-        step.photos.push(await compressImage(file));
+        try { step.photos.push(await compressImage(file)); } catch { return mauvaisePhoto(); }
         renderSteps();
         scheduleSave();
       };
@@ -182,7 +189,7 @@ function renderSummary() {
   $("#summary").innerHTML =
     `<strong>${escapeHtml(state.title) || "(sans titre)"}</strong> · ${cat}<br>` +
     `${state.ingredients.length} ingrédient(s) · ${state.steps.length} étape(s) · ${photoCount} photo(s)` +
-    (state.draft ? "<br>Sera enregistrée comme <strong>brouillon</strong>." : "");
+    (relecteur && state.draft ? "<br>Sera enregistrée comme <strong>brouillon</strong>." : "");
 }
 
 function escapeHtml(s) {
@@ -225,18 +232,20 @@ function bindSegmented(sel, key) {
   });
 }
 
-function bindAddRow(inputSel, btnSel, list, rerender) {
+// « cle » et non la liste : state est remplacé à la reprise d'un brouillon.
+const ajoutsEnAttente = [];
+function bindAddRow(inputSel, btnSel, cle, rerender) {
   const add = () => {
     const input = $(inputSel);
     const value = input.value.trim();
     if (!value) return;
-    list.push(value);
+    state[cle].push(value);
     input.value = "";
-    input.focus();
     rerender();
     scheduleSave();
   };
-  $(btnSel).addEventListener("click", add);
+  ajoutsEnAttente.push(add);
+  $(btnSel).addEventListener("click", () => { add(); $(inputSel).focus(); });
   $(inputSel).addEventListener("keydown", (e) => {
     if (e.key === "Enter") { e.preventDefault(); add(); }
   });
@@ -244,7 +253,7 @@ function bindAddRow(inputSel, btnSel, list, rerender) {
 
 async function updateSlugPreview() {
   const preview = $("#slug-preview");
-  if (!state.title.trim() || !state.category) { preview.hidden = true; return; }
+  if (!relecteur || !state.title.trim() || !state.category) { preview.hidden = true; return; }
   const base = slugify(state.title);
   preview.hidden = false;
   preview.classList.remove("slug-taken");
@@ -283,9 +292,9 @@ function wireForm() {
     scheduleSave();
   });
 
-  bindAddRow("#f-tag", "#tag-add", state.tags, renderTags);
-  bindAddRow("#f-ingredient", "#ingredient-add", state.ingredients, renderIngredients);
-  bindAddRow("#f-tip", "#tip-add", state.tips, renderTips);
+  bindAddRow("#f-tag", "#tag-add", "tags", renderTags);
+  bindAddRow("#f-ingredient", "#ingredient-add", "ingredients", renderIngredients);
+  bindAddRow("#f-tip", "#tip-add", "tips", renderTips);
 
   // Photo principale
   $("#main-photo-btn").addEventListener("click", () => $("#f-main-photo").click());
@@ -293,7 +302,7 @@ function wireForm() {
     const file = e.target.files[0];
     e.target.value = "";
     if (!file) return;
-    state.mainPhoto = await compressImage(file);
+    try { state.mainPhoto = await compressImage(file); } catch { return mauvaisePhoto(); }
     renderMainPhoto();
     scheduleSave();
   });
@@ -322,6 +331,7 @@ function wireForm() {
   $("#new-recipe-btn").addEventListener("click", () => {
     state = emptyState();
     renderAll();
+    $("#f-accord").checked = false;
     $("#success-box").hidden = true;
     $("#progress-box").hidden = false;
     showStep(0);
@@ -337,12 +347,39 @@ function validate() {
   if (!state.ingredients.length) problems.push("au moins un ingrédient");
   state.steps = state.steps.filter((s) => s.text.trim() || s.photos.length);
   if (!state.steps.length) problems.push("au moins une étape");
+  if (!relecteur) {
+    if (state.author.trim().length < 2) problems.push("votre prénom ou pseudo");
+    if (!$("#f-accord").checked) problems.push("la case d'accord à cocher");
+  }
   return problems;
+}
+
+// Envoi d'un visiteur. Une fonction Netlify reçoit 6 Mo au plus : si les photos
+// sont trop lourdes ensemble, on les réduit davantage.
+const MAX_PHOTOS = 3_000_000;
+async function proposerRecette() {
+  let photos = [state.mainPhoto, ...state.steps.flatMap((s) => s.photos)];
+  const poids = () => photos.reduce((n, b) => n + (b?.size ?? 0), 0);
+  for (const bord of [1000, 700])
+    if (poids() > MAX_PHOTOS) photos = await Promise.all(photos.map((b) => b && compressImage(b, bord)));
+  if (poids() > MAX_PHOTOS) throw new Error("il y a trop de photos. Retirez-en quelques-unes.");
+  const [mainPhoto, ...reste] = await Promise.all(photos.map((b) => b && blobToBase64(b)));
+  const r = await fetch("/api/recettes", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({
+      ...state, mainPhoto, accord: $("#f-accord").checked, site: $("#f-site").value,
+      steps: state.steps.map((s) => ({ text: s.text, photos: reste.splice(0, s.photos.length) })),
+    }),
+  });
+  if (r.ok) return;
+  throw new Error((await r.json().catch(() => ({}))).erreur || "réessayez dans un instant.");
 }
 
 async function publish() {
   const errorBox = $("#publish-error");
   errorBox.hidden = true;
+  ajoutsEnAttente.forEach((add) => add());
   const problems = validate();
   if (problems.length) {
     errorBox.textContent = `Il manque : ${problems.join(", ")}.`;
@@ -353,55 +390,75 @@ async function publish() {
   showProgressScreen();
   const progressText = $("#progress-text");
   try {
-    const { url } = await publishRecipe(state, (msg) => { progressText.textContent = msg; });
-    await clearDraft();
+    let url = "";
+    if (relecteur) ({ url } = await publishRecipe(state, (msg) => { progressText.textContent = msg; }));
+    else {
+      progressText.textContent = "Envoi de votre recette…";
+      await proposerRecette();
+    }
+    clearTimeout(saveTimer);
+    await clearDraft().catch(() => {});
     $("#progress-box").hidden = true;
     $("#success-box").hidden = false;
-    $("#success-text").textContent = state.draft
-      ? "Enregistrée comme brouillon — passez draft à false (Decap ou GitHub) pour la mettre en ligne."
-      : "Le site est en cours de reconstruction : la recette sera en ligne d'ici 2 minutes.";
+    $("#success-title").textContent = relecteur ? "Recette publiée !" : "Merci pour votre recette !";
+    $("#success-text").textContent = !relecteur
+      ? "Elle est bien arrivée. Elle paraîtra sur le site après relecture."
+      : state.draft
+        ? "Enregistrée comme brouillon — passez draft à false (Decap ou GitHub) pour la mettre en ligne."
+        : "Le site est en cours de reconstruction : la recette sera en ligne d'ici 2 minutes.";
     $("#success-link").href = url;
     $("#success-link").textContent = url;
   } catch (e) {
     showStep(STEP_COUNT - 1);
-    errorBox.textContent = `Échec de la publication : ${e.message}`;
+    errorBox.textContent = `La recette n'a pas pu être envoyée : ${e instanceof TypeError ? "vérifiez votre connexion internet." : e.message} Rien n'est perdu, votre recette est gardée ici.`;
     errorBox.hidden = false;
   }
 }
 
 /* ----- Démarrage ----- */
 
-async function showLogin(message) {
-  $("#app").hidden = true;
-  $("#login-screen").hidden = false;
-  const errorBox = $("#login-error");
-  errorBox.hidden = !message;
-  if (message) errorBox.textContent = message;
+function message(texte = "") {
+  $("#login-error").textContent = texte;
+  $("#login-error").hidden = !texte;
+}
+
+function changerRole(estRelecteur) {
+  relecteur = estRelecteur;
+  document.querySelectorAll("[data-relecteur], #comments-link").forEach((e) => { e.hidden = !relecteur; });
+  document.querySelectorAll("[data-visiteur], #login-btn").forEach((e) => { e.hidden = relecteur; });
+  if (!relecteur) $("#user-chip").hidden = true;
+  $("#publish-btn").textContent = relecteur ? "Publier la recette" : "Envoyer ma recette";
+  if (currentStep === STEP_COUNT - 1) renderSummary();
+}
+
+async function verifierAcces() {
+  if (!getToken()) return changerRole(false);
+  changerRole(true);
+  try {
+    const { login: ghLogin } = await checkAccess();
+    const chip = $("#user-chip");
+    chip.hidden = false;
+    chip.textContent = `@${ghLogin}`;
+  } catch (e) {
+    if (e.code === "expired" || e.code === "forbidden") {
+      clearToken();
+      changerRole(false);
+      message(e.code === "expired" ? "Votre connexion a expiré. Reconnectez-vous pour publier directement." : e.message);
+    }
+    return; // Erreur réseau : on laisse saisir, la publication réessaiera.
+  }
+  // Nombre de recettes et de commentaires à valider, sur le lien vers /moderation/.
+  const headers = { Authorization: `Bearer ${getToken()}` };
+  Promise.all(["commentaires", "recettes"].map((f) => fetch(`/api/${f}?moderation`, { headers }).then((r) => r.json())))
+    .then((listes) => {
+      const nombre = listes.reduce((n, { attente }) => n + (attente?.length ?? 0), 0);
+      if (nombre) $("#comments-link").textContent = `Avis (${nombre})`;
+    })
+    .catch(() => {});
 }
 
 async function startApp() {
-  $("#login-screen").hidden = true;
-  $("#app").hidden = false;
-
-  checkAccess().then(
-    ({ login: ghLogin }) => {
-      const chip = $("#user-chip");
-      chip.hidden = false;
-      chip.textContent = `@${ghLogin}`;
-      // Nombre de recettes et de commentaires à valider, sur le lien vers /moderation/.
-      const headers = { Authorization: `Bearer ${getToken()}` };
-      Promise.all(["commentaires", "recettes"].map((f) => fetch(`/api/${f}?moderation`, { headers }).then((r) => r.json())))
-        .then((listes) => {
-          const nombre = listes.reduce((n, { attente }) => n + (attente?.length ?? 0), 0);
-          if (nombre) $("#comments-link").textContent = `Avis (${nombre})`;
-        })
-        .catch(() => {});
-    },
-    (e) => {
-      if (e.code === "expired" || e.code === "forbidden") showLogin(e.message);
-      // Erreur réseau : on laisse saisir, la publication réessaiera.
-    }
-  );
+  verifierAcces();
 
   const draft = await loadDraft().catch(() => null);
   if (draft && (draft.title || draft.ingredients.length || draft.steps.length)) {
@@ -425,17 +482,17 @@ async function startApp() {
 $("#login-btn").addEventListener("click", async () => {
   try {
     const pending = login();
-    showLogin("Terminez la connexion dans la fenêtre de GitHub qui vient de s'ouvrir.");
+    message("Terminez la connexion dans la fenêtre de GitHub qui vient de s'ouvrir.");
     await pending;
-    startApp();
+    message();
+    verifierAcces();
   } catch (e) {
-    showLogin(e.message);
+    message(e.message);
   }
 });
 
 wireForm();
-if (getToken()) startApp();
-else showLogin();
+startApp();
 
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("/app/sw.js", { scope: "/app/" }).catch(() => {});
