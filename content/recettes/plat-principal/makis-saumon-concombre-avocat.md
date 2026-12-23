@@ -38,5 +38,11 @@ recipe_sources:
     url: "https://www.meilleurduchef.com/fr/recette/sushi.html"
   - name: "SBS Food (en anglais)"
     url: "https://www.sbs.com.au/food/recipes/norimaki-nori-rolls"
+illustration: "/images/illustrations/makis-saumon-concombre-avocat.webp"
+illustration_credit:
+  author: "Phengphian Laogumnerd Cuisine"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Fresh_and_delicious_maki_roll_from_Phengphian_Laogumnerd_Cuisine.jpg"
 draft: false
 ---

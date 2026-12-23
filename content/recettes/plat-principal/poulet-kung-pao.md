@@ -43,5 +43,11 @@ cuisine: "Chinoise"
 recipe_sources:
   - name: "RecipeTin Eats (en anglais)"
     url: "https://www.recipetineats.com/kung-pao-chicken/"
+illustration: "/images/illustrations/poulet-kung-pao.webp"
+illustration_credit:
+  author: "Anagoria"
+  license: "CC BY 3.0"
+  license_url: "https://creativecommons.org/licenses/by/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:2016-09-17_Kung_Bao_chicken_at_Baifuyuan_Restaurant_anagoria.jpg"
 draft: false
 ---

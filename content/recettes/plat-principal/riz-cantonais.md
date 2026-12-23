@@ -40,5 +40,11 @@ recipe_sources:
     url: "https://mariefoodtips.com/riz-cantonnais-maison/"
   - name: "Demotivateur Food"
     url: "https://www.demotivateur.fr/food/recette/riz-cantonais-facile-et-rapide-2781"
+illustration: "/images/illustrations/riz-cantonais.webp"
+illustration_credit:
+  author: "Peachyeung316"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Fried_rice_by_peach_yeung_2020621.jpg"
 draft: false
 ---

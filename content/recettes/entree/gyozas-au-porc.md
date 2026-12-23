@@ -42,5 +42,11 @@ recipe_sources:
     url: "https://www.demotivateur.fr/food/7-specialites-japonais-24334"
   - name: "Marie Food Tips"
     url: "https://mariefoodtips.com/gyozas-faciles-au-poulet-et-legumes/"
+illustration: "/images/illustrations/gyozas-au-porc.webp"
+illustration_credit:
+  author: "David Pursehouse"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Gyouza_(3316390842).jpg"
 draft: false
 ---

@@ -36,5 +36,11 @@ cuisine: "Japonaise"
 recipe_sources:
   - name: "Demotivateur Food"
     url: "https://www.demotivateur.fr/food/okonomiyaki-l-omelette-japonaise-a-tester-rapidement-14327"
+illustration: "/images/illustrations/okonomiyaki.webp"
+illustration_credit:
+  author: "Alpha"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bacon_and_cheese_okonomiyaki.jpg"
 draft: false
 ---

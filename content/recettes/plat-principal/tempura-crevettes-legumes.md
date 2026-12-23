@@ -43,5 +43,11 @@ cuisine: "Japonaise"
 recipe_sources:
   - name: "SBS Food (en anglais)"
     url: "https://www.sbs.com.au/food/recipe/prawn-and-vegetable-tempura/cm2h9dmk5"
+illustration: "/images/illustrations/tempura-crevettes-legumes.webp"
+illustration_credit:
+  author: "Jen Arrr"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Ebi_%26_Vegetable_Tempura_(6737805387).jpg"
 draft: false
 ---

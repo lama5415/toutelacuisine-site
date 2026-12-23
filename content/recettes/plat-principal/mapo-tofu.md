@@ -40,5 +40,11 @@ cuisine: "Chinoise"
 recipe_sources:
   - name: "Red House Spice (en anglais)"
     url: "https://redhousespice.com/mapo-tofu-authentic-way/"
+illustration: "/images/illustrations/mapo-tofu.webp"
+illustration_credit:
+  author: "Rezwalker"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Homemade_Mapo_doufu.jpg"
 draft: false
 ---

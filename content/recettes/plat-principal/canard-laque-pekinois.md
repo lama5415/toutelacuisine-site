@@ -43,5 +43,11 @@ cuisine: "Chinoise"
 recipe_sources:
   - name: "Red House Spice (en anglais)"
     url: "https://redhousespice.com/peking-duck/"
+illustration: "/images/illustrations/canard-laque-pekinois.webp"
+illustration_credit:
+  author: "David Pursehouse"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Peking_Duck_(5221038320).jpg"
 draft: false
 ---

@@ -45,5 +45,11 @@ recipe_sources:
     url: "https://redhousespice.com/har-gow-crystal-prawn-dumplings/"
   - name: "Marie Food Tips"
     url: "https://mariefoodtips.com/dim-sum/"
+illustration: "/images/illustrations/ha-kao-raviolis-crevettes.webp"
+illustration_credit:
+  author: "Rousgmwicna"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:HK_dim_sum_food_-_streamed_%E8%9D%A6%E9%A4%83_Har_gow_prawn_dumping_white_flour_Feb-2014_MCK.jpg"
 draft: false
 ---

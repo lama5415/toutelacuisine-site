@@ -49,5 +49,11 @@ cuisine: "Japonaise"
 recipe_sources:
   - name: "SBS Food (en anglais)"
     url: "https://www.sbs.com.au/food/recipes/sapporo-ramen"
+illustration: "/images/illustrations/ramen-au-porc.webp"
+illustration_credit:
+  author: "Ozchin"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Kakuni_ramen_by_Ozchin.JPG"
 draft: false
 ---
