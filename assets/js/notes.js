@@ -60,8 +60,9 @@
       });
       if (!r.ok) throw new Error(r.status);
       ecrire(CLE, note ? String(note) : null);
+      ecrire("tlc-vote-le", String(Date.now()));
       afficherTotal(await r.json());
-      message.textContent = note ? "Merci pour votre note !" : "Votre note a été retirée.";
+      message.textContent = note ? `Merci ! Votre note de ${note} sur 5 est bien enregistrée.` : "Votre note a été retirée.";
     } catch {
       afficherChoix(avant);
       message.textContent = "La note n'a pas pu être enregistrée. Réessayez dans un instant.";
@@ -85,7 +86,10 @@
   bloc.querySelector("form").addEventListener("submit", (e) => e.preventDefault());
   retirer.addEventListener("click", () => voter(0));
 
-  fetch("/api/notes?recette=" + encodeURIComponent(recette))
+  // Après un vote récent, on évite la copie gardée en cache pour voir sa note tout de suite.
+  const vote = Number(lire("tlc-vote-le"));
+  const frais = Date.now() - vote < 6 * 60 * 1000 ? "&frais=" + Date.now() : "";
+  fetch("/api/notes?recette=" + encodeURIComponent(recette) + frais)
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((t) => { afficherTotal(t); afficherChoix(Number(lire(CLE)) || 0); bloc.hidden = false; })
     .catch(() => { /* service indisponible : le bloc reste caché */ });
