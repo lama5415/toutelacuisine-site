@@ -3,7 +3,7 @@
 // publie (commit GitHub), puis demande ici le retrait de la file.
 // Clés : « attente|identifiant » (texte) et « photo|identifiant » (JPEG).
 import { getStore } from "@netlify/blobs";
-import { LIEN, estModerateur, json, nettoyer, nomStore, nouvelId } from "../lib/commun.mjs";
+import { LIEN, json, nettoyer, nomStore, nouvelId, refusModerateur } from "../lib/commun.mjs";
 
 const ID = /^\d{17}-[a-f0-9]{8}$/;
 const MAX_ATTENTE = 100;
@@ -49,7 +49,8 @@ export default async (req, context) => {
   const store = getStore({ name: nomStore("recettes", context), consistency: "strong" });
   if (req.method !== "GET" && req.method !== "POST") return json({ erreur: "méthode non autorisée" }, 405);
   const moderation = url.searchParams.has("moderation");
-  if ((moderation || req.method === "GET") && !(await estModerateur(req))) return json({ erreur: "accès réservé" }, 403);
+  const refus = moderation || req.method === "GET" ? await refusModerateur(req) : null;
+  if (refus) return refus;
 
   if (req.method === "GET") {
     const demande = url.searchParams.get("photo");

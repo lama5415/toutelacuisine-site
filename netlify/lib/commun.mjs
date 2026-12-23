@@ -34,11 +34,16 @@ export const nouvelId = () => {
 };
 
 // Relecteur : compte GitHub avec droit d'écriture sur le dépôt.
-export async function estModerateur(req) {
+// Renvoie null si l'accès est permis, sinon la réponse d'erreur à envoyer
+// (« code » dit au navigateur ce qui bloque vraiment).
+export async function refusModerateur(req) {
   const autorisation = req.headers.get("authorization") ?? "";
-  if (!/^Bearer [\w-]{10,255}$/.test(autorisation)) return false;
+  const refus = (code, statut = 403) => json({ erreur: "accès réservé", code }, statut);
+  if (!/^Bearer [\x21-\x7e]{10,4000}$/.test(autorisation)) return refus("connexion");
   const r = await fetch(`https://api.github.com/repos/${DEPOT}`, {
     headers: { authorization: autorisation, accept: "application/vnd.github+json", "user-agent": "toutelacuisine-site" },
-  });
-  return r.ok && (await r.json()).permissions?.push === true;
+  }).catch(() => null);
+  if (r?.status === 401) return refus("connexion");
+  if (!r?.ok) return refus(`github-${r?.status ?? "muet"}`, 502);
+  return (await r.json()).permissions?.push === true ? null : refus("droits");
 }
