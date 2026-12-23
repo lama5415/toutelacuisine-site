@@ -25,8 +25,11 @@
 
   // Numéro au hasard gardé dans ce navigateur : il sert seulement à retrouver sa note et ses « Utile ».
   let visiteur = lire("tlc-visiteur");
+  // crypto.randomUUID n'existe pas sur les navigateurs d'avant 2022.
+  const hasard = () => crypto.randomUUID?.() ??
+    [...crypto.getRandomValues(new Uint8Array(16))].map((o) => o.toString(16).padStart(2, "0")).join("").replace(/^(.{8})(.{4})(.{4})(.{4})/, "$1-$2-$3-$4-");
   const monNumero = () => {
-    if (!visiteur) { visiteur = crypto.randomUUID(); ecrire("tlc-visiteur", visiteur); }
+    if (!visiteur) { visiteur = hasard(); ecrire("tlc-visiteur", visiteur); }
     return visiteur;
   };
 
@@ -119,6 +122,10 @@
     if (clavier) { toques.dataset.note = note; message.textContent = "Appuyez sur Entrée pour valider votre note."; }
     else voter(note);
   });
+  // Recliquer sur sa note actuelle ne déclenche pas « change » : on la renvoie pour toujours répondre au clic.
+  toques.addEventListener("click", (e) => {
+    if (!clavier && e.target.value && e.target.value === lire(CLE) && e.target.value === toques.dataset.note) voter(Number(e.target.value));
+  });
   $(".notes").addEventListener("submit", (e) => e.preventDefault());
   retirer.addEventListener("click", () => voter(0));
 
@@ -210,7 +217,9 @@
   Promise.all([charger("/api/notes"), charger("/api/commentaires").catch(() => [])])
     .then(([total, commentaires]) => {
       afficherTotal(total);
-      afficherChoix(Number(lire(CLE)) || 0);
+      const maNote = Number(lire(CLE)) || 0;
+      afficherChoix(maNote);
+      if (maNote) message.textContent = `Votre note : ${maNote} sur 5. Cliquez sur une autre toque pour la changer.`;
       liste = commentaires;
       afficherListe();
       bloc.hidden = false;
