@@ -10,9 +10,16 @@
 {{ with .Params.popular }}
 <section class="container section popular">
   <h2 class="section-title">Nos recettes populaires</h2>
-  <div class="recipe-grid">
+  {{- /* Choix par défaut (content/_index.md) ; populaires.js met devant les recettes les mieux notées. */ -}}
+  {{ $cartes := dict }}
+  {{ range where site.RegularPages "Section" "recettes" }}{{ $cartes = merge $cartes (dict .RelPermalink (partial "recipe-card.html" . | string)) }}{{ end }}
+  {{ $index := $cartes | jsonify | resources.FromString "cartes.json" | fingerprint }}
+  <div class="recipe-grid" data-populaires="{{ $index.RelPermalink }}">
     {{ range . }}{{ with site.GetPage . }}{{ partial "recipe-card.html" . }}{{ end }}{{ end }}
   </div>
+  <template data-toque><span class="note-toque">{{ partial "icon.html" "toque" }}</span></template>
+  {{ $js := resources.Get "js/populaires.js" | minify | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
 </section>
 {{ end }}
 

@@ -19,7 +19,7 @@
       {{ with .Params.author }}<p class="card-author">par {{ . }}</p>{{ end }}
       <div class="card-meta">
         {{ with .Params.prep_time }}<span>{{ partial "icon.html" "clock" }}{{ replaceRE `\b(minutes?|mn)\b` "min" . }}</span>{{ end }}
-        {{ with .Params.difficulty }}<span>{{ partial "icon.html" "hat" }}{{ . | title }}</span>{{ end }}
+        {{ with .Params.difficulty }}<span>{{ partial "icon.html" "level" }}{{ . | title }}</span>{{ end }}
       </div>
       <span class="btn btn-primary card-btn">Voir la recette {{ partial "icon.html" "arrow" }}</span>
     </div>

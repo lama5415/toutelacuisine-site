@@ -1,4 +1,4 @@
-// Notes des recettes (1 à 5 étoiles), stockées dans Netlify Blobs.
+// Notes des recettes (1 à 5 toques), stockées dans Netlify Blobs.
 // Un vote = une clé vide « chemin/de/la/recette|visiteur|note » : pas de compteur
 // partagé, donc deux votes simultanés ne peuvent pas s'écraser.
 import { getStore } from "@netlify/blobs";
@@ -14,16 +14,41 @@ const json = (corps, statut = 200, entetes = {}) =>
 
 const prefixe = (chemin) => `${chemin.slice(1, -1)}|`;
 
+// Regroupe les votes par recette : Map(chemin → { nombre, somme }).
+function compter(blobs) {
+  const votes = new Map();
+  for (const { key } of blobs) {
+    const [recette, visiteur, note] = key.split("|");
+    if (note >= 1 && note <= 5) votes.set(`${recette}|${visiteur}`, Number(note));
+  }
+  const recettes = new Map();
+  for (const [cle, note] of votes) {
+    const chemin = `/${cle.split("|")[0]}/`;
+    const r = recettes.get(chemin) ?? { nombre: 0, somme: 0 };
+    r.nombre += 1;
+    r.somme += note;
+    recettes.set(chemin, r);
+  }
+  return recettes;
+}
+
+const arrondi = ({ nombre, somme }) => ({ nombre, moyenne: nombre ? Math.round((somme / nombre) * 10) / 10 : 0 });
+
 async function total(store, chemin) {
   const { blobs } = await store.list({ prefix: prefixe(chemin) });
-  const parVisiteur = new Map();
-  for (const { key } of blobs) {
-    const [, visiteur, note] = key.split("|");
-    if (note >= 1 && note <= 5) parVisiteur.set(visiteur, Number(note));
-  }
-  const notes = [...parVisiteur.values()];
-  const somme = notes.reduce((a, b) => a + b, 0);
-  return { nombre: notes.length, moyenne: notes.length ? Math.round((somme / notes.length) * 10) / 10 : 0 };
+  return arrondi(compter(blobs).get(chemin) ?? { nombre: 0, somme: 0 });
+}
+
+// Les mieux notées d'abord. Trois notes fictives de 3 sont ajoutées à chaque
+// recette : un seul 5 ne passe pas devant une recette aimée par beaucoup de monde.
+async function classement(store) {
+  const { blobs } = await store.list();
+  const score = ({ nombre, somme }) => (somme + 9) / (nombre + 3);
+  return [...compter(blobs)]
+    .filter(([, r]) => r.somme / r.nombre >= 3)
+    .sort(([a, x], [b, y]) => score(y) - score(x) || y.nombre - x.nombre || a.localeCompare(b))
+    .slice(0, 12)
+    .map(([recette, r]) => ({ recette, ...arrondi(r) }));
 }
 
 async function estUneRecette(chemin, origine) {
@@ -38,6 +63,8 @@ export default async (req, context) => {
   const store = getStore({ name: nom, consistency: "strong" });
 
   if (req.method === "GET") {
+    if (url.searchParams.has("classement"))
+      return json(await classement(store), 200, { "netlify-cdn-cache-control": "public, s-maxage=300" });
     const chemin = url.searchParams.get("recette") ?? "";
     if (!CHEMIN.test(chemin)) return json({ erreur: "recette invalide" }, 400);
     return json(await total(store, chemin), 200, { "netlify-cdn-cache-control": "public, s-maxage=60" });
